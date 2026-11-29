@@ -9,7 +9,7 @@ location: home:.local/bin/claude-assistant
 fed_by: [user-space-tools]
 feeds: [remote-assistant]
 sources: [home:.local/bin/claude-assistant, home:.config/systemd/user/claude-assistant.service, ralexandria:tools/upload-progress.sh]
-reviewed: 2026-11-28T20:07Z
+reviewed: 2026-11-29T01:40Z
 ---
 
 ## What it is
