@@ -6,17 +6,18 @@ kind: skill
 project: skills
 status: active
 location: home:.claude/skills/brainstorming
-fed_by: []
+fed_by: [skill-yuji-grill]
 feeds: [new-project]
 sources: [home:.claude/skills/brainstorming/SKILL.md, home:.agents/skills/brainstorming/SKILL.md]
-reviewed: 2026-10-25T20:41Z
+reviewed: 2026-11-30T23:05Z
 ---
 
 ## What it is
-The skill "brainstorming" is the process Claude follows before it builds anything new in software: it finds out what Giovanni actually wants, and why, before any code exists. Its description (the text that decides when it is loaded) says: use it before building something new in software or in the claude-workflow pipeline (an app feature, a tool, a multi-step change): ask the clarifying questions, size the work and get Giovanni's go before writing code. It is not for writing tasks (a CV, letters, German exercises), clinical questions, or creating skills ([[skill-skill-forge]]). It was adapted from the open-source "superpowers" skills (version 7.0.0, MIT licence), without their always-on startup hook.
+The skill "brainstorming" is the process Claude follows before it builds anything new in software: it finds out what Giovanni actually wants, and why, before any code exists. Its description (the text that decides when it is loaded) says: use it before building something new in software or in the claude-workflow pipeline (an app feature, a tool, a multi-step change): ask the clarifying questions, size the work and get Giovanni's go before writing code. It is not for writing tasks (a CV, letters, German exercises), clinical questions, or creating skills ([[skill-skill-forge]]). It can start from the idea file that [[skill-yuji-grill]] writes (an interview that sharpens a raw idea first); if such a file exists, the skill reads it, treats it as settled and asks only about what it leaves open. It was adapted from the open-source "superpowers" skills (version 7.0.0, MIT licence), without their always-on startup hook.
 
 ## Flow
 trigger t1: Before building something new in software: a feature, a tool, a multi-step change | [[giovanni]]
+trigger t2: Giovanni has an idea file from the yuji-grill interview | [[skill-yuji-grill]]
 decide d1: Is everything that matters already in the request?
 step s1: Does it and says what was done
 step s2: First message: he may skip the questions; plus one open question
@@ -25,11 +26,14 @@ step s4: Sizes the work: quick task, small change or project
 decide d2: Is it a project?
 step s5: Writes the design document; a fresh reviewer reads it | [[new-project]]
 step s6: Hard gate: nothing is built until Giovanni says go
+step s7: Reads the idea file as settled; first settles its open points | [[skill-yuji-grill]]
 product p1: A quick task, done
 product p2: A written design that Giovanni can approve
 product p3: Giovanni's go to build
 
 t1 -> d1
+t2 -> s7
+s7 -> s3
 d1 -yes-> s1
 d1 -no-> s2
 s1 -> p1
@@ -43,10 +47,10 @@ s5 -> s6
 s6 -> p3
 
 ## What it does
-Claude asks one open question at a time, plays its understanding back, offers a visual companion (a browser tab with mockups) when seeing helps more than reading, sizes the work (quick task, small change, or project with a written design), has a fresh reviewer read the design, and blocks building until Giovanni approves. Since 2026-10-22 it also asks which programming language to use ([[work-ask-language]]).
+Claude asks one open question at a time, plays its understanding back, offers a visual companion (a browser tab with mockups) when seeing helps more than reading, sizes the work (quick task, small change, or project with a written design), has a fresh reviewer read the design, and blocks building until Giovanni approves. Since 2026-11-30 it also reads an idea file from [[skill-yuji-grill]] first and does not ask again what that file already answers. Since 2026-10-22 it also asks which programming language to use ([[work-ask-language]]).
 
 ## How it does it
-A `SKILL.md` in `~/.claude/skills/brainstorming`; Claude loads it when a request matches its description. The skill's role is "process", it defers to [[skill-skill-forge]] (new skills), [[skill-revisao-manutencao]] (maintenance reviews are not brainstorms) and the project's CLAUDE.md, and it honours the reply-language rule and the rule to define every term on first use.
+A `SKILL.md` in `~/.claude/skills/brainstorming`; Claude loads it when a request matches its description. The skill's role is "process", it defers to [[skill-skill-forge]] (new skills), [[skill-revisao-manutencao]] (maintenance reviews are not brainstorms) and the project's CLAUDE.md, it takes input from [[skill-yuji-grill]] (its idea file), and it honours the reply-language rule and the rule to define every term on first use.
 
 ## Where it sits in the pipeline
 Part of the development process in Claude Code, used in every project; it feeds [[new-project]].
@@ -55,18 +59,19 @@ Part of the development process in Claude Code, used in every project; it feeds 
 Giovanni (the questions and the design document) and the build that follows.
 
 ## Steps
-1. **Ask what is known.** Before replying, Claude asks itself what it knows about what Giovanni wants and why. If everything that matters is in the request ("make the icon cornflower blue"), it is a quick, clear task: do it and say what was done. If something non-trivial is missing, start the conversation.
-2. **First message, two parts.** One line saying that Giovanni may skip the questions and have Claude just start (then the skill is done, after stating any significant choice such as platform or language in one plain line); and one open question that gets Giovanni describing a real moment or a concrete picture.
-3. **Conversation.** Each message ends with one question (one sentence, no list of example answers), in plain language slightly above Giovanni's level. Open questions come first; short menus only when Giovanni is stuck. When asked to "just guess", propose something concrete.
-4. **How it gets made.** Find out early which choices of medium, tools and materials Giovanni wants to make and which are handed over. Any choice Claude makes goes into the design as Claude's call. The programming language is never Claude's call: ask for each part (front end, back end, tools) before the design is written (memory key `work.ask-language`).
-5. **Cover the ground** (never read out as a questionnaire): what kind of thing this is and what makes it special; why now and what success looks like; goals, non-goals and anti-goals; prior art; the current state; the details Giovanni cares about. Good questions anchor in specifics ("Walk me through the last time…"). Offer reconnaissance (looking at the codebase, files or the web) and let Giovanni decide.
-6. **Think wide privately; show, don't tell.** Come up with several ideas and drop the weak ones. Offer the visual companion the first time seeing would help (a screen, a layout, a flow, a diagram), as its own message, and only once; if declined, stay in text. Offer a throwaway "spike" (a quick experiment) when it is the cheapest way to learn.
-7. **Play it back.** As soon as one part is understood, describe it back in about 200–300 words, mark guesses as guesses, and ask what is wrong or missing. Playback and questions alternate.
-8. **Size the work.** Say the size in plain words: a quick clear task (do it), a small change (describe it in chat, then build), or a project with a written design (a design document with a numbered plan). If it grows, step up a size; if it is really several projects, order them and do one at a time.
-9. **Write the design (projects only).** A plain document a skilled builder could plan from: intent and why, goals/non-goals/anti-goals, constraints, the parts already decided, and what is left to the builder. In a software repository it is `docs/YYYY-MM-DD-<topic>-design.md`, committed.
-10. **Builder check.** A fresh sub-assistant reads the document as the builder would. Its questions are sorted into three piles: answered already, minor (Claude settles it and marks it as Claude's call) and Giovanni's (asked in one message, most important first). Only then is the document handed over.
-11. **Hard gate.** Nothing is built (product code, scaffolding, installing dependencies, creating projects) until Giovanni approves the full description: in chat for a small change, the document for a project. Exceptions: Giovanni opted out of the questions, or agreed to a labelled throwaway spike. After approval comes the plan, written as a numbered list in the same document.
-12. **Red flags.** Offering options to "save effort" steers instead of listening; unspoken defaults cannot be rejected, so say them out loud; "sounds good" approves only what was shown; keeping a spike is a new request.
+1. **Look for an idea file.** Before the first message, Claude looks for an idea file written by [[skill-yuji-grill]]: `IDEA.md` in the project folder, or `~/dev/ideas/<idea-name>.md`. If one exists, Claude reads all of it and treats it as settled: it never asks again what the file already answers (problem, success, first version, what is not part of it, limits, risks, decisions, terms). It settles every point under the file's "Open" heading first, in the module and step the file names, and it skips the opening message of step 3. The written design links the idea file and does not repeat it.
+2. **Ask what is known.** Before replying, Claude asks itself what it knows about what Giovanni wants and why. If everything that matters is in the request ("make the icon cornflower blue"), it is a quick, clear task: do it and say what was done. If something non-trivial is missing, start the conversation.
+3. **First message, two parts.** One line saying that Giovanni may skip the questions and have Claude just start (then the skill is done, after stating any significant choice such as platform or language in one plain line); and one open question that gets Giovanni describing a real moment or a concrete picture.
+4. **Conversation.** Each message ends with one question (one sentence, no list of example answers), in plain language slightly above Giovanni's level. Open questions come first; short menus only when Giovanni is stuck. When asked to "just guess", propose something concrete.
+5. **How it gets made.** Find out early which choices of medium, tools and materials Giovanni wants to make and which are handed over. Any choice Claude makes goes into the design as Claude's call. The programming language is never Claude's call: ask for each part (front end, back end, tools) before the design is written (memory key `work.ask-language`).
+6. **Cover the ground** (never read out as a questionnaire): what kind of thing this is and what makes it special; why now and what success looks like; goals, non-goals and anti-goals; prior art; the current state; the details Giovanni cares about. Good questions anchor in specifics ("Walk me through the last time…"). Offer reconnaissance (looking at the codebase, files or the web) and let Giovanni decide.
+7. **Think wide privately; show, don't tell.** Come up with several ideas and drop the weak ones. Offer the visual companion the first time seeing would help (a screen, a layout, a flow, a diagram), as its own message, and only once; if declined, stay in text. Offer a throwaway "spike" (a quick experiment) when it is the cheapest way to learn.
+8. **Play it back.** As soon as one part is understood, describe it back in about 200–300 words, mark guesses as guesses, and ask what is wrong or missing. Playback and questions alternate.
+9. **Size the work.** Say the size in plain words: a quick clear task (do it), a small change (describe it in chat, then build), or a project with a written design (a design document with a numbered plan). If it grows, step up a size; if it is really several projects, order them and do one at a time.
+10. **Write the design (projects only).** A plain document a skilled builder could plan from: intent and why, goals/non-goals/anti-goals, constraints, the parts already decided, and what is left to the builder. In a software repository it is `docs/YYYY-MM-DD-<topic>-design.md`, committed.
+11. **Builder check.** A fresh sub-assistant reads the document as the builder would. Its questions are sorted into three piles: answered already, minor (Claude settles it and marks it as Claude's call) and Giovanni's (asked in one message, most important first). Only then is the document handed over.
+12. **Hard gate.** Nothing is built (product code, scaffolding, installing dependencies, creating projects) until Giovanni approves the full description: in chat for a small change, the document for a project. Exceptions: Giovanni opted out of the questions, or agreed to a labelled throwaway spike. After approval comes the plan, written as a numbered list in the same document.
+13. **Red flags.** Offering options to "save effort" steers instead of listening; unspoken defaults cannot be rejected, so say them out loud; "sounds good" approves only what was shown; keeping a spike is a new request.
 
 ## Notes
 
@@ -78,7 +83,7 @@ The following blocks contain the complete original `SKILL.md` files, including t
 
 #### Claude: `home:.claude/skills/brainstorming/SKILL.md`
 
-```skill-source home:.claude/skills/brainstorming/SKILL.md b5dd965f2ad0d20bb9c0bb057f7f79ede0412be6dda32421efffe878f4e3b5d2
+```skill-source home:.claude/skills/brainstorming/SKILL.md dde99b5f411f88eb713d83d719b7c9ec748e8e07f5f92599b618614b4d3c4987
 ---
 name: brainstorming
 description: "Use in Claude Code before building something new in software or in the claude-workflow pipeline (an app feature, a tool, a multi-step change): ask the clarifying questions, size the work and get Giovanni's go before writing code. Not for writing tasks (CV, letters, German exercises), clinical questions, or creating skills (skill-forge)."
@@ -88,7 +93,7 @@ description: "Use in Claude Code before building something new in software or in
 
 Lineage: origin=code; base=none
 
-Interop: role = process; owns = requirements and size check before a build (the size-and-fit rule); defers to = skill-forge (new or rebuilt skills), revisao-manutencao (maintenance reviews are not brainstorms), the project's CLAUDE.md; honors = reply-language rule, plain-language explanations (define every term on first use).
+Interop: role = process; owns = requirements and size check before a build (the size-and-fit rule); takes input from = yuji-grill (its idea file); defers to = skill-forge (new or rebuilt skills), revisao-manutencao (maintenance reviews are not brainstorms), the project's CLAUDE.md; honors = reply-language rule, plain-language explanations (define every term on first use).
 
 Adapted from obra/superpowers 7.0.0 (commit bb92a77, MIT, LICENSE in this folder), without its always-on startup hook.
 
@@ -100,6 +105,21 @@ anything gets built.
 People often haven't finished working out what they want. Good questions
 help them think it through. When you understand the why, you make the
 hundred decisions they never mention the way they would have made them.
+
+## Input From yuji-grill
+
+Look first for an idea file from `yuji-grill`: `IDEA.md` in the project
+folder, or `~/dev/ideas/<idea-name>.md`. If one exists, read it whole and
+treat it as settled: never ask again what it already answers (problem,
+success, first version, not part of it, limits, risks, decisions, terms).
+Then:
+
+1. Settle every point under **Open** first, in the module and step it
+   names. A point marked for brainstorming must be settled here, never
+   passed on.
+2. Skip the opening message below; go straight to what the file leaves
+   open: how it gets made (language rule included), size, design.
+3. The written design links the idea file and does not repeat it.
 
 ## First: What Do You Actually Know?
 
