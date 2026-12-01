@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer-spike
 fed_by: [giovanni, claude-code]
 feeds: [phone]
 sources: [home:dev/mobile-slicer-spike/REPORT.md, home:dev/ideas/mobile-slicer-design.md, home:dev/ideas/mobile-slicer.md]
-reviewed: 2026-12-01T03:23Z
+reviewed: 2026-12-01T04:23Z
 ---
 
 ## What it is
@@ -22,6 +22,8 @@ Version 1.0 is meant to do this: open a single file, a folder, a folder with a D
 Status on 2026-12-01. Giovanni approved the design on 2026-11-30. Phase 0, a throwaway test program called the spike, finished on 2026-12-01 and its report exists. Phase 1 (create the real repository) waits until Giovanni has read the report. No repository for the real app exists yet: the planned folder is `~/dev/mobile-slicer` and a private GitHub repository. The spike lives in `~/dev/mobile-slicer-spike`, outside any repository, and is meant to be thrown away. The design and the idea file (decisions F1 to F33 and B1 to B10) are in `~/dev/ideas/`.
 
 Update 2026-12-01 (night): the repository `~/dev/mobile-slicer` now exists and its image core has started. Plan steps 14 and 15, reading and decoding of DICOM files, folders, DICOMDIR and ZIP, are written and tested; see [[mobile-slicer-dicom-reader]]. Nothing of it was run on the phone yet.
+
+Update 2026-12-01 (night, later): plan step 20, the app shell, is written and was run on the phone as a signed release build, an APK (Android Package, the installable file of an Android app), (branch `worktree-agent-afbbffc5b9c9f50dc` in `~/dev/mobile-slicer`, not yet merged). The `app` crate now holds the commands the screen will call: grant a folder through the system picker (the top of the storage and the Download folder are refused), list and forget grants, scan the granted folders, open a study, series, ZIP, DICOMDIR or single file into one volume, serve that volume once to the web view in byte ranges, settings kept as a small JSON (JavaScript Object Notation, a plain text data format) file, and generic Share and Save to folder commands. Files from "Open with" and share intents arrive both at start and while the app runs. Everything is read through file descriptors of content addresses, so a ZIP is read in place and never extracted. Real run on the Motorola (fresh install of the signed release APK, `tools/release_run.sh`): 21 steps passed and none failed. The 466-slice CT opened in about 2.2 s, the 1059-slice CT in about 5 s and a 1011-slice CT in about 4.7 s; the app's memory stayed near the size of the volume (about 600 MB resident for the 529 MB volume, no second copy) and fell back to about 100 MB after closing it. The only Kotlin of ours is `MainActivity.kt`, 69 lines. There is still no screen: a plain test page stands in until plan step 21. Not run by a script: SEND_MULTIPLE and the real EXTRA_STREAM path of sharing, sharing to real apps, and a folder with a valid DICOMDIR (none in the public test sets). Details: `docs/APP-COMMANDS.md`, `docs/BUILD-ANDROID.md` and `docs/evidence/step20-release-run-20261201/` in the repository.
 
 Dates in the plan: a closed test on Google Play (12 testers for 14 days) from 2027-01-31, public release by 2027-02-28. The release date may slip if Google's identity check for a new personal developer account takes long; the account does not exist yet.
 
@@ -64,9 +66,9 @@ Kitware's VolView (a web viewer) runs in Chrome on the phone and shows the CT in
 ### Not proven yet (copied from the spike report)
 - Android decoding of compressed transfer syntaxes on the phone (built, not run).
 - Coronal and sagittal pictures were timed but not looked at (orientation and flips).
-- Memory with a 1000-slice CT: the page holds a 233 MB ArrayBuffer next to Rust's copy and the GPU copy; the real app must stream the upload in slabs. No 1000-slice test set was used.
+- Memory with a 1000-slice CT: now measured for the shell (a 1011-slice CT, 505 MB, opened and served in slabs without a second copy); the page's own upload to the graphics chip is not built yet.
 - Linear interpolation on the GPU (needs a float texture; precision choice open).
-- Open with when the app is already running, SEND_MULTIPLE with several files, ZIP opened through an intent, ZIP reading through content-URI descriptors (seekability).
+- Open with while the app runs, a ZIP opened through an intent and ZIP reading through content-URI descriptors are now proven by the step 20 run; SEND_MULTIPLE with several files is still not.
 - wasm in a real browser or Safari; rayon on wasm.
 - MP4: surface-input encoder route not tried; vendor differences of MediaCodec; Rust failing before the pipe opens leaves a Kotlin thread blocked (needs a timeout).
 - Play policy items the researcher could not confirm: how long the ID review takes, the exact closed-test details, whether the health policy is aligned in the EU, whether donation rules are enforced in practice, whether Download subfolders can be picked on every device, and what the trader declaration asks of a free app.
