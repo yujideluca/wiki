@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/ui/src/viewer
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/ui]
-reviewed: 2026-12-01T12:27Z
+reviewed: 2026-12-01T17:53Z
 ---
 
 ## What it is
@@ -36,7 +36,9 @@ Proven on the phone: on 2026-12-01 the signed APK (Android Package) was installe
 
 Proven later the same day on the product run of the old APK (`docs/evidence/step26b-20261201/`): the two-finger pinch with real touch events (V05: zoom 1.0x to 4.3x, 1.5x, 6.4x, pan keeps the zoom, double tap resets; MS-313) and the table position with Open all images anonymised off (V10: `I 116.5 mm` next to the slice number, put back on afterwards; MS-310, MS-212). Requirement rows MS-310 and MS-313 moved into REQUIREMENTS.md on that run.
 
-Not proven on the phone: WebGL output against the Rust reference (MS-74), MR, X-ray and ultrasound sets drawn with the right markers, ultrasound cine and the X-ray and ultrasound layout rules (MS-70, MS-72), finger scrolling feel.
+Proven that evening on the signed APK (`docs/evidence/step26c-20261201/`, product run 37 of 37): on the 1011-slice CT (512 x 512, 506 MB texture, opened in 2.9 s) six adb swipes over the stack gave a worst median frame gap of 8.4 ms, which is the display's 120 Hz refresh (the target is at most 33.3 ms, 30 frames per second; MS-87), and the coronal, sagittal and axial plane changes took 12.5, 11.7 and 18.4 ms (the target is under 500 ms; MS-88). Peak memory while loading was 713 MB. The swipes come from adb, not a finger, so the number says the page keeps up with the screen, not how a hand feels it. Step V09 of the release run fails when either target is missed.
+
+Not proven on the phone: WebGL output against the Rust reference (MS-74), MR, X-ray and ultrasound sets drawn with the right markers, ultrasound cine and the X-ray and ultrasound layout rules (MS-70, MS-72), finger scrolling feel, the memory warning and slice-range loading for a study above the memory limit (none was run).
 
 ## Where it sits in the pipeline
 Opened by [[mobile-slicer-ui]] after a series has been loaded by the app shell; reads the volume from the app's `vol` address. Built by [[claude-code]] at Giovanni's request.
