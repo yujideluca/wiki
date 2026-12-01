@@ -9,11 +9,11 @@ location: home:dev/mobile-slicer/app/src/exports
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/docs/APP-COMMANDS.md, home:dev/mobile-slicer/DESIGN.md]
-reviewed: 2026-12-01T06:55Z
+reviewed: 2026-12-01T09:12Z
 ---
 
 ## What it is
-The part of [[mobile-slicer]] that writes the finished teaching material: PNG or JPG pictures of one slice or a range, a video (MP4) of the slices, and the anonymised DICOM files of a series. It is the app-side half of plan step 24; the export screen of [[mobile-slicer-ui]] (opened from the viewer, see [[mobile-slicer-viewer]]) comes later and calls these commands.
+The part of [[mobile-slicer]] that writes the finished teaching material: PNG or JPG pictures of one slice or a range, a video (MP4) of the slices, and the anonymised DICOM files of a series. It is the app-side half of plan step 24; the export screen of [[mobile-slicer-ui]] (opened from the viewer, see [[mobile-slicer-viewer]]) is the three-step flow that calls these commands. Through those screens the same exports were proven on the phone on 2026-12-01 (release-run steps X01 to X03 in `tools/release_run_export_ui.sh`; a PNG range is written as one ZIP, `series-1-axial-png.zip`).
 
 ## What it does
 - Five commands of the app shell: `export_images`, `export_dicom`, `export_mp4`, `cancel_export`, `clear_exports`. Each export request is one JSON (JavaScript Object Notation, a plain text data format) object; a wrong shape (unknown field, wrong type) is refused with the error code `invalid_argument` before anything is written.
@@ -35,4 +35,4 @@ Proven on the real phone (Motorola edge 50 fusion, signed APK (Android Package) 
 Reads the open volume and series from the session of [[mobile-slicer]]; built on the core exporters (anonymiser, blackening, PNG/JPG/DICOM writers). Run on the phone by `tools/release_run.sh --export`. Built by [[claude-code]] at Giovanni's request.
 
 ## Who receives its output
-The person using the phone (files in a granted folder or the share sheet) and, later, the export screen of the app.
+The person using the phone (files in a granted folder or the share sheet) through the export screens of the app ([[mobile-slicer-ui]]), which show the progress, the result and a plain sentence for each error code (for example `mp4_unsupported`: this phone cannot make videos).

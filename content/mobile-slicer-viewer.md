@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/ui/src/viewer
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/ui]
-reviewed: 2026-12-01T06:04Z
+reviewed: 2026-12-01T09:12Z
 ---
 
 ## What it is
@@ -20,7 +20,7 @@ The screen of [[mobile-slicer]] that shows a loaded CT or MRI study as pictures.
 - Shows the axial, coronal and sagittal planes with the letters at the edges (R/L/A/P/S/I), in radiological display, with the right aspect for the voxel size. Windowing (the grey mapping of width and centre) is done in the shader.
 - Layout A: one big picture with tabs and a slice slider. Layout B: the main picture large with the other two small below (portrait) or all three side by side (landscape). Tapping a small picture makes it the main one.
 - Gestures: one finger scrolls (finger up = next slice); two fingers pinch to zoom and pan; double tap resets that picture; a long press places the crosshair, which moves the slices of the other planes; the Window button turns a one-finger drag into window and level; the Crosshair button makes a drag move the crosshair.
-- Toolbar: Window (with preset chips), Crosshair, Cine (automatic scrolling, 5 to 30 images per second), Invert, Reset, and an empty slot `viewer-export-slot` where the export step will put its button.
+- Toolbar: Window (with preset chips), Crosshair, Cine (automatic scrolling, 5 to 30 images per second), Invert, Reset, and the slot `viewer-export-slot`, which holds the Export button that opens the export flow of [[mobile-slicer-ui]] over the viewer.
 - Presets: soft tissue, lung, bone and brain, plus Auto and Full range. The bone (400/1800) and brain (40/80) values are from memory and need Giovanni's review.
 - Corner texts: plane, slice number, zoom, window values and, when the setting "Open all images anonymised" is off, the table position in millimetres. The viewer never receives names, ids or dates, so it cannot draw them.
 - If the graphics context is lost (the system takes the GPU), a message appears and the image is loaded again when the context returns. Without WebGL2 the screen says so.
@@ -30,7 +30,7 @@ All decisions are plain Rust in `ui/src/viewer/*.rs` with tests that run on the 
 
 Speed numbers (frame gaps while scrolling, plane-change time, load time) leave the page only through the `viewer_stat` command of the app, which writes `SLICER viewer_*` lines to the log; the page never uses the browser console.
 
-For the export step (the app-side commands are described in [[mobile-slicer-export]]): `Model::export_context(anonymised)` returns the plane, slice, window, invert and anonymised flag; the toolbar contains the `viewer-export-slot` element to fill.
+For the export step (the app-side commands are described in [[mobile-slicer-export]]): `Model::export_context(anonymised)` returns the plane, slice, window, invert and anonymised flag; the Export button in the `viewer-export-slot` element passes it to the export flow, which also borrows the viewer's shader (`gl_snapshot` in `gl.js`) to draw the blackout preview.
 
 Not proven on the phone: on 2026-12-01 the phone lock was still held by an orphaned `adb logcat` process after waiting about 20 minutes, so the release run with the viewer steps (`tools/release_run_viewer.sh`, V01 to V10; signed APK (Android Package) built) was not run. The GLSL shader was never compiled on any GPU; WebGL, gestures, pinch, orientation on screen, speed and memory are unproven. Only the Rust parts are proven (laptop tests and the quality gate).
 
