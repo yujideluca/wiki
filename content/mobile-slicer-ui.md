@@ -1,6 +1,6 @@
 ---
 id: mobile-slicer-ui
-title: Mobile Slicer UI (screens, acknowledgement, study browser; steps 21 and 22)
+title: Mobile Slicer UI (screens, acknowledgement, study browser, settings, about; steps 21, 22 and 25)
 aliases: [ui crate, Leptos front end of Mobile Slicer, acknowledgement screen, study browser]
 kind: module
 project: mobile-slicer
@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/ui
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/ui, home:dev/mobile-slicer/docs/adr/0012-product-ui-built-by-trunk-old-harness-is-a-build-flag.md]
-reviewed: 2026-12-01T05:25Z
+reviewed: 2026-12-01T05:59Z
 ---
 
 ## What it is
@@ -22,14 +22,15 @@ It is the whole visible app up to the viewer, which is a later step. Screens:
 - **Browser.** Lists the granted folders (add and forget), and what the scan found: description, modality, image count, date and path, a spinner with "Scanning folder 2 of 3", a note for places that could not be read, and a short help text when there is nothing yet.
 - **Series list.** After tapping a study: its studies and series. Tapping a series loads it with a progress bar, the seconds so far and a Cancel button; failures are shown in plain English chosen by the error code.
 - **Viewer placeholder.** "Viewer: next step", with the numbers the viewer will receive (`ViewerInput`: the whole volume description, the volume address, whether anonymised, the default layout).
-- **Settings.** For now only "Open all images anonymised", on by default. When on, lists show "Study 1" and "Series 1" instead of the descriptions, and hide dates. Descriptions are free text that someone typed and can contain a patient's name, so they can leak; folder and file names are shown as they are.
+- **Settings.** Sections: Images ("Open all images anonymised", on by default; when on, lists show "Study 1" and "Series 1" instead of the descriptions and hide dates, because descriptions are free text that can contain a patient's name; folder and file names are shown as they are), Viewer (default layout A or B, default MP4 speed from 1 to 60 frames per second), Folders (the allowed folders, each with Forget, and Add folder), Agreement ("Show acknowledgement again" sets the agreed version back to 0, which tests the version gate), Storage check (a read-only card that counts what the app keeps in its private storage and says in plain words "The app keeps no study on this phone." when only the settings file exists; file names are never shown), Reset ("Reset settings") and a row to open About. Reset and Forget never act at once: a panel at the bottom asks first ("Yes, reset settings" or "Keep settings"; the page opens no browser dialog). The shell's reset also clears the agreement, so the page puts the previous agreement back: a reset of choices is not a new agreement.
+- **About.** App name (a placeholder constant), version (the one in `tauri.conf.json`), the purpose line, "Mobile Slicer is not a medical device", the privacy facts (no patient data leaves the phone unless the user shares an export; nothing is stored except settings and the folder list; no network, no analytics), a contact placeholder ("not set up yet") and the open-source licence list: name, version and licence of every Rust crate of the Android and browser builds plus the direct Android libraries, grouped by licence.
 
 Android's back gesture steps back through these screens (every screen is a browser history entry); leaving the viewer closes the volume in the app. A "view" or "share" intent from another app is read at start and while running, kept until the acknowledgement is agreed to, then opened and shown as the series list.
 
 ## How it does it
-All logic (which screen, which message, whether an answer is stale, masking, the version gate) is plain Rust in `ui/src` with tests that run on the laptop (`cargo test -p slicer-ui`, part of the quality gate). Only `ui/src/app` (the views) is compiled for the browser alone. Every command of the app shell goes through one function in `ui/src/api.rs`; errors arrive as a code and a message; nothing is ever written to the console. Contract tests serialise the shell's own answer types and read them back with the page's types, so a renamed field fails a test on the laptop. Build: `tools/build_release_apk.sh` runs trunk and then the APK build; `--harness` builds the old debug page used by steps 06 to 20 of the release run (ADR-0012, architecture decision record).
+All logic (which screen, which message, whether an answer is stale, masking, the version gate) is plain Rust in `ui/src` with tests that run on the laptop (`cargo test -p slicer-ui`, part of the quality gate). Only `ui/src/app` (the views) is compiled for the browser alone. Every command of the app shell goes through one function in `ui/src/api.rs`; errors arrive as a code and a message; nothing is ever written to the console. Contract tests serialise the shell's own answer types and read them back with the page's types, so a renamed field fails a test on the laptop. The licence list is generated by `tools/gen_licences.sh` from the dependency trees into `ui/licences.txt`, and the gate fails when it is stale, so whoever changes a dependency reruns it; a test reads every text string of the page and fails on diagnostic wording or patient-data words (ADR-0013, an architecture decision record). Build: `tools/build_release_apk.sh` runs trunk and then the APK build; `--harness` builds the old debug page used by steps 06 to 20 of the release run (ADR-0012, architecture decision record).
 
-Not proven: until the product release run on the Motorola (`tools/release_run.sh --product`) has been done and its output committed, nothing of this is proven on the phone, not the acknowledgement, the folder picker flow, the series list, Android back, the intent while running, or the landscape layout. On 2026-12-01 that run was blocked because another session's leftover `adb logcat` process kept the phone lock file.
+Not proven: nothing of this is proven on the phone yet, not the acknowledgement, the folder picker flow, the series list, Android back, the intent while running, the landscape layout, and for plan step 25 not the Settings and About screens either (sections, 48 dp targets, forgetting a folder and resetting for real, the Storage check, the scroll of the long licence list). The signed product APK of step 25 was built and the host tests and the quality gate pass, and release-run steps P30 to P36 (`tools/release_run_settings.sh`) are written, but they have never run: on 2026-12-01 the shared phone lock stayed taken for the whole 15-minute wait, because other sessions and leftover `adb logcat` processes held it. The phone rows MS-239 and MS-240 therefore stay in the backlog until the run output is committed under `docs/evidence/`.
 
 ## Where it sits in the pipeline
 Inside [[mobile-slicer]], on top of the app shell, which answers its commands; the viewer step will replace the placeholder screen. Built by [[claude-code]] at Giovanni's request.
