@@ -6,7 +6,7 @@ kind: actor
 project: none
 status: active
 fed_by: [memory-views, wiki-frontend]
-feeds: [claude-app, claude-code, codex, mem, remote-assistant]
+feeds: [claude-app, claude-code, codex, mem, mobile-slicer, remote-assistant]
 reviewed: 2026-10-22
 ---
 
