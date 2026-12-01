@@ -88,3 +88,5 @@ It is a new project at the end of its design stage. It is built by [[claude-code
 
 ## Who receives its output
 Giovanni first, who reviews each step on the phone. Later: doctors who install the app from Google Play for teaching and case discussion.
+
+Update 2026-12-01 (night, later): the app shell (folder grants, scan, open, intents, settings, share/save) and the product screens (acknowledgement, study browser, series list, settings) are merged; see [[mobile-slicer-ui]]. Header listing now runs on several threads to speed up opening a study; the measurement on the phone after that change is still missing (NOT proven).
