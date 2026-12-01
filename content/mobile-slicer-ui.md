@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/ui
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/ui, home:dev/mobile-slicer/docs/adr/0012-product-ui-built-by-trunk-old-harness-is-a-build-flag.md]
-reviewed: 2026-12-01T10:31Z
+reviewed: 2026-12-01T12:27Z
 ---
 
 ## What it is
@@ -33,9 +33,13 @@ All logic (which screen, which message, whether an answer is stale, masking, the
 
 Proven on the phone for the export flow: on 2026-12-01 the signed APK was installed fresh on the Motorola edge 50 fusion and release-run steps X01 to X03 (`tools/release_run_export_ui.sh`, started with `tools/release_run.sh --export-ui`) drove the three steps through the screens with real taps and drags on a public CT: every target at least 48 dp in portrait and landscape; a PNG range of 10 slices with a dragged blackout (zero inside the rectangle, neutral names); the anonymised DICOM (466 files re-read by the core, no patient attribute, blackout black); an MP4 (H.264, 40 frames, blackout in a decoded frame). Not driven: the share sheet and the "Add a folder" button of step 3. A later layout change (only the content scrolls, so nothing slides under the system bar) was not run on the phone and is not in the code; today the content scrolls visibly through the strip under the system bar. Evidence is in `docs/evidence/step24ui-20261201/` of the project.
 
+Not proven, final runs of 2026-12-01 (evidence `docs/evidence/step26b-20261201/`): the check that the end of the anonymisation notice in step 2 stays clear of the sticky Continue button (MS-314). With a 28 px margin above the button (`ui/export.css`) the run on the fixed APK still failed step X01: in portrait the notice ends well above the button, in landscape its last sentence is cut off at the bottom of the scroll area (seen on the screenshot). Steps X02 to X05 (anonymised DICOM, MP4, the share sheet MS-311, the Add a folder button MS-312) then started from the wrong screen and did not run for real, so MS-311, MS-312 and MS-314 stay in the backlog. The landscape layout of step 2 is an open fix.
+
 Proven on the phone for the product screens: on 2026-12-01 the signed product APK was installed fresh on the Motorola edge 50 fusion and `tools/release_run.sh --product` was run (run 7: 31 steps passed, 2 failed, 2 manual). Passed: the acknowledgement (P05, P06), the real folder picker and scan list (P07, P08), series list, Android back, the VIEW intent while running (P09, P10, P12), and for step 25 the Settings screen with every section and every target at least 48 dp (P30), the Storage check (`files=3 cache=0 other=3`, P31), default layout and MP4 speed kept across a restart (P32), forgetting a folder and resetting settings through their confirmation panels (P33, P34) and Show acknowledgement again (P35). The run found and fixed four defects (MS-283 to MS-286: button accessible names, bottom mask, 48 dp check box, safe-area insets after a fresh start; the Kotlin part is 5 lines in `MainActivity.kt`). Evidence and screenshots: `docs/evidence/step22-20261201/` and `step25-20261201/`. Requirement rows MS-58, MS-81 and MS-240 moved into REQUIREMENTS.md on that evidence.
 
-Not proven on the phone: About down to the last library of the licence list (step P36 failed on its own wording check, the check was fixed and not run again, so MS-239 and MS-86 stay in the backlog), the OFF effect of Open all images anonymised on this data (the public sets carry no description, so the series stays "Series 1"), a ZIP opened and closed leaving the storage audit unchanged, finger-based scrolling and TalkBack.
+Proven later the same day on the product run of the old APK (32 steps passed, 5 failed, the five being the export steps above): About down to the last library of the licence list (P36, the last row `zmij 1.0.23` seen on a screenshot, dark and English) and Settings (P30), so MS-239 and MS-86 moved into REQUIREMENTS.md; the position with Open all images anonymised off (V10, MS-310, MS-212) is in [[mobile-slicer-viewer]].
+
+Not proven on the phone: the OFF effect of Open all images anonymised on this data (the public sets carry no description, so the series stays "Series 1"), a ZIP opened and closed leaving the storage audit unchanged, finger-based scrolling and TalkBack.
 
 ## Where it sits in the pipeline
 Inside [[mobile-slicer]], on top of the app shell, which answers its commands; the viewer step will replace the placeholder screen. Built by [[claude-code]] at Giovanni's request.
