@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer-spike
 fed_by: [giovanni, claude-code]
 feeds: [phone]
 sources: [home:dev/mobile-slicer-spike/REPORT.md, home:dev/ideas/mobile-slicer-design.md, home:dev/ideas/mobile-slicer.md]
-reviewed: 2026-12-01T02:24Z
+reviewed: 2026-12-01T03:23Z
 ---
 
 ## What it is
@@ -20,6 +20,8 @@ Three terms first. A **DICOM** file ([Digital Imaging and Communications in Medi
 Version 1.0 is meant to do this: open a single file, a folder, a folder with a DICOM index file (DICOMDIR) or a ZIP archive; scroll through the slices; set the window (brightness and contrast for a tissue type, such as lung or bone); show MPR; and export as anonymised DICOM (the Basic Profile of the DICOM standard, with new identifiers), PNG or JPG pictures, or an MP4 video of the slices. Before an export the user can black out burned-in text by hand. Export goes to other apps through the Android share menu or into a folder. Everything is processed on the phone; nothing leaves it unless the user shares an export. The first screen is an acknowledgement that the app is for teaching, training and case discussion and not for diagnosis or treatment decisions. The reason for that wording: software meant for diagnosis counts as a medical device under the European Medical Device Regulation, the largest risk the idea file lists. Later versions (not 1.0) add segmentation (1.1) and download from a hospital image archive (1.2); an iPhone version as a single downloadable web page file would follow Android.
 
 Status on 2026-12-01. Giovanni approved the design on 2026-11-30. Phase 0, a throwaway test program called the spike, finished on 2026-12-01 and its report exists. Phase 1 (create the real repository) waits until Giovanni has read the report. No repository for the real app exists yet: the planned folder is `~/dev/mobile-slicer` and a private GitHub repository. The spike lives in `~/dev/mobile-slicer-spike`, outside any repository, and is meant to be thrown away. The design and the idea file (decisions F1 to F33 and B1 to B10) are in `~/dev/ideas/`.
+
+Update 2026-12-01 (night): the repository `~/dev/mobile-slicer` now exists and its image core has started. Plan steps 14 and 15, reading and decoding of DICOM files, folders, DICOMDIR and ZIP, are written and tested; see [[mobile-slicer-dicom-reader]]. Nothing of it was run on the phone yet.
 
 Dates in the plan: a closed test on Google Play (12 testers for 14 days) from 2027-01-31, public release by 2027-02-28. The release date may slip if Google's identity check for a new personal developer account takes long; the account does not exist yet.
 
