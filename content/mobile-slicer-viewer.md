@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/ui/src/viewer
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/ui]
-reviewed: 2026-12-01T09:12Z
+reviewed: 2026-12-01T10:31Z
 ---
 
 ## What it is
@@ -32,7 +32,9 @@ Speed numbers (frame gaps while scrolling, plane-change time, load time) leave t
 
 For the export step (the app-side commands are described in [[mobile-slicer-export]]): `Model::export_context(anonymised)` returns the plane, slice, window, invert and anonymised flag; the Export button in the `viewer-export-slot` element passes it to the export flow, which also borrows the viewer's shader (`gl_snapshot` in `gl.js`) to draw the blackout preview.
 
-Not proven on the phone: on 2026-12-01 the phone lock was still held by an orphaned `adb logcat` process after waiting about 20 minutes, so the release run with the viewer steps (`tools/release_run_viewer.sh`, V01 to V10; signed APK (Android Package) built) was not run. The GLSL shader was never compiled on any GPU; WebGL, gestures, pinch, orientation on screen, speed and memory are unproven. Only the Rust parts are proven (laptop tests and the quality gate).
+Proven on the phone: on 2026-12-01 the signed APK (Android Package) was installed fresh on the Motorola edge 50 fusion and the viewer steps of `tools/release_run.sh --product` ran for real (run 7). Passed: load into the texture and axial in layout A (V01), one-finger scroll by adb swipe (V02), coronal and sagittal (V03), layout B in portrait and landscape (V04), window presets, drag and invert (V06), the crosshair (V07), the anonymised overlay (V08) and peak memory (V09). So the shader compiled and drew on the phone's GPU. Measured, quoted from the run: 466-slice CT 233 MB in 1828 ms; 1011-slice CT 506 MB in 3153 ms with a peak PSS of 739 MB; plane change 12.3 to 17.7 ms tap to drawn; frame gaps of an adb swipe median 8400 us (an adb swipe, not a finger). 60 fps and 100 ms are proposed targets and are not claimed met. Evidence: `docs/evidence/step23-20261201/`. Requirement rows MS-65, MS-66, MS-71 and MS-73 moved into REQUIREMENTS.md on it.
+
+Not proven on the phone: two-finger pinch zoom and pan and the double-tap reset (V05 stayed manual: the sendevent pinch made no zoom change), the table position with anonymised off (V10 failed, cause open), WebGL output against the Rust reference (MS-74), MR, X-ray and ultrasound sets drawn with the right markers, ultrasound cine and the X-ray and ultrasound layout rules (MS-70, MS-72), finger scrolling feel.
 
 ## Where it sits in the pipeline
 Opened by [[mobile-slicer-ui]] after a series has been loaded by the app shell; reads the volume from the app's `vol` address. Built by [[claude-code]] at Giovanni's request.
