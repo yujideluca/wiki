@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/app/src/exports
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/docs/APP-COMMANDS.md, home:dev/mobile-slicer/DESIGN.md]
-reviewed: 2026-12-01T09:12Z
+reviewed: 2026-12-01T12:30Z
 ---
 
 ## What it is
@@ -29,7 +29,7 @@ Plain Rust in `app/src/exports/` (arguments, names, the ZIP writer, the run loop
 
 A side finding of the phone run: the storage audit (the command that counts the files the app keeps in its private storage, used to prove that no study is written to disk) had been looking in a folder the app cannot read on Android, so it always printed 0. It now looks in the package folder, counts the share cache as `cache` and logs how many entries it saw (`seen`), so "0" can no longer mean "could not look" (requirement MS-264). On the phone it now shows a few app files, web-view cache files and other folders, so the settings step of the release run (written earlier, expecting 0 in `other`) has to be adjusted.
 
-Proven on the real phone (Motorola edge 50 fusion, signed APK (Android Package) installed fresh, public CT of 466 slices): PNG and JPG with a blackout (rectangle exactly 0 in the PNG), MP4 with `ffprobe` showing H.264, 40 frames, 2.0 s and a decoded frame with the blackout, anonymised DICOM ZIP re-read by the core (466 files, no identifying attribute, one study, rectangle black in every slice), cancel leaving nothing, share cache 1 file then 0 after `clear_exports`, a misspelt field refused. Evidence: `docs/evidence/step24-20261201/`. Not proven: the `mp4_unsupported` path on a phone without an encoder, and the share sheet handing the file to a receiving app (the sheet opened and was closed).
+Proven on the real phone (Motorola edge 50 fusion, signed APK (Android Package) installed fresh, public CT of 466 slices): PNG and JPG with a blackout (rectangle exactly 0 in the PNG), MP4 with `ffprobe` showing H.264, 40 frames, 2.0 s and a decoded frame with the blackout, anonymised DICOM ZIP re-read by the core (466 files, no identifying attribute, one study, rectangle black in every slice), cancel leaving nothing, share cache 1 file then 0 after `clear_exports`, a misspelt field refused. Evidence: `docs/evidence/step24-20261201/`. Not proven: the `mp4_unsupported` path on a phone without an encoder, and the share sheet handing the file to a receiving app (the sheet opened and was closed). The harness run repeated the PNG, JPG, MP4, DICOM and cancel steps in the final run of 2026-12-01 with no failure (evidence `docs/evidence/step26b-20261201/`); the export screens' own checks of the Share button, the Add a folder button and the layout are not proven (see [[mobile-slicer-ui]]).
 
 ## Where it sits in the pipeline
 Reads the open volume and series from the session of [[mobile-slicer]]; built on the core exporters (anonymiser, blackening, PNG/JPG/DICOM writers). Run on the phone by `tools/release_run.sh --export`. Built by [[claude-code]] at Giovanni's request.
