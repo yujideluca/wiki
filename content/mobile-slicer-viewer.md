@@ -30,7 +30,7 @@ All decisions are plain Rust in `ui/src/viewer/*.rs` with tests that run on the 
 
 Speed numbers (frame gaps while scrolling, plane-change time, load time) leave the page only through the `viewer_stat` command of the app, which writes `SLICER viewer_*` lines to the log; the page never uses the browser console.
 
-For the export step: `Model::export_context(anonymised)` returns the plane, slice, window, invert and anonymised flag; the toolbar contains the `viewer-export-slot` element to fill.
+For the export step (the app-side commands are described in [[mobile-slicer-export]]): `Model::export_context(anonymised)` returns the plane, slice, window, invert and anonymised flag; the toolbar contains the `viewer-export-slot` element to fill.
 
 Not proven on the phone: on 2026-12-01 the phone lock was still held by an orphaned `adb logcat` process after waiting about 20 minutes, so the release run with the viewer steps (`tools/release_run_viewer.sh`, V01 to V10; signed APK (Android Package) built) was not run. The GLSL shader was never compiled on any GPU; WebGL, gestures, pinch, orientation on screen, speed and memory are unproven. Only the Rust parts are proven (laptop tests and the quality gate).
 
