@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/app/src/exports
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/docs/APP-COMMANDS.md, home:dev/mobile-slicer/DESIGN.md]
-reviewed: 2026-12-02T02:16Z
+reviewed: 2026-12-04T22:03Z
 ---
 
 ## What it is
@@ -38,3 +38,6 @@ Reads the open volume and series from the session of [[mobile-slicer]]; built on
 
 ## Who receives its output
 The person using the phone (files in a granted folder or the share sheet) through the export screens of the app ([[mobile-slicer-ui]]), which show the progress, the result and a plain sentence for each error code (for example `mp4_unsupported`: this phone cannot make videos).
+
+Short consecutive CT through the screens (2026-12-04, release-run step X06, requirement MS-422, run `testdata-out/20261204T211022Z`): the owner had reported that the export buttons did not work, with a zip of scattered slices. The test data builder now makes `zips/ct40.zip` (`tools/testdata/make_zips.py`, MS-421): 40 consecutive slices of the public pancreas CT sorted by position, 0.5 mm apart, never committed. Opened from the list, every export button worked on the signed APK: PNG of the shown slice, JPG, MP4 of slices 5 to 24 (H.264, 20 frames by `ffprobe`), the anonymised DICOM (a zip of 40 DICOM files) and a PNG with a dragged black box (the box exactly 0), each ending on the "exported" line with a file that was not empty. So the report is not reproduced by a zip of consecutive slices; it needs the owner's scattered-slice zip to look into. Step X05 now forgets the grant of the export-target folder in Settings before it deletes the folder, so the app never lists a dead folder (MS-420).
+
