@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/ui/src/viewer
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/ui]
-reviewed: 2026-12-04T22:03Z
+reviewed: 2026-12-05T13:48Z
 ---
 
 ## What it is
@@ -56,3 +56,4 @@ Proven on the phone on 2026-12-02 for a PET series, a folder opened through its 
 
 Fixes of issues 14 to 19 proven on the phone (2026-12-04, product run `testdata-out/20261204T211022Z` of the project on the freshly installed signed APK, 52 of 52 steps passed, none failed; steps in `tools/release_run_fixes.sh`). M05: the X-ray `xr-covid-dx` (2140 x 2051, above the phone's 3D texture limit of 2048) opens through the 2D texture (`viewer_gl code=6`), the overlay says "Image 1 / 1" with no plane name, a window drag changes W and C, a two-finger pinch zooms, and its PNG export is 2140 x 2051 pixels like the DICOM (MS-340). M06: the big-endian CT `ct-cptac-lscc-bigendian-143` opens with 142 slices, which are stored in the sagittal plane (the viewer opens on the axial cut, 512 slices); the one scout image in another plane is left out and one sentence says so (MS-360). M07: the colour loop `color3d_jpeg_baseline.dcm` opens as "Frame n / 120" with a sentence that explains why there is no window, no Window or Invert button, cine advances the frames and the PNG export is an RGB picture with coloured pixels (MS-361). M08: the study list counts 466 images for the pancreas CT and 227 for the ultrasound loop, lists "CR, MR, NM, US" for the mixed set, and the loop is "Frame n / 227" with no "Axial" (MS-384, MS-385, MS-388, MS-389). V12: "Three views" survives a force-stop (MS-64). P15: after "Clear access" in Android's App info, Storage page, a tap on a study shows exactly "Android no longer lets the app read this. Remove the folder and add it again." and no raw Android text (MS-380). Found while looking at the screenshots: that sentence is drawn at the top of the list, so when the person has scrolled down and taps a row there, nothing visible happens (screenshot `p15-tapped-scrolled`); not fixed. The same single-image export summary still says "slice 1" for an X-ray.
 
+Series that are tilted or unevenly spaced (2026-12-05): the viewer shows such a series only in the plane it was taken in, slice by slice as stored, and the export screen now follows the same rule, so such a series can be exported as PNG, JPG, MP4 and with black boxes in that plane, not only as DICOM; details and the known limits (GitHub issue #31) are in [[mobile-slicer-export]].
