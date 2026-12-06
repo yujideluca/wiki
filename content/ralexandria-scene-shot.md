@@ -1,0 +1,68 @@
+---
+id: ralexandria-scene-shot
+title: scene_shot.py (stills of an animated scene)
+aliases: [scene_shot, tools/scene_shot.py, scene stills]
+kind: program
+project: ralexandria
+status: active
+location: ralexandria:tools/scene_shot.py
+fed_by: []
+feeds: []
+sources: [ralexandria:tools/scene_shot.py, ralexandria:docs/SCENE-BUILD-BRIEF.md, ralexandria:frontend/static/style.css]
+reviewed: 2026-12-06T21:00Z
+memory: []
+---
+
+## What it is
+A Python command in [[ralexandria]] that takes still pictures (PNG files) of one animated scene from the running site, at moments and slider values you choose. It exists because a scene is a drawing that changes with time: to see whether a label covers something at second 4 with the slider at its second choice, someone has to look at that exact moment. The tool does not judge the pictures. Its own description says to look at the files, because the tool proves nothing by itself. It is part of the proof step in [[ralexandria-scene-pipeline]].
+
+## Architecture
+### Context
+person g: Giovanni or a build instance — runs the command and looks at the pictures
+system s: scene_shot.py — opens the site, moves the scene to a time, saves a picture
+external w: Running Ralexandria site — serves the entry page on 127.0.0.1 port 4200 | [[ralexandria]]
+external c: Chrome — a browser, headless on the laptop or on the phone
+external b: Private build app.js — an optional newer build of the front end | [[ralexandria-scene-pipeline]]
+
+g -runs-> s
+s -opens the entry page of-> w
+s -drives and photographs the page in-> c
+s -substitutes the private build into-> c
+b -is served in place of the site's file to-> s
+
+### Containers
+person g: Giovanni or a build instance
+container a: Argument reader — entry, scene id, times, sliders, width, output folder
+container d: Chrome driver — talks to Chrome through its DevTools remote-control socket
+container k: Picture writer — clips the scene box and saves one PNG per time
+store o: Output folder — the PNG files (default data/scene-shots)
+
+g -gives arguments to-> a
+a -configures-> d
+d -captures-> k
+k -writes-> o
+g -looks at-> o
+
+## What it does
+```
+python3 -I tools/scene_shot.py ENTRY SCENE_ID --times 0,2,4.5 [--param 1=2] [--width 390] [--out DIR] [--app FILE]
+```
+It opens `http://127.0.0.1:4200/entry/ENTRY` (the site must already run), waits for the scene box with that id, sets the sliders, moves the time scrubber to each time and writes one picture of the whole scene box (title, caption line and drawing, not the controls) per time. It prints each file name, the slider labels and the caption shown at that time. File names are `SCENE_ID-wWIDTH[-pN_V]-tTIME.png`.
+
+Options: `--times` is a comma list of times (default 0); `--param N=VALUE` sets the scene's N-th own slider (counted from 1; the speed slider is not counted) and can be repeated; `--width` is the window width (390 is a phone, 1200 a wide screen, default 390); `--scale` is the device pixel ratio (default 2, for sharper stills); `--out` is the output folder (default `data/scene-shots`); `--app FILE` shows your own build of the front end (`app.js`) in place of the one the site serves, so a scene can be checked before it is merged; `--port PORT` uses a browser that already runs instead of starting one.
+
+## How it does it
+Without `--port` it starts `google-chrome --headless=new` (Chrome without a window) with a temporary profile and a remote-debugging port, then controls it through the Chrome DevTools protocol (a message channel over a WebSocket, using the Python `websockets` package). It sets the window size, scale and mobile mode from `--width`, and with `--app` it intercepts the request for `app.js` and answers it with the given file.
+
+With `--port` it connects to a Chrome that is already running, takes its tab that shows the site on port 4200 and uses that tab's own width; file names then say `phone` and the width. The command text in the help explains how to reach Chrome on the phone: `adb reverse tcp:4200 tcp:4200` (adb, the Android Debug Bridge, forwards the phone's port 4200 to the laptop's server) and `adb forward tcp:9222 localabstract:chrome_devtools_remote`. The last commit of 2026-12-06 (`ac2fc3f`) added this mode and used it for seven stills on the Motorola phone (stage at 320 px, text 10 px, nothing covered or cut off in those seven, as the commit message says).
+
+Scene time is set through the page's time scrubber, so the scene's drawing for that moment is the one that appears; the page's own scene rules (it does not advance while off screen) are not changed.
+
+## Where it sits in the pipeline
+Used in the proof step of [[ralexandria-scene-pipeline]], after the scene code is built and before it is committed. It reads the site that [[ralexandria]] serves.
+
+## Who receives its output
+The person or Claude instance that looks at the PNG files. Nothing else reads them, and they are not committed.
+
+## Notes
+Verified this session: `python3 -I tools/scene_shot.py --help` runs and prints the options above. A full picture-taking run was not repeated for this page. The exact option defaults are read from the source.
