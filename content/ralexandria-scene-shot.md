@@ -8,13 +8,13 @@ status: active
 location: ralexandria:tools/scene_shot.py
 fed_by: []
 feeds: []
-sources: [ralexandria:tools/scene_shot.py, ralexandria:docs/SCENE-BUILD-BRIEF.md, ralexandria:frontend/static/style.css]
-reviewed: 2026-12-06T21:00Z
+sources: [ralexandria:tools/scene_shot.py, ralexandria:docs/SCENE-BUILD-BRIEF.md, ralexandria:frontend/static/style.css, ralexandria:tools/review.py, ralexandria:docs/REQUIREMENTS.md]
+reviewed: 2026-12-06T23:27Z
 memory: []
 ---
 
 ## What it is
-A Python command in [[ralexandria]] that takes still pictures (PNG files) of one animated scene from the running site, at moments and slider values you choose. It exists because a scene is a drawing that changes with time: to see whether a label covers something at second 4 with the slider at its second choice, someone has to look at that exact moment. The tool does not judge the pictures. Its own description says to look at the files, because the tool proves nothing by itself. It is part of the proof step in [[ralexandria-scene-pipeline]].
+A Python command in [[ralexandria]] that takes still pictures (PNG files) of one animated scene from the running site, at moments and slider values you choose. It exists because a scene is a drawing that changes with time: to see whether a label covers something at second 4 with the slider at its second choice, someone has to look at that exact moment. The tool does not judge the pictures. Its own description says to look at the files, because the tool proves nothing by itself. It is part of the proof step in [[ralexandria-scene-pipeline]]. Since 2026-12-06 the reviewers of the scene review may run it too: it is among the fixed commands that the review tool `tools/review.py` allows its reviewer instances (requirement RV-3), so a reviewer can take stills of a scene and look at them without being able to edit any file.
 
 ## Architecture
 ### Context
@@ -59,10 +59,10 @@ With `--port` it connects to a Chrome that is already running, takes its tab tha
 Scene time is set through the page's time scrubber, so the scene's drawing for that moment is the one that appears; the page's own scene rules (it does not advance while off screen) are not changed.
 
 ## Where it sits in the pipeline
-Used in the proof step of [[ralexandria-scene-pipeline]], after the scene code is built and before it is committed. It reads the site that [[ralexandria]] serves.
+Used in the proof step of [[ralexandria-scene-pipeline]], after the scene code is built and before it is committed. Also used in the reviews of scenes (K6 of the scene questions asks for the stills as a learner sees them). It reads the site that [[ralexandria]] serves.
 
 ## Who receives its output
-The person or Claude instance that looks at the PNG files. Nothing else reads them, and they are not committed.
+The person or Claude instance that looks at the PNG files: the build instance, and the reviewer instance of a review of the scene (the one review of an entry or a scene review, see [[ralexandria-scene-pipeline]]). Nothing else reads them, and they are not committed.
 
 ## Notes
 Verified this session: `python3 -I tools/scene_shot.py --help` runs and prints the options above. A full picture-taking run was not repeated for this page. The exact option defaults are read from the source.
