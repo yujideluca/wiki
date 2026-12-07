@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/core/src
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/core/src, home:dev/mobile-slicer/docs/adr/0021-a-4d-series-is-split-only-by-a-field-that-proves-the-grouping.md, home:dev/mobile-slicer/docs/REQUIREMENTS.md, home:dev/mobile-slicer/core/src/dicom/volumes.rs, home:dev/mobile-slicer/core/src/dicom/header.rs, home:dev/mobile-slicer/core/src/dicom/series.rs]
-reviewed: 2026-12-07T22:53Z
+reviewed: 2026-12-07T23:02Z
 ---
 
 ## What it is
