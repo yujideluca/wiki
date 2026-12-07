@@ -1,7 +1,7 @@
 ---
 id: ralexandria-scene-pipeline
 title: Ralexandria scene pipeline (references, build, stills, scene review)
-aliases: [scene references, SCENE-REFERENCE-BRIEF, SCENE-BUILD-BRIEF, SCENE-REPAIR-BRIEF, scenes after references, scene review, RX-86, RX-87, RV-20, RV-21]
+aliases: [scene references, SCENE-REFERENCE-BRIEF, SCENE-BUILD-BRIEF, SCENE-REPAIR-BRIEF, scenes after references, scene review, RX-86, RX-87, RX-88, RV-20, RV-21]
 kind: process
 project: ralexandria
 status: active
@@ -69,6 +69,8 @@ It turns a requirement ("the scene must show this") into a scene that looks like
 - `pet-attenuation`: whether a photon pair is lost now depends on the length of its whole line through the body, not on the depth of its starting point.
 - `pet-annihilation-coincidence`: the time window is slowed by the same factor as the photons (6 scene seconds, a little longer than the 5 seconds a photon takes to cross the ring).
 - `pet-fdg-trapping`: captions and timings corrected.
+
+**Name of the atom in `pet-annihilation-coincidence` (2026-12-07 UTC, commit `e7ee75e`, requirement RX-88).** A fault that the scene review had not removed was left open for Giovanni's decision, and he answered that it is to be repaired: in this scene the name "F-18" of the fluorine atom was written across the outline of the body when the slider "Annihilation (true events)" stood on "midway". The cause: the function `nameSpots` in `frontend/src/SceneCoincidenceParts.elm` wrote the name at one fixed place above the atom and checked nothing, and with "midway" the atom lies only 10 units under the outline. The new test showed a second case nobody had named: with "off centre" the name came closer than 1.5 units to the outline. Now `nameSpots` tries six places in a fixed order (above the atom towards the middle of the body, the same farther in or 2 units lower, then below the atom on the outer or the inner side) and takes the first that is free. Free means inside the body, 1.5 units away from the outline and from the positron's path, 5.5 from the middle of the atom, 3.5 from the middle of the electron and 1 from the names "e+" and "e-". With "off centre" the second place is taken, with "midway" the fifth; the random and the scattered event keep the old place. Requirement RX-88 states this and its test in `frontend/tests/SceneTests.elm` checks all four kinds of event with both places; the test failed on the old code. The description of the scene in the entry did not change, so no new scene review is due (RV-21 looks at the description). Proof: Elm tests and the quality gate passed, the CI run of the commit is green, and stills were looked at from headless Chrome (width 390: "midway" at 0, 2.6 and 3.2 seconds, "off centre" at 2.6 seconds, the random event at 3.9 seconds; width 1200: "midway" at 3.2 seconds) and from Chrome on Giovanni's phone (432 pixels wide: "midway" at 0, 2.6, 3.2 and 3.9 seconds, "off centre" at 2.6 seconds, the random event at 3.9 seconds). Not done: nobody watched the scene play on the phone, and the scattered event and the event with time of flight were not looked at again (the test covers them; the scattered event keeps its old place).
 
 ## Where it sits in the pipeline
 It sits inside the writing of a physics or technology entry of [[ralexandria]]: the entry's text, sources and figures come first, then the scene references and the scenes, then the self-check and the one review, which checks the scenes too. The entry is not finished without its scenes. The stills come from [[ralexandria-scene-shot]].
