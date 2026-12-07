@@ -9,7 +9,7 @@ location: ralexandria:tools/scene_shot.py
 fed_by: []
 feeds: []
 sources: [ralexandria:tools/scene_shot.py, ralexandria:docs/SCENE-BUILD-BRIEF.md, ralexandria:frontend/static/style.css, ralexandria:tools/review.py, ralexandria:docs/REQUIREMENTS.md]
-reviewed: 2026-12-07T01:18Z
+reviewed: 2026-12-07T03:01Z
 memory: []
 ---
 
@@ -55,6 +55,8 @@ Options: `--times` is a comma list of times (default 0); `--param N=VALUE` sets 
 Without `--port` it starts `google-chrome --headless=new` (Chrome without a window) with a temporary profile and a remote-debugging port, then controls it through the Chrome DevTools protocol (a message channel over a WebSocket, using the Python `websockets` package). It sets the window size, scale and mobile mode from `--width`, and with `--app` it intercepts the request for `app.js` and answers it with the given file.
 
 With `--port` it connects to a Chrome that is already running, takes its tab that shows the site on port 4200 and uses that tab's own width; file names then say `phone` and the width. The command text in the help explains how to reach Chrome on the phone: `adb reverse tcp:4200 tcp:4200` (adb, the Android Debug Bridge, forwards the phone's port 4200 to the laptop's server) and `adb forward tcp:9222 localabstract:chrome_devtools_remote`. The last commit of 2026-12-06 (`ac2fc3f`) added this mode and used it for seven stills on the Motorola phone (stage at 320 px, text 10 px, nothing covered or cut off in those seven, as the commit message says).
+
+**Without `--app` the tool shows the build that the running site serves** (`frontend/static/app.js`, made by `tools/build.sh`). If a scene was merged and the front end was not rebuilt and the site not restarted (`systemctl --user restart ralexandria`), the page does not hold the scene and the tool stops with "no scene <id> on the page". This happened in the scene review of `bone-scintigraphy-1` on 2026-12-07 (UTC): the reviewers got no stills, and the repair instances used `--app` with their own builds. So after a scene merge, rebuild and restart before a review, or pass `--app` with a fresh build; the rule is in [[ralexandria-scene-pipeline]].
 
 Scene time is set through the page's time scrubber, so the scene's drawing for that moment is the one that appears; the page's own scene rules (it does not advance while off screen) are not changed.
 
