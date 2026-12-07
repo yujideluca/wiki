@@ -13,7 +13,7 @@ reviewed: 2026-11-25T17:36Z
 ---
 
 ## What it is
-"Laptop setup" is the collection of everything that is installed and configured on the laptop ([[acer-nitro]]) so that the Claude assistants can do their work. It is not one program but a toolbox: settings for [[claude-code]], the background assistant, helper tools, the Android build tools and the means to reach the laptop from a phone.
+"Laptop setup" is the collection of everything that is installed and configured on the laptop ([[acer-nitro]]) so that the Claude assistants can do their work. It is not one program but a toolbox: settings for [[claude-code]], the background assistant, helper tools, the Android build tools and the means to reach the laptop from a phone. Small desktop repairs are part of it too, for example the [[plasma-panel-watcher]], which restarts the taskbar program after a screen-less moment.
 
 ## Flow
 trigger t1: The assistants need a tool or a setting on the laptop | [[acer-nitro]]
