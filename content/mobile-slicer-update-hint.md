@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/app/src/play_update.rs
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/docs/adr/0020-store-app-learns-of-updates-from-the-google-play-app.md, home:dev/mobile-slicer/docs/APP-COMMANDS.md, home:dev/mobile-slicer/app/src/play_update.rs, home:dev/mobile-slicer/ui/src/update.rs, home:dev/mobile-slicer/app/gen/android/app/src/main/java/io/github/yujideluca/gammadicomviewer/PlayUpdate.kt]
-reviewed: 2026-12-07T20:27Z
+reviewed: 2026-12-07T22:17Z
 ---
 
 ## What it is
@@ -55,6 +55,6 @@ The person using the phone (the section "Update" and the bar "Update ready"), an
 - Before the decision, the library and its three dependencies were found to declare no permission in their manifests (read from Google's Maven repository, the public store of Android libraries).
 
 ### What is not proven yet
-- NOT proven on the phone (requirement MS-480, still open): the library answers only for an app installed from Google Play while a higher versionCode is on its track. The proof needs two releases: version N with the hint, installed from Google Play, then version N+1 on the same track. It must show the dialog once on the Studies screen, keep the Settings row after "No thanks", and show the bar and Restart after the download. Until then the evidence is the laptop tests and the checked build.
-- Open question for Giovanni: whether the Play Console's Data safety form must declare what Google Play receives for the check (device metadata and the app's version, per Google's page for the library). Google's help counts data that libraries send off the phone and names no exemption for Google Play's own libraries. The question is held in `docs/store/data-safety.md`.
-- The public privacy page must be rendered and pushed again when the first version with the hint is released, not before.
+- NOT proven on the phone (requirement MS-480, still open): the library answers only for an app installed from Google Play while a higher versionCode is on its track. The proof needs two releases. The first one with the hint, closed-test release 6, was sent to Google for review on 2026-12-07; the hint can be seen only when a release after 6 is on the same track.
+- The Play Console's Data safety form (the questionnaire behind the "Data safety" box of a store listing) was changed on 2026-12-07, on Giovanni's decision, and sent for review with release 6: the app is declared to collect "App info and performance > Diagnostics" (not shared, encrypted in transit, required, purpose app functionality), because Google Play receives device metadata and the app's version for the check. The form has no type for exactly that data; choosing "Diagnostics" was Claude's mapping. Every answer is listed in `docs/store/data-safety.md` (last section).
+- The public privacy page was regenerated and pushed with release 6 (`tools/render_privacy_page.py`, pages repository commit 7d48925) and serves the paragraph about the update check.
