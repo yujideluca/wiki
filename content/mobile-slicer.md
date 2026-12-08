@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer-spike
 fed_by: [giovanni, claude-code]
 feeds: [phone]
 sources: [home:dev/mobile-slicer-spike/REPORT.md, home:dev/ideas/mobile-slicer-design.md, home:dev/ideas/mobile-slicer.md]
-reviewed: 2026-12-07T01:07Z
+reviewed: 2026-12-08T00:26Z
 ---
 
 ## What it is
@@ -143,3 +143,5 @@ Update 2026-12-07, premium appearance step 1 (main 05fd868, local, not pushed; r
 Update 2026-12-07, update hint (main 98a1a88 of `~/dev/mobile-slicer`; requirements MS-476 to MS-479 done, decision record ADR-0020): the store app now recommends an update by itself when a newer version is on Google Play. It has no internet permission, so it asks the Google Play app on the phone through Google's in-app update library; Google Play looks the version up and downloads it in the background. Four new commands (`update_refresh`, `update_status`, `update_start`, `update_finish`), a Settings section "Update" and a bar "Update ready" with Restart. The build checks still refuse any added permission. NOT proven on the phone (MS-480 is open: it needs the app installed from Google Play in a version with the hint and a higher version on the track); the Play Console Data safety answer is an open question for Giovanni. Details in [[mobile-slicer-update-hint]].
 
 Update 2026-12-07, release 6 (main ca86936): on Giovanni's yes the signed bundle with versionCode 6, the first that contains the update hint, was uploaded to the closed-test track "Alpha" of the Play Console (Google's site for publishing apps) and sent for review together with a changed Data safety form: the app is now declared to collect "App info and performance > Diagnostics", because Google Play receives device metadata and the app version for the update check. Release 5 was already live for testers. The public privacy page was regenerated and pushed. Not run on the phone; the hint itself can be seen only once a release after 6 is on the track. Details: [[mobile-slicer-update-hint]].
+
+Update 2026-12-08, release 7 (main 5e4f7b0): Google approved release 6, and the store app on Giovanni's Motorola phone was updated from 5 to 6 through the Google Play app. On Giovanni's yes the signed bundle with versionCode 7 was then uploaded to the closed-test track "Alpha" and sent to Google for review. It is the first store release that lists a series holding several volumes (for example a diffusion scan with several b-values, the strengths of the diffusion weighting) as one entry per volume, and that opens images lying all at one place as a stack of frames; see [[mobile-slicer-dicom-reader]]. Not run on the phone as a store build: the same code was seen there only in the separately installed test app Gamma Beta. Once Google approves 7, two things can be watched on the phone for the first time: the update hint (the app on version 6 recommending the update to 7, see [[mobile-slicer-update-hint]]) and the per-volume list in a store build.
