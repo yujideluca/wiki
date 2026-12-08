@@ -63,7 +63,7 @@ s4 -> s5
 s5 -> p1
 
 ## What it does
-Nothing of the app exists yet except the spike. This section says what the spike showed. All numbers come from `REPORT.md` in the spike folder: real runs on Giovanni's [[phone]] (Motorola edge 50 fusion, Android 16, Adreno 710 graphics chip) with optimised release builds, unless the report marks them otherwise. The test data is a public, anonymised CT from the Pancreas-CT collection of The Cancer Imaging Archive (TCIA), licence CC BY 3.0 (credit required), 466 slices of 512 by 512 pixels, about 233 MB when uncompressed.
+This section says what the spike showed (the trial build made before the app was written; the app itself exists since December 2026 and is described in the dated paragraphs of this page). All numbers come from `REPORT.md` in the spike folder: real runs on Giovanni's [[phone]] (Motorola edge 50 fusion, Android 16, Adreno 710 graphics chip) with optimised release builds, unless the report marks them otherwise. The test data is a public, anonymised CT from the Pancreas-CT collection of The Cancer Imaging Archive (TCIA), licence CC BY 3.0 (credit required), 466 slices of 512 by 512 pixels, about 233 MB when uncompressed.
 
 ### Is there already a free viewer that does the job?
 Kitware's VolView (a web viewer) runs in Chrome on the phone and shows the CT in four small panes. It has no anonymised export, no MP4 export, no folder scan and no "Open with". So it does not cover the core case and the plan continued. Whether its scrolling is smooth was not proven: only the browser's frame timing was measured.
