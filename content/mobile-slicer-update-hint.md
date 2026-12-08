@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/app/src/play_update.rs
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/docs/adr/0020-store-app-learns-of-updates-from-the-google-play-app.md, home:dev/mobile-slicer/docs/APP-COMMANDS.md, home:dev/mobile-slicer/app/src/play_update.rs, home:dev/mobile-slicer/ui/src/update.rs, home:dev/mobile-slicer/app/gen/android/app/src/main/java/io/github/yujideluca/gammadicomviewer/PlayUpdate.kt]
-reviewed: 2026-12-07T22:17Z
+reviewed: 2026-12-08T01:19Z
 ---
 
 ## What it is
@@ -55,6 +55,6 @@ The person using the phone (the section "Update" and the bar "Update ready"), an
 - Before the decision, the library and its three dependencies were found to declare no permission in their manifests (read from Google's Maven repository, the public store of Android libraries).
 
 ### What is not proven yet
-- NOT proven on the phone (requirement MS-480, still open): the library answers only for an app installed from Google Play while a higher versionCode is on its track. The proof needs two releases. The first one with the hint, closed-test release 6, was sent to Google for review on 2026-12-07; the hint can be seen only when a release after 6 is on the same track.
+- Proven by hand on the phone on 2026-12-08 (requirement MS-480; seen over adb, not by a release-run step): the library answers only for an app installed from Google Play while a higher versionCode is on its track, so the proof needed two releases. Closed-test release 6 was the first with the hint; Google approved release 7 (seen in the Play Console at about 01:05 UTC). On the Motorola the store app was version 6 from Google Play. Opening it showed Google Play's dialog "Update available" by itself on the Studies screen. After the dialog was closed with its X, the row "Update available" with the button Update stayed in Settings, and a restart of the app showed no second dialog. Update from that row, then a study opened: the bar "Update ready" lay over the open viewer and the study stayed open. Restart installed version 7 (installer `com.android.vending`, the Google Play app), and the app came back with the granted folder still granted. Not driven: "No thanks" as a button (this dialog has only X, Learn more and Update) and a download watched while a study scrolls (23 MB were ready within seconds). Seen on the way and left for Giovanni to decide (GitHub issue 49): the bar "Update ready" covers the viewer's Back button and the plane tabs until Restart is tapped.
 - The Play Console's Data safety form (the questionnaire behind the "Data safety" box of a store listing) was changed on 2026-12-07, on Giovanni's decision, and sent for review with release 6: the app is declared to collect "App info and performance > Diagnostics" (not shared, encrypted in transit, required, purpose app functionality), because Google Play receives device metadata and the app's version for the check. The form has no type for exactly that data; choosing "Diagnostics" was Claude's mapping. Every answer is listed in `docs/store/data-safety.md` (last section).
 - The public privacy page was regenerated and pushed with release 6 (`tools/render_privacy_page.py`, pages repository commit 7d48925) and serves the paragraph about the update check.
