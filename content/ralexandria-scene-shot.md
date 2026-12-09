@@ -9,7 +9,7 @@ location: ralexandria:tools/scene_shot.py
 fed_by: []
 feeds: []
 sources: [ralexandria:tools/scene_shot.py, ralexandria:docs/SCENE-BUILD-BRIEF.md, ralexandria:frontend/static/style.css, ralexandria:tools/review.py, ralexandria:docs/REQUIREMENTS.md]
-reviewed: 2026-12-09T16:42Z
+reviewed: 2026-12-09T20:24Z
 memory: []
 ---
 
