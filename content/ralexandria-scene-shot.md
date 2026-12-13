@@ -9,7 +9,7 @@ location: ralexandria:tools/scene_shot.py
 fed_by: []
 feeds: []
 sources: [ralexandria:tools/scene_shot.py, ralexandria:docs/SCENE-BUILD-BRIEF.md, ralexandria:frontend/static/style.css, ralexandria:tools/review.py, ralexandria:docs/REQUIREMENTS.md, ralexandria:docs/adr/0008-load-the-scenes-of-an-entry-on-demand.md]
-reviewed: 2026-12-11T15:08Z
+reviewed: 2026-12-13T19:39Z
 memory: []
 ---
 
@@ -67,4 +67,8 @@ Used in the proof step of [[ralexandria-scene-pipeline]], after the scene code i
 The person or Claude instance that looks at the PNG files: the build instance, and the reviewer instance of a review of the scene (the one review of an entry or a scene review, see [[ralexandria-scene-pipeline]]). Nothing else reads them, and they are not committed.
 
 ## Notes
+A scene that is not yet on the running site (2026-12-13): the tool takes the entry page from the site it opens, so a scene whose `scene` block exists only in a build worktree does not show on `127.0.0.1:4200`. The six build instances of 2026-12-13 each started a second copy of the server from their worktree on another port (the server reads the environment variables `RALEXANDRIA_PORT` and `RALEXANDRIA_CONTENT`, `server/config/runtime.exs`), passed its address with `--site` together with `--build`, and stopped that copy by its process id afterwards. This was reported by those instances and not repeated by the steering session.
+
+Verified on 2026-12-13 (real run against the running site at main 61bb0e2): `python3 -I tools/scene_shot.py lunate-1 lunate-ultrasound-probe --times 6,14,21.5 --width 390` and the same with `--param 1=2 --times 21.5` wrote four pictures and printed the caption of each; two of them were opened and looked at. `tools/scene_shot.py` itself did not change on that day.
+
 Verified this session (2026-12-11): `python3 -I tools/scene_shot.py --help` runs and prints the options `--build`, `--reduced` and `--site` described above, and the option text was compared with the source of `main` at 7a85c71. A full picture-taking run was not repeated for this page. The exact option defaults are read from the source.
