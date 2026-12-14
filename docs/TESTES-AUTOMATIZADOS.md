@@ -1,6 +1,6 @@
 # Automated bug-finding tests: wiki
 
-Last reviewed: a4ceb85 2026-11-01 (staleness/publication scope; the older sections retain their dated review scope)
+Last reviewed: d951f58 2026-12-14 (hold command input scope; the older sections retain their dated review scope)
 Created by the skill `gerar-teste-automatizado` (create mode) in the first maintenance review. Update mode starts from the commit above.
 
 ## Analysis summary
@@ -67,3 +67,23 @@ Observed final backend run: `mix test --cover` ran **95 tests, 0 failures**. Agg
 Commands: `cd server && mix test test/build_test.exs`, `cd server && mix test --cover`, and the production `tools/pipeline-check.sh`. Traceability covers 75 requirements; the generated matrix must be included with the commit.
 
 Maintenance proposals, not yet created as issues: P2 expand command-interface/Git recovery coverage toward the existing measurement threshold (the P3 proposal to upgrade the pinned `pipeline-check` v0.4.0 to v0.5.0 was done on 2026-11-06). Existing privacy recommendations above are historical; the current gate checks the privacy-pattern copy against workflow-memory's shared list. No dependency upgrade, gate-limit change or unrelated privacy redesign was performed here.
+
+## Hold command input audit, 2026-12-14
+
+Update scope: the code added since the last record that has no bug-finding test of its own: `Wiki.Content.Hold` and the `wiki hold` / `wiki release` command (UP-10, UP-11, commits 252a04c and 20102bc). Observed: the existing `hold_test.exs` (219 lines) covers the hook behaviour well; the odd inputs of the command were not covered. `Wiki.Content.Memo`, `Stale` and `Sources` have tests from 2026-11-01 to 2026-11-25 and were not re-audited.
+
+| Requirement | Scenario | Expected result | Priority |
+|---|---|---|---|
+| UP-11 | project name `"r1\n"` (Elixir's `$` matches before a final newline) | not a project name, nothing written | Medium |
+| UP-10 | `--hours 0.0001` (rounds to zero seconds) | refused; a marker whose expiry equals its start is read as broken, so the command would have said "holding" and held nothing | Medium |
+| UP-10 | 72 hours accepted, 72.01 and 0 refused | boundary | Medium |
+| UP-11 | reason that is not valid UTF-8 | error message, not a crash of the escript | Low |
+| UP-10 | `--hours abc` | exit 2, nothing written | Low |
+
+File: `server/test/hold_input_test.exs` (5 tests, tagged REQ UP-10 / UP-11; its scratch folder and `WIKI_STATE_DIR` come from `ContentCase`, so the real state directory is never touched).
+
+Observed before the fix: 3 of the 5 tests failed (the trailing newline name was accepted, the 0.0001 hours hold was written with expiry equal to start, and an invalid-byte reason raised `ErlangError {:invalid_byte, 255}`). After the fix in `server/lib/wiki/content/hold.ex` (`\A..\z` instead of `^..$`; refuse hours that round to zero seconds; refuse a reason that is not valid text) all 5 pass. No mutation tool for Elixir is installed.
+
+Observed: `cd server && mix test --cover`: 123 tests, 0 failures after the change (118 before); total line coverage 88.03 % before (the 90 % threshold is still not met, exit 3): `Wiki.CLI` 57.7 %, `Wiki.Content.Git` 63.6 %, `Wiki.Web.Router` 82.7 %, `Wiki.Content.Sources` 84.2 %, `Hold` 92.7 %. Debt issue yujideluca/wiki#7 (coverage in the gate, CLI paths).
+
+Hypotheses, not tested: the `build`/`publish` paths of `Wiki.CLI` (git push, Elm build) are only exercised by the real gate and by real publishes; the session cookie is not revocable server side (logout only drops the browser's copy; a stolen cookie stays valid until its 30-day expiry).

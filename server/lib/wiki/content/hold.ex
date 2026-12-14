@@ -22,7 +22,7 @@ defmodule Wiki.Content.Hold do
   defp file(project), do: Path.join(dir(), project <> ".json")
 
   @doc "A project is a repository folder name under the dev root: letters, digits, dot, dash, underscore."
-  def valid_project?(project), do: is_binary(project) and Regex.match?(~r/^[A-Za-z0-9][A-Za-z0-9._-]*$/, project)
+  def valid_project?(project), do: is_binary(project) and Regex.match?(~r/\A[A-Za-z0-9][A-Za-z0-9._-]*\z/, project)
 
   @doc """
   Writes (or renews) the hold of `project`. Options: `:started` (unix time, default now), `:hours` (default 12).
@@ -34,7 +34,12 @@ defmodule Wiki.Content.Hold do
 
     cond do
       not valid_project?(project) -> {:error, "not a project name: #{inspect(project)}"}
-      not (is_number(hours) and hours > 0 and hours <= @max_hours) -> {:error, "the hours must be above 0 and at most #{@max_hours}"}
+      not (is_number(hours) and hours > 0 and hours <= @max_hours and round(hours * 3600) > 0) ->
+        {:error, "the hours must be above 0 (at least one second) and at most #{@max_hours}"}
+
+      not (is_nil(reason) or (is_binary(reason) and String.valid?(reason))) ->
+        {:error, "the reason must be valid text"}
+
       true ->
         hold = %{"project" => project, "reason" => reason || "", "started" => started, "expires" => started + round(hours * 3600)}
         tmp = file(project) <> ".tmp#{System.pid()}.#{System.unique_integer([:positive])}"
