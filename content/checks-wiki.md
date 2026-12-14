@@ -8,7 +8,7 @@ status: active
 fed_by: []
 feeds: []
 sources: [wiki:tools/quality_gate.sh, wiki:pipeline-check.toml, wiki:CLAUDE.md, wiki:docs/REQUIREMENTS.md, wiki:.github/workflows/quality-gate.yml, wiki:server/test/map_css_test.exs]
-reviewed: 2026-11-25T17:52Z
+reviewed: 2026-12-14T16:37Z
 ---
 
 ## What it is
@@ -22,7 +22,7 @@ The gate has five steps: (1) Elixir tests (checker, build, staleness, hook, publ
 The stylesheet regression test in `server/test/map_css_test.exs` checks MP-10: globe labels must not override the map's text-selection blocking or use a text cursor. It is part of the Elixir test step.
 
 ## How it does it
-CI (continuous integration) runs the gate in `ci` mode, which skips the checks that need other private repositories ([[wiki-quality-gate]]). The job `gate` is a required check on `main`. Publishing uses `wiki publish`, which refuses on any `wiki check` problem ([[wiki-cli]]).
+CI (continuous integration) runs the gate in `ci` mode, which skips the checks that need other private repositories ([[wiki-quality-gate]]). The job `gate` is a required check on `main`. Its GitHub actions moved on 2026-12-14 to versions that run on Node 24 (checkout v7, setup-node v7, cache v6, upload-artifact v7; before, version 4 on the deprecated Node 20), and the same commit's run was green. As of that date the gate ran 123 Elixir tests and 193 Elm tests, all passing (checked again by running them on 2026-12-14); `mix test --cover` measured 88.03 % line coverage before the hold-input tests were added, below the 90 % threshold, which is not part of the gate (debt issue 7, with the rule that the test scratch folder in `server/test/support/content_case.ex` is made by hand and not checked). Publishing uses `wiki publish`, which refuses on any `wiki check` problem ([[wiki-cli]]).
 
 ## Where it sits in the pipeline
 It is a layer-3 page of [[code-security-pipeline]]: the shared ideas are in [[quality-gate-explained]] and the whole list is in [[checker-catalog]].

@@ -10,7 +10,7 @@ fed_by: [claude-code, project-template]
 feeds: []
 sources: [wiki:docs/2026-10-22-wiki-design.md, wiki:DESIGN.md, wiki:docs/REQUIREMENTS.md, wiki:docs/adr]
 memory: [#f1e117]
-reviewed: 2026-11-25T17:52Z
+reviewed: 2026-12-14T16:37Z
 ---
 
 ## What it is
@@ -109,9 +109,9 @@ The design file `DESIGN.md` keeps the C4 diagrams and a decision log, newest fir
 Continuous integration (CI) means automatic checks on every push. The workflow `quality-gate.yml` on GitHub installs Erlang, Elixir, Node and Elm and runs the gate through `pipeline-check` on every push and pull request. A commit reaches `main` only after the gate is green on that exact commit.
 
 ### Maintenance
-Technical debt is tracked as GitHub issues labelled `debt` (P1 to P3) under the [[maintenance-policy]]. The [[monthly-architecture-review]] checks the project every month; the next is due 2026-11-22.
+Technical debt is tracked as GitHub issues labelled `debt` (P1 to P3) under the [[maintenance-policy]]. The [[monthly-architecture-review]] checks the project every month; the last was done on 2026-12-14 (a month late) and the next is due 2027-01-14. That review ran `pipeline-check` v0.8.0 (0 failures, 1 warning: `frontend/src/MapView.elm` has 647 of its 800 allowed lines), fixed three input defects of `wiki hold` ([[wiki-hook-stop]]) and moved the GitHub actions of the CI to Node 24 versions ([[wiki-quality-gate]]), and opened four debt issues: 4 (P2) Plug 1.20.3 and hpax 1.1.0 have published security advisories (`mix hex.audit`; the router uses no `Plug.Parsers` and the server listens on the local address only, so they are not reachable, but they are listed); 5 (P3) the size of `MapView.elm`; 6 (P3) `DESIGN.md` is behind the code (no decision rows for the hold feature and the Plug and Bandit upgrade, a containers diagram that misses several modules, and it still says the repository is private although it is public); 7 (P3) backend line coverage of 88 % against a 90 % threshold that is not in the gate. The update for issue 4 (plug 1.20.6, bandit 1.16.0, hpax 1.1.1) exists only on the local branch `deps-advisories`: it is not merged and not deployed, and it has not been run under a real server yet.
 
 ## Notes
-The 2026-11-01 staleness audit is recorded in `docs/2026-11-01-wiki-stale-audit.md` and architecture decision record 0009. Publication now checks review claims; one session cannot clear another's pending documentation merely by publishing. Local `wiki:` sources follow `WIKI_ROOT`, and independent processes use distinct temporary state paths. The standard gate passed 95 backend tests and 89 interface tests. Separate line-coverage measurement found 88.46%, below its unchanged 90% measurement threshold; that gap and the pinned-tool upgrade are maintenance proposals, not silently changed limits.
+The 2026-11-01 staleness audit is recorded in `docs/2026-11-01-wiki-stale-audit.md` and architecture decision record 0009. Publication now checks review claims; one session cannot clear another's pending documentation merely by publishing. Local `wiki:` sources follow `WIKI_ROOT`, and independent processes use distinct temporary state paths. On 2026-12-14 the tests were 123 backend tests and 193 interface tests, all passing. Separate line-coverage measurement found 88.03% (measured before the hold-input tests were added), below its unchanged 90% measurement threshold; that gap is maintenance proposal 7, not a silently changed limit.
 
 Cloud skill-sync freshness uses the manifest’s last content-change time instead of routine metadata write times (ST-7). The rule, its conservative fallback and the watched skill files are described in [[wiki-stale]].
