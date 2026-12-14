@@ -9,7 +9,7 @@ location: QuizApp:tools/mutation_check.py
 fed_by: []
 feeds: [quizapp-quality-gate]
 sources: [QuizApp:tools/mutation_check.py, QuizApp:core/src/main/java/dev/yuji/quiz/content/FspCase.kt]
-reviewed: 2026-11-07T13:23Z
+reviewed: 2026-12-14T16:25Z
 ---
 
 ## What it is

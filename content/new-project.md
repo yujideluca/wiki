@@ -8,7 +8,7 @@ status: active
 fed_by: [skill-brainstorming]
 feeds: []
 sources: [project-template:README.md]
-reviewed: 2026-10-24T22:03Z
+reviewed: 2026-12-14T16:25Z
 ---
 
 ## What it is

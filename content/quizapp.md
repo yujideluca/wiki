@@ -9,7 +9,7 @@ location: QuizApp:
 fed_by: [claude-code, project-template]
 feeds: [quizweb]
 sources: [QuizApp:DESIGN.md, QuizApp:CLAUDE.md, QuizApp:docs/adr, QuizApp:docs/REQUIREMENTS.md, QuizApp:tools/quality_gate.sh, QuizApp:app/build.gradle.kts]
-reviewed: 2026-11-18T14:26Z
+reviewed: 2026-12-14T16:25Z
 ---
 
 ## What it is
@@ -101,7 +101,7 @@ How this project follows the golden path of [[project-template]].
 6. **Decisions are written where the code is**: decision log with its type, an architecture decision record for structural ones, the C4 diagrams in `DESIGN.md` change in the same commit.
 
 ### Decisions
-14 architecture decision records (ADRs, short notes that keep the reasons for a decision) in `docs/adr/`, [[quizapp-adrs]]: Kotlin with Jetpack Compose; a pure scheduler with an injected clock; an update feed with an in-app updater; two release channels (beta first); a web twin; spacing rules as requirements; requirements first; a pure core module; progress backup as one file; promotion after updated tests; a downloadable question pool; a program that measures and a skill that judges; simulated FSP cases as a sixth mode built from one template. `DESIGN.md` also holds the decision log.
+15 architecture decision records (ADRs, short notes that keep the reasons for a decision) in `docs/adr/`, [[quizapp-adrs]]: Kotlin with Jetpack Compose; a pure scheduler with an injected clock; an update feed with an in-app updater; two release channels (beta first); a web twin; spacing rules as requirements; requirements first; a pure core module; progress backup as one file; promotion after updated tests; a downloadable question pool; a program that measures and a skill that judges; simulated FSP cases as a sixth mode built from one template; the main branch protected for the owner too, reached only through `tools/push_main.sh`. `DESIGN.md` also holds the decision log.
 
 ### Requirements
 40 requirements in `docs/REQUIREMENTS.md` ([[quizapp-requirements]]), grouped by prefix (spacing rules SP, scheduling and daily goal DG, question pool QP, backup PE, updates UP, FSP cases FS and more). Each has a test tagged `REQ <ID>`, and the traceability check ([[check-traceability]]) fails when one has none.
@@ -113,4 +113,4 @@ How this project follows the golden path of [[project-template]].
 Continuous integration (CI) means automatic checks on every push. The workflow `quality-gate.yml` runs the gate on GitHub for every push ([[quizapp-ci]]); after pushing, the run must be green.
 
 ### Maintenance
-Technical debt is tracked as GitHub issues labelled `debt` (P1 to P3) under the [[maintenance-policy]]. The [[monthly-architecture-review]] checks the project every month; the next is due 2026-11-22.
+Technical debt is tracked as GitHub issues labelled `debt` (P1 to P3) under the [[maintenance-policy]]. The [[monthly-architecture-review]] checks the project every month; the last one ran on 2026-12-14 (late: it was due 2026-11-22) and the next is due 2027-01-14. That review found and fixed one latent fault (the score of an FSP case without steps, [[fsp-case]]), brought the architecture diagrams in `DESIGN.md` up to date with the FSP mode and the in-app updater, and opened issue 12 (priority P3): the release APK (Android Package, the installable app file) of 2026-11-07 is 2,455,050 of its 3,000,000 bytes, a warning from the program check at 80 %. Issue 6 (`StudyViewModel.kt`, the largest file) is out of date, the file has 312 of 400 allowed lines, and stays open. Not proven in that review: the device acceptance tests, the FSP case screen and the updater (they need the phone) and the mutation run.

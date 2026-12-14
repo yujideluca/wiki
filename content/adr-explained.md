@@ -9,7 +9,7 @@ location: project-template:docs/adr
 fed_by: []
 feeds: []
 sources: [project-template:docs/adr, project-template:DESIGN.md, QuizApp:docs/adr, wiki:docs/adr, workflow-memory:docs/adr, machine-bootstrap:docs/adr, status-quo:docs/adr, codex-pbar:docs/adr, codex-skills:docs/adr, radiology-crawler:docs/adr, pipeline-check:docs/adr, token-thrift:docs/adr]
-reviewed: 2026-12-14T12:32Z
+reviewed: 2026-12-14T16:25Z
 ---
 
 ## What it is

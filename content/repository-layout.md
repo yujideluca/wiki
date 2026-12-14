@@ -8,8 +8,8 @@ status: active
 location: project-template:
 fed_by: []
 feeds: []
-sources: [project-template:README.md, project-template:CLAUDE.md, project-template:pipeline-check.toml, project-template:tools/quality_gate.sh, project-template:.github/workflows/quality-gate.yml]
-reviewed: 2026-11-07T23:42Z
+sources: [project-template:README.md, project-template:CLAUDE.md, project-template:pipeline-check.toml, project-template:tools/quality_gate.sh, project-template:.github/workflows/quality-gate.yml, project-template:docs/TESTES-AUTOMATIZADOS.md]
+reviewed: 2026-12-14T16:25Z
 ---
 
 ## What it is
@@ -25,6 +25,7 @@ The skeleton has these parts:
 - `tools/quality_gate.sh`: the one definition of passing ([[quality-gate-explained]]).
 - `tools/pipeline-check.sh`, `pipeline-check.version` and `pipeline-check.toml`: the runner that fetches the pinned [[pipeline-check]], the version it pins and the limits it enforces.
 - `tools/hooks/pre-push`: the local stand-in for branch protection ([[branch-protection-explained]]).
+- `docs/TESTES-AUTOMATIZADOS.md`: the record of the project's bug-finding test suite, kept by the skill `gerar-teste-automatizado`.
 - `.github/workflows/quality-gate.yml`: the automatic checks on GitHub ([[ci-explained]]).
 
 ## How it does it
