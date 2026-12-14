@@ -8,7 +8,7 @@ location: home:.codex/config.toml
 fed_by: []
 feeds: []
 sources: [home:.codex/config.toml, home:AGENTS.md, home:.codex/AGENTS.md]
-reviewed: 2026-11-25T22:16Z
+reviewed: 2026-12-14T11:05Z
 ---
 
 ## What it is
@@ -18,7 +18,7 @@ Codex is OpenAI's coding assistant that runs in a terminal, the counterpart of [
 It shows the percentages remaining in the five-hour and weekly allowances, tokens used in the current context (`used-tokens`), and the context-window size, next to the task-progress row. Tokens are the text units counted by the model. The context window is how much text one request can hold.
 
 ## How it does it
-Codex's settings file is `~/.codex/config.toml`, written in TOML (a plain-text settings format of `key = value` lines under `[section]` headings). In its `[tui]` section (TUI, terminal user interface, the screen Codex draws in the terminal) the `status_line` list contains `five-hour-limit`, `weekly-limit`, `used-tokens`, `context-window-size` and `task-progress` (checked on 2026-11-25). This matches the four usage values required by the global Codex instructions ([[global-codex-agents]]). A new terminal loads these settings. Context values appear after a request reports usage.
+Codex's settings file is `~/.codex/config.toml`, written in TOML (a plain-text settings format of `key = value` lines under `[section]` headings). In its `[tui]` section (TUI, terminal user interface, the screen Codex draws in the terminal) the `status_line` list contains `five-hour-limit`, `weekly-limit`, `used-tokens`, `context-window-size` and `task-progress` (checked on 2026-11-25 and again on 2026-12-14, after the file was last rewritten on 2026-11-26; the same `[tui]` section also holds `fullscreen_transcript = true`). This matches the four usage values required by the global Codex instructions ([[global-codex-agents]]). A new terminal loads these settings. Context values appear after a request reports usage.
 
 ## Where it sits in the pipeline
 It runs inside Codex, above the separate task-progress footer.

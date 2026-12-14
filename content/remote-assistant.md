@@ -7,8 +7,8 @@ project: none
 status: active
 fed_by: [claude-assistant, giovanni, global-claude-md, session-brief]
 feeds: [mem]
-sources: [home:.local/bin/claude-assistant, home:.config/systemd/user/claude-assistant.service, home:assistant/CLAUDE.md, home:.local/bin/codex-remote-tmux, home:.config/systemd/user/codex-remote-tmux.service, home:Documents/Codex/2026-10-25/i-w/outputs/install-codex-remote.sh]
-reviewed: 2026-11-07T23:44Z
+sources: [home:.local/bin/claude-assistant, home:.config/systemd/user/claude-assistant.service, home:assistant/CLAUDE.md, home:.local/bin/codex-remote-tmux, home:.config/systemd/user/codex-remote-tmux.service, home:Documents/Codex/2026-10-25/i-w/outputs/install-codex-remote.sh, home:.config/autostart/claude-assistant-window.desktop]
+reviewed: 2026-12-14T11:07Z
 ---
 
 ## What it is
@@ -40,7 +40,11 @@ s5 -> p1
 It does short tasks on the laptop while Giovanni is away from it. It follows the same rules as [[claude-code]] and writes to the shared memory under the instance name `assistant`, so the memory can tell who wrote what.
 
 ## How it does it
-The [[claude-assistant]] service keeps it alive: a tmux session (a terminal that keeps running without a window) runs `claude remote-control` in a restart loop from the folder `~/assistant`. That folder has its own CLAUDE.md (a text file of standing instructions that Claude Code reads at start) which asks for short replies that read well on a phone. Its permission mode (how much Claude may do without asking) was chosen by Giovanni personally.
+The [[claude-assistant]] service keeps it alive: a tmux session (a terminal that keeps running without a window) runs `claude remote-control` in a restart loop from the folder `~/assistant`. Before each start the loop waits until the name `api.anthropic.com` can be looked up, because at boot the Wi-Fi comes up after the service starts. The session name in the app is the laptop's host name plus `-assistant`. The script also sets `MEM_INSTANCE=assistant` and `CLAUDE_CODE_ARTIFACT=1` (the second is an environment variable the script sets; what it switches on was not verified). When `claude remote-control` exits, the loop prints the exit status, waits 15 seconds and starts it again.
+
+The script has five actions: `run` (the loop), `start` (create the tmux session if none exists; systemd calls it), `attach` (open the live session; detach with Ctrl+b d), `stop` and `window`. `window` waits for the session and then attaches; the KDE login autostart entry `claude-assistant-window.desktop` runs it inside a Konsole window titled "Claude assistant", so the session is visible after login.
+
+The folder `~/assistant` has its own CLAUDE.md (a text file of standing instructions that Claude Code reads at start). It asks for short replies that lead with the answer and avoid wide tables, names the assistant a general helper (email, calendar, Drive, research, clinical questions, German practice, laptop fixes), requires asking before anything outward-facing or destructive, and sends project work to that project's folder. Because the session runs for days, it also tells the assistant to refresh the memory brief at the first message of each conversation (`mem sync --pull`, then `mem brief --project assistant`, then read the review view) and to report in at most three short lines whether anything waits for a decision. The permission mode (how much Claude may do without asking) is `bypassPermissions`, chosen by Giovanni personally.
 
 ## Where it sits in the pipeline
 It is a second entrance to the same laptop and the same project repositories as Claude Code; the difference is only how Giovanni gets to it.

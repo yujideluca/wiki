@@ -9,7 +9,7 @@ location: home:.claude
 fed_by: []
 feeds: []
 sources: [home:.claude/settings.json, home:.claude/CLAUDE.md]
-reviewed: 2026-11-25T17:36Z
+reviewed: 2026-12-14T11:06Z
 ---
 
 ## What it is

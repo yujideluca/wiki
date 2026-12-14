@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/app/src/play_update.rs
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/docs/adr/0020-store-app-learns-of-updates-from-the-google-play-app.md, home:dev/mobile-slicer/docs/APP-COMMANDS.md, home:dev/mobile-slicer/app/src/play_update.rs, home:dev/mobile-slicer/ui/src/update.rs, home:dev/mobile-slicer/app/gen/android/app/src/main/java/io/github/yujideluca/gammadicomviewer/PlayUpdate.kt]
-reviewed: 2026-12-08T01:19Z
+reviewed: 2026-12-14T11:06Z
 ---
 
 ## What it is
@@ -51,7 +51,7 @@ The person using the phone (the section "Update" and the bar "Update ready"), an
 ## Notes
 ### What is checked
 - Requirements MS-476 to MS-479 are done: the glue and the library (MS-476), the judging of Google Play's answer in Rust (MS-477), the screens (MS-478) and the texts (MS-479). Each has a test; these run on the laptop.
-- The build checks `tools/check_apk_channel.sh` (for the installable file) and `tools/check_aab.py` (for the App Bundle, the file format Google Play takes) still refuse a store build that has the INTERNET permission, REQUEST_INSTALL_PACKAGES or any permission besides the one it already had, so a library update that brought a permission would stop the build. They now also require the class `PlayUpdate` in the code: Rust calls it by name, and the code shrinker would otherwise remove it unnoticed (`proguard-rules.pro` keeps it).
+- The build checks `tools/check_apk_channel.sh` (for the installable file) and `tools/check_aab.py` (for the App Bundle, the file format Google Play takes) still refuse a store build that has the INTERNET permission, REQUEST_INSTALL_PACKAGES or any permission besides the two it is allowed (AndroidX's own signature permission, and since 2026-12-08 Google Play's `com.android.vending.BILLING` for the optional purchase, ADR-0024, which is not part of the update hint), so a library update that brought a permission would stop the build. They now also require the class `PlayUpdate` in the code: Rust calls it by name, and the code shrinker would otherwise remove it unnoticed (`proguard-rules.pro` keeps it).
 - Before the decision, the library and its three dependencies were found to declare no permission in their manifests (read from Google's Maven repository, the public store of Android libraries).
 
 ### What is not proven yet
