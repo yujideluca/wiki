@@ -9,7 +9,7 @@ location: workflow-memory:
 fed_by: [claude-code, codex]
 feeds: [status-quo, repo-sync-hook]
 sources: [workflow-memory:mem/__init__.py, workflow-memory:quarantine, workflow-memory:mem/validate.py, workflow-memory:scripts/calibrate.py, workflow-memory:scripts/migrate_legacy.py, workflow-memory:CLAUDE.md, workflow-memory:mem.json, workflow-memory:.gitignore, workflow-memory:pipeline-check.version, workflow-memory:docs/OPEN-QUESTIONS.md, workflow-memory:docs/TESTES-AUTOMATIZADOS.md, workflow-memory:mem/project.py, workflow-memory:README.md, workflow-memory:docs/DESIGN.md, workflow-memory:mem/sync.py, workflow-memory:AGENTS.md, workflow-memory:scripts/repo_sync.py, workflow-memory:docs/adr]
-reviewed: 2026-12-14T11:09Z
+reviewed: 2026-12-14T12:40Z
 ---
 
 ## What it is
@@ -106,4 +106,4 @@ The gate has two steps: the unit tests of the memory (`python3 -m unittest disco
 Continuous integration (CI) means automatic checks on every push. Two workflows run on GitHub: `quality-gate.yml` runs the gate, and `mem.yml` checks that events are append-only and that the views are rebuilt ([[mem-action]]). This repository has no branch protection on purpose: its job pushes the derived files to `main`.
 
 ### Maintenance
-Technical debt is tracked as GitHub issues labelled `debt` (P1 to P3) under the [[maintenance-policy]]. The [[monthly-architecture-review]] checks the project every month; the last due date written on this page was 2026-11-22; whether a later review ran was not verified.
+Technical debt is tracked as GitHub issues labelled `debt` (P1 to P3) under the [[maintenance-policy]]. The [[monthly-architecture-review]] checks the project every month; the review that was due on 2026-11-22 ran late, on 2026-12-14 (pipeline-check v0.8.0: no failure, one accepted warning about branch protection, 231 tests passing; both continuous-integration runs of commit `b6af0669` green), and the next one is due on 2027-01-14. That review fixed two defects, each with a test written first: `scripts/repo_sync.py` had reported the age of the repository folder as the age of a changed file (commit `b83d5529`), and `mem/search.py` never closed its in-memory database (commit `5f32f0c3`). It left five debts as GitHub issues for Giovanni to decide: issue 5 (`mem add --type note` with a `--key` writes the note unencrypted, although notes are a private kind), issue 4 (`docs/DESIGN.md` still says the repository must be private, while it is public since 2026-10-25), issue 6 (`AGENTS.md` and the tag `codex` still name Codex, which is retired), issue 7 (`scripts/repo_sync.py` has no decision record) and issue 8 (one merged branch is still on GitHub).
