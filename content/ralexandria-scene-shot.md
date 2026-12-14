@@ -9,7 +9,7 @@ location: ralexandria:tools/scene_shot.py
 fed_by: []
 feeds: []
 sources: [ralexandria:tools/scene_shot.py, ralexandria:docs/SCENE-BUILD-BRIEF.md, ralexandria:frontend/static/style.css, ralexandria:tools/review.py, ralexandria:docs/REQUIREMENTS.md, ralexandria:docs/adr/0008-load-the-scenes-of-an-entry-on-demand.md]
-reviewed: 2026-12-14T16:15Z
+reviewed: 2026-12-14T18:54Z
 memory: []
 ---
 
@@ -61,7 +61,7 @@ With `--port` it connects to a Chrome that is already running, takes its tab tha
 Scene time is set through the page's time scrubber, so the scene's drawing for that moment is the one that appears; the page's own scene rules (it does not advance while off screen) are not changed.
 
 ## Where it sits in the pipeline
-Used in the proof step of [[ralexandria-scene-pipeline]], after the scene code is built and before it is committed. Also used in the reviews of scenes (K6 of the scene questions asks for the stills as a learner sees them). It reads the site that [[ralexandria]] serves.
+Used in the proof step of [[ralexandria-scene-pipeline]], after the scene code is built and before it is committed. Also used in the reviews of scenes (K6 of the scene questions asks for the stills as a learner sees them). It reads the site that [[ralexandria]] serves. A change that must leave every scene unchanged (moving shared parts into the kit, splitting modules) is proved with [[ralexandria-scene-compare]], which compares markup and captions and takes no stills; this tool is for looking.
 
 ## Who receives its output
 The person or Claude instance that looks at the PNG files: the build instance, and the reviewer instance of a review of the scene (the one review of an entry or a scene review, see [[ralexandria-scene-pipeline]]). Nothing else reads them, and they are not committed.
