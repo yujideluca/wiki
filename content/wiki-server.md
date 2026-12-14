@@ -9,7 +9,7 @@ location: wiki:server
 fed_by: [tailscale-funnel, wiki-service]
 feeds: [wiki-router]
 sources: [wiki:server/mix.exs, wiki:server/lib/wiki/application.ex, wiki:server/rel/env.sh.eex, wiki:server/mix.lock]
-reviewed: 2026-11-14T18:10Z
+reviewed: 2026-12-14T17:04Z
 ---
 
 ## What it is
@@ -61,7 +61,7 @@ It runs on Elixir 1.18 and Erlang/OTP 27 (OTP is the Open Telecom Platform, Erla
 
 Erlang distribution (the BEAM's built-in way for two Erlang/OTP nodes to find each other, over a port registered with `epmd`, and run code on one another once both present the same shared secret, the "cookie") is turned off, set in `server/rel/env.sh.eex` (`RELEASE_DISTRIBUTION=none`). This server never clusters with another node and is never driven from a remote console, so the port and the cookie file served no purpose; leaving them on had been an unused opening on the laptop's network, since by default a release listens for distribution on every interface, not only 127.0.0.1. With it off, the BEAM opens no port besides Bandit's 4180.
 
-Hex (Elixir's package manager) dependency versions are checked with `mix hex.audit`, which compares them against the public security-advisory list; Bandit and plug_crypto (the library behind signed and encrypted session cookies, [[wiki-router]]) are kept at versions with no open advisory.
+Hex (Elixir's package manager) dependency versions are checked with `mix hex.audit`, which compares them against the public security-advisory list; Bandit and plug_crypto (the library behind signed and encrypted session cookies, [[wiki-router]]) are kept at versions with no open advisory. The last update was on 2026-12-14: Plug 1.20.6, Bandit 1.16.0 and hpax 1.1.1 (the HTTP/2 header compression library Bandit uses) replaced versions with four open advisories; after the rebuild the audit reported none and the restarted server logged that it runs Bandit 1.16.0. The release folder `lib/` still holds the older versions beside the new ones, because a rebuild does not clear it; the file `releases/0.1.0/wiki.rel` names the versions the server really loads.
 
 ## Where it sits in the pipeline
 Between [[tailscale-funnel]] and the [[wiki-site]].
