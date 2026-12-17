@@ -9,7 +9,7 @@ location: ralexandria:tools/scene_compare.py
 fed_by: []
 feeds: []
 sources: [ralexandria:tools/scene_compare.py, ralexandria:tests/test_scene_compare.py, ralexandria:docs/REQUIREMENTS.md, ralexandria:docs/adr/0009-one-shared-kit-for-scene-code.md, ralexandria:tools/scene_files.py]
-reviewed: 2026-12-15T16:45Z
+reviewed: 2026-12-17T02:28Z
 memory: []
 ---
 
@@ -73,3 +73,5 @@ The person or instance that ran it, who reads the final line. The recordings are
 
 ## Notes
 Verified on 2026-12-14 (real runs on `main` at `b811e02`): `python3 -I -B tools/scene_compare.py` without arguments prints the help text above, and the two tests of `tests/test_scene_compare.py` pass (`python3 -m unittest discover -s tests -p test_scene_compare.py`: 2 tests, OK). Those tests check `diff` (equal, changed drawing, changed caption, missing state) and the rules for slider values and moments in the page script; they do not start Chrome. NOT run for this page: `record` itself, so the 45,749-state result comes from the commit message of `b811e02` and not from a run here. The time one full recording takes is not stated in the sources.
+
+Finding of the run of 2026-12-16/17 (told by the steering session, not reproduced here): a `record` over all scene files, with every entry served, ran longer than 25 minutes and was killed by its timeout twice, so the instances limited the recording to the scene file concerned. The sources of this page do not give the time of a full recording, so use the same limit when a change touches one scene file, and run the full recording only with a timeout far above 25 minutes. `tools/scene_compare.py` and `tools/scene_shot.py` did not change in this run (`git log` on `tools/` since `e519fcf` lists no commit; the last commit on `scene_compare.py` is `d5d6d1c` of 2026-12-14 and on `scene_shot.py` `3a6ea4b` of 2026-12-11, both before the `reviewed` time set on 2026-12-15).
