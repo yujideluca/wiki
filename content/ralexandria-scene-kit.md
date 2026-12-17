@@ -63,7 +63,7 @@ One colour that is not a palette tone remains in scene code: `"#3a4f53"` in `fro
 It is the shared base of the scene code that [[ralexandria-scene-pipeline]] produces: a build instance of that pipeline imports it, and the gate checks the result. The drawing primitives it uses (`Px.n`, `Px.label`, `Px.ease`) are in `Px.elm`; the page [[ralexandria]] describes the whole project.
 
 ## Who receives its output
-Every scene module (they import it) and the people or Claude instances that write or change scenes. Readers of the site never see it: the drawing is meant to be unchanged.
+Scene builders, who start only after the key frames of a scene passed [[ralexandria-scene-protocol]]. Every scene module (they import it) and the people or Claude instances that write or change scenes. Readers of the site never see it: the drawing is meant to be unchanged.
 
 ## Functions
 - `Kit.wine`, `orange`, `cream`, `pale`, `grey`, `ground`: the six palette tones as colour strings.
