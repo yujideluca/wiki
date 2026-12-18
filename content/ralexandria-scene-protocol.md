@@ -7,8 +7,8 @@ project: ralexandria
 status: active
 fed_by: []
 feeds: []
-sources: [ralexandria:docs/SCENE-PROTOCOL.md, ralexandria:tools/scene_protocol.py, ralexandria:tools/scene_motion.py, ralexandria:tests/test_scene_protocol.py, ralexandria:docs/forms/old-scenes.txt]
-reviewed: 2026-12-17T20:10Z
+sources: [ralexandria:docs/SCENE-PROTOCOL.md, ralexandria:tools/scene_protocol.py, ralexandria:tools/scene_motion.py, ralexandria:tests/test_scene_protocol.py, ralexandria:tests/test_scene_motion.py, ralexandria:docs/forms/old-scenes.txt]
+reviewed: 2026-12-18T03:04Z
 memory: []
 ---
 
