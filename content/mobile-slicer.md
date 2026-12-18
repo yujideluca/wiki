@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer-spike
 fed_by: [giovanni, claude-code]
 feeds: [phone]
 sources: [home:dev/mobile-slicer-spike/REPORT.md, home:dev/ideas/mobile-slicer-design.md, home:dev/ideas/mobile-slicer.md, home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/docs/REQUIREMENTS.md, home:dev/mobile-slicer/docs/adr/0022-the-window-counts-in-value-steps.md, home:dev/mobile-slicer/docs/adr/0023-uneven-means-off-the-even-grid.md, home:dev/mobile-slicer/docs/adr/0026-an-anonymised-file-keeps-only-the-picture.md]
-reviewed: 2026-12-17T19:00Z
+reviewed: 2026-12-18T04:28Z
 ---
 
 ## What it is
@@ -191,3 +191,5 @@ Update 2026-12-09, settings across an update (main f0b1db0; requirement MS-505; 
 Update 2026-12-09 (main 580c322 of `~/dev/mobile-slicer`; GitHub issue 40; requirement MS-504; decision record ADR-0026): the anonymised DICOM export now keeps only the picture. Instead of only removing the fields the DICOM standard's Basic Profile names, the anonymiser keeps a list of about 110 fields that may stay (pixel data, what is needed to show it, the numbers the app orders pictures by, the identifiers a file must carry) and removes everything else, because a test found 477 free-text fields that the profile leaves in place, three of them for names of people; details and consequences (other viewers show no descriptions, dates or device) on [[mobile-slicer-export]]. Checked on the laptop only; NOT run on a phone, in no store build, no exported file opened in another viewer, so issue 40 stays open; the public privacy page and the store listing are not changed yet and change with the release that carries this.
 
 Update 2026-12-17 (later), issue 71: the cause of the memory peak is found and the peak is halved (commit 436c24b, requirement MS-545, ADR-0028). WebView 158 fills a whole texture with zeros from ordinary memory when the first part of it is uploaded, so the viewer now puts a volume into at most 16 textures instead of one. On the Motorola, with a locally built test app: 827 to 910 MB instead of 1712 MB for the 506 MB CT; full phone run 59 of 60 steps. Step V09 still fails against the limit of MS-91 (809 MB); the decision on the limit is open. Details on [[mobile-slicer-viewer]].
+
+Update 2026-12-18, issue 71 settled in the code (main e6bce4b, requirement MS-546): on Giovanni's decision MS-91 now allows a load peak of 1.9 times the volume, and the memory limit keeps that peak inside three quarters of the phone's free memory, so a smaller phone is offered a slice range instead of a load it cannot afford. Full phone run of a locally built test app: 60 of 60 steps. Not yet in a published test version or a store build. Details on [[mobile-slicer-viewer]].
