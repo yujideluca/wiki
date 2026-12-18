@@ -8,7 +8,7 @@ status: active
 location: ralexandria:tools/scene_shot.py
 fed_by: []
 feeds: []
-sources: [ralexandria:tools/scene_shot.py, ralexandria:docs/SCENE-BUILD-BRIEF.md, ralexandria:frontend/static/style.css, ralexandria:tools/review.py, ralexandria:docs/REQUIREMENTS.md, ralexandria:docs/adr/0008-load-the-scenes-of-an-entry-on-demand.md]
+sources: [ralexandria:tools/scene_shot.py, ralexandria:docs/SCENE-BUILD-BRIEF.md, ralexandria:frontend/static/style.css, ralexandria:tools/review.py, ralexandria:docs/REQUIREMENTS.md, ralexandria:docs/adr/0008-load-the-scenes-of-an-entry-on-demand.md, ralexandria:docs/SCENE-PROTOCOL.md, ralexandria:frontend/src/Frames.elm]
 reviewed: 2026-12-17T20:10Z
 memory: []
 ---
@@ -46,10 +46,16 @@ g -looks at-> o
 ## What it does
 ```
 python3 -I tools/scene_shot.py ENTRY SCENE_ID --times 0,2,4.5 [--param 1=2] [--width 390] [--out DIR] [--build DIR] [--reduced] [--site URL]
+python3 -I tools/scene_shot.py ENTRY SCENE_ID --frames [--width 390] [--out DIR] [--build DIR] [--content FILE]
 ```
 It opens `http://127.0.0.1:4200/entry/ENTRY` (the site must already run; `--site` names another address), waits for the scene box with that id, sets the sliders, moves the time scrubber to each time and writes one picture of the whole scene box (title, caption line and drawing, not the controls) per time. It prints each file name, the slider labels and the caption shown at that time. File names are `SCENE_ID-wWIDTH[-pN_V]-tTIME.png`.
 
 Options: `--times` is a comma list of times (default 0); `--param N=VALUE` sets the scene's N-th own slider (counted from 1; the speed slider is not counted) and can be repeated; `--width` is the window width (390 is a phone, 1200 a wide screen, default 390); `--scale` is the device pixel ratio (default 2, for sharper stills); `--out` is the output folder (default `data/scene-shots`); `--build DIR` shows your own build of the front end in place of the one the site serves, so a scene can be checked before it is merged: DIR is the folder written by `tools/build.sh DIR`, and the tool answers the requests for `app.js` and for the scene files (`/scenes/<entry id>.js`) from it, and answers 404 for a file DIR does not have (this replaces the old `--app FILE`, which swapped `app.js` alone; since ADR-0008, an architecture decision record in `docs/adr/` of the project, the scenes are no longer in `app.js`); `--reduced` asks the browser for less motion (the setting "prefers-reduced-motion"), so a scene starts paused at its still pose, and adds `-reduced` to the file names; `--site URL` opens that site instead of `http://127.0.0.1:4200` (for a server on another port); the time `start` in `--times` takes the scene as the page shows it, without moving the time slider (with `--reduced` that is the still pose); `--port PORT` uses a browser that already runs instead of starting one.
+
+Added on 2026-12-18 (commit 957503e, requirement RX-277 of the frames block, see [[ralexandria-scene-protocol]]):
+- `--frames` photographs the entry's `frames SCENE_ID` block (still pictures of the registered scene, shown at once without motion or controls) in place of the scene itself. The tool waits for the block on the page, then writes one PNG of the whole block, every picture with its caption and the note, named `SCENE_ID-frames-wWIDTH.png` (`SCENE_ID-frames-phoneWIDTH.png` with `--port`), and prints the captions and the note. `--times` and `--param` do not apply to it. If the page holds no such block it stops with "no frames block of <id> on the page of <entry>" and the line the page shows in its place; if the page shows a fault line for the block (a rule of RX-277 broken) it stops with that line. Without `--port` it makes the window tall enough for the whole block.
+- `--content FILE` takes the entry's text from FILE (an entry file of `content/`, for example one in a worktree) in place of the site's copy, by answering the page's request for `/api/entries/ENTRY` with the file's title and body. A block can be seen before the site serves it. It is read with `--frames` or without.
+- `--build DIR` now also serves this checkout's `frontend/static/scene-loader.js` and `frontend/static/style.css` (the page's script that places a scene and its style sheet), because they belong to the same front end as the build in DIR; before, only `app.js` and the scene files came from the build.
 
 ## How it does it
 Without `--port` it starts `google-chrome --headless=new` (Chrome without a window) with a temporary profile and a remote-debugging port, then controls it through the Chrome DevTools protocol (a message channel over a WebSocket, using the Python `websockets` package). It sets the window size, scale and mobile mode from `--width`, and with `--build` it intercepts the requests for `app.js` and for `/scenes/...` and answers them from the given folder.
@@ -72,3 +78,5 @@ A scene that is not yet on the running site (2026-12-13): the tool takes the ent
 Verified on 2026-12-13 (real run against the running site at main 61bb0e2): `python3 -I tools/scene_shot.py lunate-1 lunate-ultrasound-probe --times 6,14,21.5 --width 390` and the same with `--param 1=2 --times 21.5` wrote four pictures and printed the caption of each; two of them were opened and looked at. `tools/scene_shot.py` itself did not change on that day.
 
 Verified this session (2026-12-11): `python3 -I tools/scene_shot.py --help` runs and prints the options `--build`, `--reduced` and `--site` described above, and the option text was compared with the source of `main` at 7a85c71. A full picture-taking run was not repeated for this page. The exact option defaults are read from the source.
+
+Verified on 2026-12-18 (real run against the running site, `main` at e9f1c07): `python3 -I tools/scene_shot.py spinal-canal canal-posture-width --frames --width 390` wrote `canal-posture-width-frames-w390.png` and printed three numbered captions and the note. The PNG itself was not opened. `--content` and `--frames` with `--build` were not run; their description comes from the source diff of 957503e and the `--help` text, which was run the same day.

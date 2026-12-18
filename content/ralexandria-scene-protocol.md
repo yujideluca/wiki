@@ -1,13 +1,13 @@
 ---
 id: ralexandria-scene-protocol
 title: Ralexandria scene protocol (text, picture or animation, and how a scene is developed)
-aliases: [SCENE-PROTOCOL, scene_protocol.py, scene_motion.py, RV-24, BD-8, form decision, silent test, key frames, old-scenes.txt, docs/forms]
+aliases: [frames block, frames <scene id>, RX-277, RV-25, KF, ## Frames, SCENE-PROTOCOL, scene_protocol.py, scene_motion.py, RV-24, BD-8, form decision, silent test, key frames, old-scenes.txt, docs/forms]
 kind: process
 project: ralexandria
 status: active
 fed_by: []
 feeds: []
-sources: [ralexandria:docs/SCENE-PROTOCOL.md, ralexandria:tools/scene_protocol.py, ralexandria:tools/scene_motion.py, ralexandria:tests/test_scene_protocol.py, ralexandria:tests/test_scene_motion.py, ralexandria:docs/forms/old-scenes.txt]
+sources: [ralexandria:docs/SCENE-PROTOCOL.md, ralexandria:tools/scene_protocol.py, ralexandria:tools/scene_motion.py, ralexandria:tests/test_scene_protocol.py, ralexandria:tests/test_scene_motion.py, ralexandria:docs/forms/old-scenes.txt, ralexandria:docs/forms/spinal-canal.md, ralexandria:docs/REQUIREMENTS.md, ralexandria:docs/REVIEW-CHECKLIST.md, ralexandria:tools/scene_files.py, ralexandria:tools/review.py, ralexandria:frontend/src/Frames.elm, ralexandria:frontend/src/SceneApp.elm, ralexandria:frontend/static/scene-loader.js, ralexandria:reviews/spinal-canal.scenes.md, ralexandria:reviews/spinal-canal.scenes.repairs.md]
 reviewed: 2026-12-18T03:04Z
 memory: []
 ---
@@ -46,9 +46,27 @@ The "chain" is the list of links an explanation needs: the normal state, the tri
 ## How it does it
 The file `docs/SCENE-PROTOCOL.md` holds nine stages, each with a pass condition and the stage a failure goes back to. In the "silent test" two Claude instances that know nothing of the scene see its pictures without captions and write down what the drawing shows. They must name the trigger, every step with its driver, and the result.
 
-Each scene has a record in `docs/forms/<entry>.md`. `tools/scene_protocol.py` checks that record without a language model: all fields are filled, both decisions are for an animation, and each quoted sentence stands word for word in the entry. The project's quality gate (the one script that defines "passing") fails for a registered scene without a complete record (requirement RV-24). The 191 scenes drawn before the protocol are named in `docs/forms/old-scenes.txt` and wait for their own decision; the gate accepts them until then.
+Each scene has a record in `docs/forms/<entry>.md`. `tools/scene_protocol.py` checks that record without a language model: all fields are filled, both decisions are for an animation, and each quoted sentence stands word for word in the entry. The project's quality gate (the one script that defines "passing") fails for a registered scene without a complete record (requirement RV-24). The scenes drawn before the protocol are named in `docs/forms/old-scenes.txt` and wait for their own decision; the gate accepts them until then. On 2026-12-18 `python3 -I tools/scene_protocol.py gate` printed "181 old scenes wait" (the file has 181 scene lines; 184 scenes are registered and the build writes 36 scene files, so three scenes have a record).
 
 `tools/scene_motion.py` reads a recording made by [[ralexandria-scene-compare]] and prints how much of a scene's loop anything but text changes (requirement BD-8). On 2026-12-17 the drawing changed during at most 31 % of the loop in 18 of the 19 slider choices of the spinal canal scenes.
+
+### The frames block: still pictures of an old scene
+When the form decision of an old scene is pictures side by side (row D) or a numbered picture series (row E) in the protocol's table of forms, the scene's existing drawing can serve as the pictures. A `frames <scene id>` block in the entry (requirement RX-277) shows chosen states of the registered scene as still pictures, all at once, with no play button, slider or motion; the scene's own title and caption line are hidden. The block is a fenced block (between ``` marks) like a scene block:
+
+```
+frames canal-ct-slice-gaps
+1=0 t=17 | Slices angled through the discs leave a gap at the level of the fragment.
+1=1 t=17 | Contiguous slices leave no gap: one crosses the fragment.
+note | Schematic, not to scale; the slices and the fragment are drawn only so that the difference can be seen.
+```
+
+(This example is the one in `docs/SCENE-PROTOCOL.md`; that scene has since been removed.) Each of 1 to 5 picture lines is `[N=VALUE ...] t=SECONDS | Caption`: N counts the scene's own sliders from 1, a slider not named keeps its first value, there is exactly one time, and the caption is a whole sentence. At most one last line `note | text` says what is drawn only so that it can be seen. Pictures stand side by side on a wide screen and below each other at 390 px; captions are numbered below the pictures when there are two or more. A block that breaks a rule, or names a slider the scene lacks, shows one plain line with the reason instead of the pictures.
+
+How the parts handle it:
+- Drawing: the entry's scene file holds the scene's code for a `frames` block too (requirement BD-3, counted by `tools/scene_files.py`); the element `rx-scene` of `frontend/static/scene-loader.js` passes the block's lines as a `frames` attribute, and `frontend/src/SceneApp.elm` draws `frontend/src/Frames.elm` instead of the animated scene. `tools/scene_files.py parse_frames` and `Frames.parse` follow the same rules.
+- Record and gate (RV-24): the record is a part `## Frames <id>` in `docs/forms/<entry>.md` with the fields Question, Answer, Decision 1, Decision 2 (D or E; F or G would make an animation) and Difference marked (where the difference is marked or labelled). The gate asks for it in place of the animation record when no `scene` block shows the scene any more, and for both records while both kinds of block stand. A scene on the list of old scenes waits in either case. A frames block that breaks the block rules fails the gate.
+- Review (RV-25): in an entry marked `review: passed`, a frames block added or changed after the review is reviewed like a scene added later (`python3 -I tools/review.py --scenes`, then `--close --scenes`). Its fingerprint stands in `reviews/scenes.json` under the key `frames:<id>`. The reviewer gets K1, K2, K3, K5 and K6 of `docs/REVIEW-CHECKLIST.md` for each picture and its caption, not K4, K7, K8 or K9, and the question KF in their place: the pictures are in the same view and scale, the difference the captions name can be seen in the drawing and is marked or labelled, and no picture can be mistaken for another state. A report without a line for each of these fails.
+- Stills: `python3 -I tools/scene_shot.py ENTRY ID --frames --width 390` (and `--width 1200`) photographs the whole block; see [[ralexandria-scene-shot]]. When the scene block goes, the scene stays registered and its line leaves `docs/forms/old-scenes.txt`.
 
 ## Steps
 1. The writer of the entry writes question, answer and chain; the output is the record's first part.
@@ -68,4 +86,4 @@ After the text of an entry is written and before its figures, scenes and review.
 The instances that draw figures and scenes ([[ralexandria-scene-pipeline]]).
 
 ## Notes
-State on 2026-12-17: no scene has gone through all stages yet. The form decision and the silent test were tried on existing passages and scenes. In the silent test of five finished scenes both readers found that the drawing does not show what drives the movement. An artificial intelligence sees an animation only as single pictures, so these tests find missing steps but cannot show that movement teaches better than still pictures.
+State on 2026-12-18: no animation has gone through stages 5 to 7 (key frames before code) yet. The entry `spinal-canal`, however, was decided and rebuilt by the protocol on 2026-12-18 (its first real run; record in `docs/forms/spinal-canal.md`). The two instances of stage 2 decided more strictly than Claude's proposal, and no piece was decided as an animation. Seven of its ten scenes were removed: `canal-axial-load-mri`, `canal-ct-slice-gaps`, `canal-epidural-fat-ct` and `canal-myelographic-effect` became text alone, and `canal-sedimentation-sign`, `canal-cervical-dynamic-mri` and `canal-infant-ultrasound-window` were replaced by three real patient images from open articles (CC BY 4.0, a licence that allows reuse with credit) shown as figures (`canal-sedimentation-mri`, `canal-neck-flexion-extension`, `canal-newborn-ultrasound`). Their requirement rows RX-208, RX-209, RX-210, RX-213, RX-214, RX-216 and RX-217 were deleted with their tests. Three stay as frames blocks (RX-277): `canal-posture-width`, `canal-flavum-buckling` and `canal-myelography-contrast`. The scene review of the three blocks (`reviews/spinal-canal.scenes.md`) found 14 faults, two of them major, all answered in `reviews/spinal-canal.scenes.repairs.md`: the pair of posture pictures lacked the upright picture to compare with. Lesson in the protocol: a pair of pictures needs its reference state, and the note must name every drawing value the removed description named. The form decision and the silent test were also tried on other existing passages and scenes. In the silent test of five finished scenes both readers found that the drawing does not show what drives the movement. An artificial intelligence sees an animation only as single pictures, so these tests find missing steps but cannot show that movement teaches better than still pictures.
