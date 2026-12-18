@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer-spike
 fed_by: [giovanni, claude-code]
 feeds: [phone]
 sources: [home:dev/mobile-slicer-spike/REPORT.md, home:dev/ideas/mobile-slicer-design.md, home:dev/ideas/mobile-slicer.md, home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/docs/REQUIREMENTS.md, home:dev/mobile-slicer/docs/adr/0022-the-window-counts-in-value-steps.md, home:dev/mobile-slicer/docs/adr/0023-uneven-means-off-the-even-grid.md, home:dev/mobile-slicer/docs/adr/0026-an-anonymised-file-keeps-only-the-picture.md]
-reviewed: 2026-12-18T04:28Z
+reviewed: 2026-12-18T15:43Z
 ---
 
 ## What it is
@@ -193,3 +193,5 @@ Update 2026-12-09 (main 580c322 of `~/dev/mobile-slicer`; GitHub issue 40; requi
 Update 2026-12-17 (later), issue 71: the cause of the memory peak is found and the peak is halved (commit 436c24b, requirement MS-545, ADR-0028). WebView 158 fills a whole texture with zeros from ordinary memory when the first part of it is uploaded, so the viewer now puts a volume into at most 16 textures instead of one. On the Motorola, with a locally built test app: 827 to 910 MB instead of 1712 MB for the 506 MB CT; full phone run 59 of 60 steps. Step V09 still fails against the limit of MS-91 (809 MB); the decision on the limit is open. Details on [[mobile-slicer-viewer]].
 
 Update 2026-12-18, issue 71 settled in the code (main e6bce4b, requirement MS-546): on Giovanni's decision MS-91 now allows a load peak of 1.9 times the volume, and the memory limit keeps that peak inside three quarters of the phone's free memory, so a smaller phone is offered a slice range instead of a load it cannot afford. Full phone run of a locally built test app: 60 of 60 steps. Not yet in a published test version or a store build. Details on [[mobile-slicer-viewer]].
+
+Update 2026-12-18 (later), test app 13 in the public feed and issue 71 closed (main 695d845 of `~/dev/mobile-slicer`, pushed; feed commit ac4d818). On Giovanni's word GitHub issue 71 was closed first; then the test app (Gamma Beta) 0.0.1-beta.13 was built from commit b185400 and pushed to the public feed. It carries the version line on the About page (MS-544), the 16 textures (MS-545) and the new memory limit (MS-91, MS-546). No store build has them. On the Motorola the app's own updater found version 13. The first attempt was stopped by Google Play Protect (the phone's check of apps that do not come from the store): after the scan it said "Harmful app blocked"; the offered "Install anyway" was not used. A second attempt showed no Play Protect screen (its log says the scan found nothing) and installed; the About page reads "Version 0.0.1-beta.13". After the update Android no longer lets the app read the test folder: the stored permission is gone. Why Play Protect blocked once, and whether the block or the update removed the permission, is not known; GitHub issue 72 holds both. Not done: a phone run with the published version 13 (the full run of this code used a locally built app).
