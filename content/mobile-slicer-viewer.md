@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/ui/src/viewer
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/ui, home:dev/mobile-slicer/app/src/load.rs, home:dev/mobile-slicer/app/src/load/once_tests.rs, home:dev/mobile-slicer/docs/REQUIREMENTS.md]
-reviewed: 2026-12-20T12:47Z
+reviewed: 2026-12-20T19:57Z
 ---
 
 ## What it is
@@ -72,3 +72,5 @@ Decision on the limit (2026-12-18, main e6bce4b, requirement MS-546). Giovanni h
 
 Viewer notes of 2026-12-19 (main of `~/dev/mobile-slicer`, laptop tests only, NOT run on the phone). A series loaded as a range says which slices it holds: after loading slices 51 to 150 of 412 the viewer still says "Slice 51 / 100" for the place inside the loaded part and now adds "slices 51-150 of 412" beside it, on the view of the stored plane only (the other planes cut across the part and show nothing; issue 8, MS-569). A tilted or unevenly spaced series shows a sentence above the picture that its pictures are the stored slices one after another and claim no distance (issue 31, MS-574). A test covers which series get the Crosshair button (MS-568). The memory of a colour series is counted as 4 bytes per voxel (MS-608).
 
+
+Issue 47 phone findings, 2026-12-20 (`~/dev/mobile-slicer`, decision log rows of that date, MS-676 to MS-688, ADR-0031; commits not pushed). (1) A series of two or more large pictures that is no stack of slices (two 2140 x 2051 X-rays against a 3D texture limit of 2048) used to be refused with "This study is too large for the graphics of this phone"; it now opens as a plain stack of 2D pictures, each reduced in the page by the smallest whole step like one large picture, with no other planes (the shell reduces `?step=N` picture by picture). A tomographic stack is never reduced. (2) The overlay texts and the edge letters have a thin dark outline all around (no box), because light text on an inverted or MONOCHROME1 picture and in the Paper theme was unreadable. (3) On Android 13 or newer the recent-apps screen no longer shows the app's picture (`setRecentsScreenshotEnabled(false)`, not a secure window, so screenshots work); Android 12L and older still show it. (4) The manifest also offers the app for `application/x-zip-compressed`, a type mail apps and browsers give a ZIP; it is still not offered for every file. (5) A memory limit read while the previous big volume is still held (hypothesis 18) was not reproduced on the phone, and low-memory phones (hypothesis 29) cannot be tested here and stay open.
