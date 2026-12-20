@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer-spike
 fed_by: [giovanni, claude-code]
 feeds: [phone]
 sources: [home:dev/mobile-slicer-spike/REPORT.md, home:dev/ideas/mobile-slicer-design.md, home:dev/ideas/mobile-slicer.md, home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/docs/REQUIREMENTS.md, home:dev/mobile-slicer/docs/adr/0022-the-window-counts-in-value-steps.md, home:dev/mobile-slicer/docs/adr/0023-uneven-means-off-the-even-grid.md, home:dev/mobile-slicer/docs/adr/0026-an-anonymised-file-keeps-only-the-picture.md]
-reviewed: 2026-12-20T00:00Z
+reviewed: 2026-12-20T11:12Z
 ---
 
 ## What it is
