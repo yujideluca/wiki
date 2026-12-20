@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/core/src
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/core/src, home:dev/mobile-slicer/docs/adr/0021-a-4d-series-is-split-only-by-a-field-that-proves-the-grouping.md, home:dev/mobile-slicer/docs/REQUIREMENTS.md, home:dev/mobile-slicer/core/src/dicom/volumes.rs, home:dev/mobile-slicer/core/src/dicom/header.rs, home:dev/mobile-slicer/core/src/dicom/series.rs]
-reviewed: 2026-12-15T02:50Z
+reviewed: 2026-12-20T12:47Z
 ---
 
 ## What it is
@@ -60,3 +60,12 @@ Inside [[mobile-slicer]], below the volume, MPR and anonymiser modules of `core`
 
 ## Who receives its output
 The volume builder and the study browser screen of [[mobile-slicer]].
+
+Colour and robustness work of 2026-12-19 and 2026-12-20 (main of `~/dev/mobile-slicer`, requirements MS-607 to MS-615; laptop tests only, NOT run on the phone).
+- PALETTE COLOR, a colour file that stores one number per pixel plus three lookup tables, is now shown in colour: the reader applies the tables when it reads a frame, so the series is red-green-blue from then on (MS-609, MS-610). The anonymised DICOM export keeps such a file as stored (MS-611). Tables stored in the segmented form are refused by name. Tests use made files and seven public files of the pydicom project (set `colour-palette-pydicom`).
+- A JPEG picture whose header says RGB but whose own stream says YCbCr (brightness plus two colour-difference values) is converted from YCbCr when the stream's signs agree (a JFIF marker, or the Adobe marker with transform 1); contradicting or missing signs leave the header in charge (MS-614, MS-516). A real file (`LEADTOOLS_FLOWERS-24-RGB-JpegLossy.dcm`) was off by 43 grey levels from its uncompressed twin before the change and by 0.67 after. This corrects the sentence above that a JFIF marker alone keeps the header.
+- A single colour frame larger than the 3D texture limit is reduced by a whole step for display only, like a large grey picture (MS-612). A colour stack of several frames above the limit keeps the plain refusal sentence.
+- A colour series whose images each carry a position and one shared orientation at distinct places is ordered by position, keeps its real gap, gets edge letters and exports in its stored plane (MS-613); any other colour series stays in file order. The memory limit counts a colour voxel as 4 bytes (MS-608), the safe side because some graphics chips pad three bytes to four. The two messages for unsupported colour types follow the wording rules of the app (MS-607).
+- A CT whose values are not Hounsfield units is recognised by the viewer, which no longer offers the Hounsfield presets (MS-662, issue 48); see [[mobile-slicer-viewer]].
+- Fuzzing (MS-16, MS-550): the fuzz smoke run of the quality gate found a second fault on 2026-12-19. A file meta group (the first header group of a DICOM file) whose declared length reaches over an element of another group got past the structure check, and the parser then reserved memory for a length nobody had checked (an out-of-memory report on a 314-byte input). The check now ends the group where its declared length says, like the parser, and refuses such a file.
+

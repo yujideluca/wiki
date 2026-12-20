@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/app/src/play_update.rs
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/docs/adr/0020-store-app-learns-of-updates-from-the-google-play-app.md, home:dev/mobile-slicer/docs/APP-COMMANDS.md, home:dev/mobile-slicer/app/src/play_update.rs, home:dev/mobile-slicer/ui/src/update.rs, home:dev/mobile-slicer/app/gen/android/app/src/main/java/io/github/yujideluca/gammadicomviewer/PlayUpdate.kt]
-reviewed: 2026-12-14T11:06Z
+reviewed: 2026-12-20T12:47Z
 ---
 
 ## What it is
@@ -24,7 +24,7 @@ This replaces one sentence of ADR-0017, which said that the store app has no upd
 - Shows Google Play's own dialog ("Update" or "No thanks") for a new version. The download then runs in the background while the app stays usable. Google calls this the flexible flow; the other kind, the immediate flow, would cover the whole app with a full-screen update, which is wrong for a viewer someone is working in, so it is not used (a source test refuses the word in the Kotlin code).
 - Offers that dialog by itself only once per version (per versionCode, the whole number Android uses to order versions), and only on the Studies screen or the series list. It never appears over the viewer, an export, Settings, About or the privacy text; on those screens it waits.
 - Keeps a section "Update" in Settings that exists only while there is something to say: "Update available" with the button Update (also after "No thanks"), "Downloading the update", or "Update ready" with the button Restart.
-- When Google Play has finished the download, shows a bar "Update ready" with Restart over any screen except the acknowledgement. Without a tap, Google Play installs the update the next time the app is not in use.
+- When Google Play has finished the download, shows a bar "Update ready" with Restart. Since 2026-12-19 (issue 49, MS-587) the bar is a row of its own at the top of the page and covers nothing, and it has a second button, Later, that hides it until the next start of the app (laptop tests only, NOT run on the phone); until then it lay over any screen except the acknowledgement. Without a tap, Google Play installs the update the next time the app is not in use.
 - The About text keeps "The app does not use the network." and adds one sentence: "To tell you about a newer version, the app asks the Google Play app on your phone; Google Play looks it up and downloads it." The privacy policy has a matching paragraph (dated 2026-12-07; the public page is not yet rendered again), and the licence list names Google's library with the terms its publisher states.
 
 ## How it does it
