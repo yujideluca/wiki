@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/ui
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/ui, home:dev/mobile-slicer/app/src/session/open.rs, home:dev/mobile-slicer/app/src/session/tests_open.rs, home:dev/mobile-slicer/app/src/android/cmds.rs, home:dev/mobile-slicer/docs/REQUIREMENTS.md, home:dev/mobile-slicer/docs/adr/0012-product-ui-built-by-trunk-old-harness-is-a-build-flag.md, home:dev/mobile-slicer/docs/adr/0018-premium-unlocks-only-the-appearance.md]
-reviewed: 2026-12-20T12:47Z
+reviewed: 2026-12-20T23:01Z
 ---
 
 ## What it is
@@ -58,7 +58,7 @@ Inside [[mobile-slicer]], on top of the app shell, which answers its commands; t
 ## Who receives its output
 The person using the phone, and the viewer screen of [[mobile-slicer]] (through `ViewerInput`).
 
-Screen changes of 2026-12-19 (main of `~/dev/mobile-slicer`, laptop tests only, NOT run on the phone; no GitHub issue closed because of them).
+Screen changes of 2026-12-19 (main of `~/dev/mobile-slicer`, laptop tests first; store build 14 with them passed the full release run on the phone on 2026-12-20, see [[mobile-slicer]]; only what has its own release-run step is proven by it; GitHub issues are not closed yet).
 - The bar "Update ready" is the first element of the page, a row of its own, no longer fixed over the screen (issue 49, MS-587, decision record ADR-0020 point 5 amended; Giovanni's decision of 2026-12-19: it covers nothing). It had covered the viewer's Back button, the One view button and the plane tabs until Restart was tapped. While it shows, the viewer takes the height that is left. A new button Later hides it until the next start of the app (kept in memory only, not stored). The paragraph above, which says the bar "lies over any screen except the acknowledgement", describes the old behaviour; see also [[mobile-slicer-update-hint]].
 - Settings marks a granted folder that no longer exists or can no longer be read (issue 32, MS-588). A new command `check_grants` names the saved folders for which Android no longer holds the permission, without a listing, and lists every other one one level deep. The page asks when Settings opens and shows "Folder not found. Remove it or add it again." under the folder; the older sentence "Android no longer lets the app read this folder." is replaced by it.
 - The billing library (the part that handles the one optional purchase) no longer logs "already in the process of connecting" and "Reconnection failed with result: 5" at start (issue 50, MS-591). Reading Google's guide and the library showed that with automatic reconnection the app must not call the connect function a second time by hand; it connects once.

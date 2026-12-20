@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/core/src
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/core/src, home:dev/mobile-slicer/docs/adr/0021-a-4d-series-is-split-only-by-a-field-that-proves-the-grouping.md, home:dev/mobile-slicer/docs/REQUIREMENTS.md, home:dev/mobile-slicer/core/src/dicom/volumes.rs, home:dev/mobile-slicer/core/src/dicom/header.rs, home:dev/mobile-slicer/core/src/dicom/series.rs]
-reviewed: 2026-12-20T12:47Z
+reviewed: 2026-12-20T23:01Z
 ---
 
 ## What it is
@@ -61,7 +61,7 @@ Inside [[mobile-slicer]], below the volume, MPR and anonymiser modules of `core`
 ## Who receives its output
 The volume builder and the study browser screen of [[mobile-slicer]].
 
-Colour and robustness work of 2026-12-19 and 2026-12-20 (main of `~/dev/mobile-slicer`, requirements MS-607 to MS-615; laptop tests only, NOT run on the phone).
+Colour and robustness work of 2026-12-19 and 2026-12-20 (main of `~/dev/mobile-slicer`, requirements MS-607 to MS-615; laptop tests first; store build 14 with them passed the full release run on the phone on 2026-12-20, see [[mobile-slicer]]; only what has its own release-run step is proven by it).
 - PALETTE COLOR, a colour file that stores one number per pixel plus three lookup tables, is now shown in colour: the reader applies the tables when it reads a frame, so the series is red-green-blue from then on (MS-609, MS-610). The anonymised DICOM export keeps such a file as stored (MS-611). Tables stored in the segmented form are refused by name. Tests use made files and seven public files of the pydicom project (set `colour-palette-pydicom`).
 - A JPEG picture whose header says RGB but whose own stream says YCbCr (brightness plus two colour-difference values) is converted from YCbCr when the stream's signs agree (a JFIF marker, or the Adobe marker with transform 1); contradicting or missing signs leave the header in charge (MS-614, MS-516). A real file (`LEADTOOLS_FLOWERS-24-RGB-JpegLossy.dcm`) was off by 43 grey levels from its uncompressed twin before the change and by 0.67 after. This corrects the sentence above that a JFIF marker alone keeps the header.
 - A single colour frame larger than the 3D texture limit is reduced by a whole step for display only, like a large grey picture (MS-612). A colour stack of several frames above the limit keeps the plain refusal sentence.
