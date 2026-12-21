@@ -9,7 +9,7 @@ location: home:.claude/skills/parallel-instances
 fed_by: []
 feeds: []
 sources: [home:.claude/skills/parallel-instances/SKILL.md, home:.claude/skills/parallel-instances/templates/examples.md]
-reviewed: 2026-12-21T15:44Z
+reviewed: 2026-12-21T15:49Z
 ---
 
 ## What it is
