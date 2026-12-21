@@ -48,6 +48,8 @@ Claude updates the wiki pages for whatever changed (new, changed or retired thin
 
 When no page describes the change, or a page was only checked and found right, the same chain applies with a smaller step: the page's `reviewed` time is set to the current UTC time (that edit is the review), or, if no page is affected, `wiki publish -m "review: no page change"` is used.
 
+When the work runs in instances ([[skill-parallel-instances]]), the instances do none of these closing steps (no `wiki publish`, no `mem` commands). The main session does them once, after the last block.
+
 ## How it does it
 The rule is written in [[global-claude-md]]; the checks that guard publishing are in [[wiki-check]]; and a safety net, [[wiki-hook-stop]], reminds Claude if it forgot.
 
