@@ -9,11 +9,11 @@ location: home:dev/mobile-slicer/ui
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/ui, home:dev/mobile-slicer/app/src/session/open.rs, home:dev/mobile-slicer/app/src/session/tests_open.rs, home:dev/mobile-slicer/app/src/android/cmds.rs, home:dev/mobile-slicer/docs/REQUIREMENTS.md, home:dev/mobile-slicer/docs/adr/0012-product-ui-built-by-trunk-old-harness-is-a-build-flag.md, home:dev/mobile-slicer/docs/adr/0018-premium-unlocks-only-the-appearance.md]
-reviewed: 2026-12-20T23:01Z
+reviewed: 2026-12-21T15:21Z
 ---
 
 ## What it is
-The web page that [[mobile-slicer]] shows inside its Android app. It is written in Rust with Leptos (a Rust library for web pages), compiled to WebAssembly (a compact code format that browsers run) and built by a tool called trunk into the folder `ui/dist`, which the app packs into the installable file (the APK, Android Package). There is no TypeScript and no JavaScript of our own: the few things a page needs from the browser (history entries, events, local storage) go through Rust bindings.
+The web page that [[mobile-slicer]] shows inside its Android app. It is written in Rust with Leptos (a Rust library for web pages), compiled to WebAssembly (a compact code format that browsers run) and built by a tool called trunk into the folder `ui/dist`, which the app packs into the installable file (the APK, Android Package). There is no TypeScript, and only two small JavaScript files of our own: `gl.js`, which draws the picture with WebGL (the browser's graphics interface), and `old_webview.js`, which runs before everything else and, when the phone's WebView (the built-in browser engine the app runs in) is older than version 96, shows a sentence asking to update Android System WebView instead of a blank screen (since 2026-12-21, architecture decision record ADR-0032). The other things a page needs from the browser (history entries, events, local storage) go through Rust bindings.
 
 ## What it does
 It is the whole visible app up to the viewer, which is a later step. Screens:
