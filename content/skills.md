@@ -75,8 +75,9 @@ Beside every task: a skill is loaded by the Claude instance when its description
 - [[skill-ligamagic-replicar-carrinho-nas-lojas]]
 - [[skill-regras-magic]]
 - [[skill-reparo-kubuntu]]
+- [[skill-parallel-instances]]
 
-20 of the 21 locally maintained skills have separate installed Claude and Codex copies, in `~/.claude/skills` and `~/.agents/skills`; [[skill-yuji-grill]] (a manual-only interview, added 2026-11-30) exists for Claude Code only. Their pages now retain both complete original `SKILL.md` files in Notes, beside the readable explanations. This includes the entire frontmatter description and instructions, rather than only a trigger summary. Referenced auxiliary files are not embedded. The complete-source rule and its checks are described in [[wiki-content]] and [[wiki-skill-source]].
+20 of the 21 locally maintained skills have separate installed Claude and Codex copies, in `~/.claude/skills` and `~/.agents/skills`; [[skill-yuji-grill]] (a manual-only interview, added 2026-11-30) exists for Claude Code only. Their pages now retain both complete original `SKILL.md` files in Notes, beside the readable explanations. This includes the entire frontmatter description and instructions, rather than only a trigger summary. Referenced auxiliary files are not embedded. The complete-source rule and its checks are described in [[wiki-content]] and [[wiki-skill-source]]. [[skill-parallel-instances]] (a procedure for work with 3 or more steps that can run at the same time, added 2026-12-21) also exists for Claude Code only.
 
 
 Codex-owned adaptations live in [[codex-skills]] and are installed by [[codex-skillsctl]]. Vendor document skills stay vendor-managed. The following registry lists every Codex adaptation; each link contains its complete source.

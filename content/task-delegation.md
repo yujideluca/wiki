@@ -52,7 +52,7 @@ The rule is written in `~/.claude/CLAUDE.md`, the instruction file Claude Code l
 The rule comes from a measurement of 2026-11-22 over 14 days of session records (21,788 calls to a model). The average call carried 149,000 tokens of context, and 86 % of the cost was in calls that carried more than 100,000. Subagents spent 39 % of the cost, most of it on the two largest models. Storing a large context again after a pause of more than about one hour, when the stored copy has expired, cost 14.5 %. Two earlier savings (2026-10-26 and 2026-11-07) had shortened only the text printed at the start of a session, which is under 2 % of an average call, because nothing measured the total. The program [[token-thrift]] now reports the total, so a saving is judged by it.
 
 ## Where it sits in the pipeline
-Inside every Claude Code session, each time the main session is about to do a step or start a helper.
+Inside every Claude Code session, each time the main session is about to do a step or start a helper. Work with 3 or more steps that can run at the same time follows [[skill-parallel-instances]], which adds the state file, the work blocks and the fixed report on top of this rule.
 
 ## Who receives its output
 Giovanni, as lower token use for the same work, visible in the report of [[token-thrift]].
