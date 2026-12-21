@@ -8,7 +8,7 @@ status: active
 fed_by: []
 feeds: []
 sources: [ralexandria:docs/SCENE-PROTOCOL.md, ralexandria:tools/scene_protocol.py, ralexandria:tools/scene_motion.py, ralexandria:tests/test_scene_protocol.py, ralexandria:tests/test_scene_motion.py, ralexandria:docs/forms/old-scenes.txt, ralexandria:docs/forms/spinal-canal.md, ralexandria:docs/REQUIREMENTS.md, ralexandria:docs/REVIEW-CHECKLIST.md, ralexandria:tools/scene_files.py, ralexandria:tools/review.py, ralexandria:frontend/src/Frames.elm, ralexandria:frontend/tests/FramesTests.elm, ralexandria:frontend/src/SceneApp.elm, ralexandria:frontend/static/scene-loader.js, ralexandria:reviews/spinal-canal.scenes.md, ralexandria:reviews/spinal-canal.scenes.repairs.md]
-reviewed: 2026-12-18T03:43Z
+reviewed: 2026-12-21T16:42Z
 memory: []
 ---
 
@@ -74,7 +74,7 @@ How the parts handle it:
 3. The steering session runs `python3 -I tools/scene_protocol.py check <scene id> form`.
 4. A reference instance collects how textbooks and teaching videos show the mechanism.
 5. One instance draws 4 to 8 key frames, two others take the silent test; `check <scene id> build` must pass.
-6. A builder writes the scene code from the tested frames.
+6. The steering session writes the requirement row into `docs/REQUIREMENTS.md` now, from the chain and the passed frames, and gives its number to the builder in the launch text. A builder writes the scene code from the tested frames. Since 2026-12-21 the builder does not write the row and does not commit; the steering session commits and merges (details and the status "not proven in a real run" on [[ralexandria-scene-pipeline]]).
 7. Two fresh instances take the silent test on the finished scene; motion and captions are checked; `check <scene id> done` must pass.
 8. The entry's one review asks whether the scene is true and earned its place.
 9. Giovanni's objection sends a scene back to the first step and changes the rule that let it through.
@@ -87,3 +87,5 @@ The instances that draw figures and scenes ([[ralexandria-scene-pipeline]]).
 
 ## Notes
 State on 2026-12-18: no animation has gone through stages 5 to 7 (key frames before code) yet. The entry `spinal-canal`, however, was decided and rebuilt by the protocol on 2026-12-18 (its first real run; record in `docs/forms/spinal-canal.md`). The two instances of stage 2 decided more strictly than Claude's proposal, and no piece was decided as an animation. Seven of its ten scenes were removed: `canal-axial-load-mri`, `canal-ct-slice-gaps`, `canal-epidural-fat-ct` and `canal-myelographic-effect` became text alone, and `canal-sedimentation-sign`, `canal-cervical-dynamic-mri` and `canal-infant-ultrasound-window` were replaced by three real patient images from open articles (CC BY 4.0, a licence that allows reuse with credit) shown as figures (`canal-sedimentation-mri`, `canal-neck-flexion-extension`, `canal-newborn-ultrasound`). Their requirement rows RX-208, RX-209, RX-210, RX-213, RX-214, RX-216 and RX-217 were deleted with their tests. Three stay as frames blocks (RX-277): `canal-posture-width`, `canal-flavum-buckling` and `canal-myelography-contrast`. The scene review of the three blocks (`reviews/spinal-canal.scenes.md`) found 14 faults, two of them major, each answered in `reviews/spinal-canal.scenes.repairs.md` (fixed, or rejected with a reason): the pair of posture pictures lacked the upright picture to compare with. Lesson in the protocol: a pair of pictures needs its reference state, and the note must name every drawing value the removed description named. The form decision and the silent test were also tried on other existing passages and scenes. In the silent test of five finished scenes both readers found that the drawing does not show what drives the movement. An artificial intelligence sees an animation only as single pictures, so these tests find missing steps but cannot show that movement teaches better than still pictures.
+
+Change of 2026-12-21: the instances of the stages above now work from briefs that follow the skill [[skill-parallel-instances]] (a skill is a written procedure that Claude loads for one kind of work). Stage 6 of `docs/SCENE-PROTOCOL.md` now says that the steering session writes the requirement row into `docs/REQUIREMENTS.md` and gives its number to the build instance in the launch text. This has not run on a real scene: it is not proven in a real run, and the next three scene runs are the test runs of the skill.

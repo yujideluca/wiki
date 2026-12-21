@@ -9,7 +9,7 @@ location: home:.claude/skills
 fed_by: []
 feeds: []
 sources: [home:.claude/skills, machine-bootstrap:mb.toml]
-reviewed: 2026-12-14T11:07Z
+reviewed: 2026-12-21T16:42Z
 ---
 
 ## What it is
