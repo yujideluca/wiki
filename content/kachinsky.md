@@ -8,8 +8,8 @@ status: active
 location: Kachinsky:
 fed_by: [project-template]
 feeds: []
-sources: [Kachinsky:README.md, Kachinsky:DESIGN.md, Kachinsky:docs/EFFECTS.md]
-reviewed: 2026-12-22T17:05Z
+sources: [Kachinsky:.github/workflows/quality-gate.yml, Kachinsky:.gitignore, Kachinsky:CLAUDE.md, Kachinsky:DESIGN.md, Kachinsky:README.md, Kachinsky:data/effects/awl_pin.fx, Kachinsky:data/effects/dash_momentum.fx, Kachinsky:data/effects/patch_post.fx, Kachinsky:data/effects/slab_brace.fx, Kachinsky:data/units.json, Kachinsky:docs/EFFECTS.md, Kachinsky:docs/GAME-DESIGN.md, Kachinsky:docs/MAINTENANCE.md, Kachinsky:docs/REQUIREMENTS.md, Kachinsky:docs/TESTES-AUTOMATIZADOS.md, Kachinsky:docs/TRACEABILITY.md, Kachinsky:docs/adr/0000-template.md, Kachinsky:docs/adr/0001-record-decisions.md, Kachinsky:docs/adr/0002-godot-and-effect-compiler.md, Kachinsky:docs/adr/0003-program-measures-skill-judges.md, Kachinsky:docs/adr/README.md, Kachinsky:generated/effects/awl_pin.gd, Kachinsky:generated/effects/dash_momentum.gd, Kachinsky:generated/effects/patch_post.gd, Kachinsky:generated/effects/slab_brace.gd, Kachinsky:pipeline-check.toml, Kachinsky:pipeline-check.version, Kachinsky:project.godot, Kachinsky:run/skill_tracker.gd, Kachinsky:scenes/main.tscn, Kachinsky:sim/catalog.gd, Kachinsky:sim/effect.gd, Kachinsky:sim/effect_compiler.gd, Kachinsky:sim/unit.gd, Kachinsky:sim/world.gd, Kachinsky:tests/case.gd, Kachinsky:tests/cases/test_battle.gd, Kachinsky:tests/cases/test_effects.gd, Kachinsky:tests/cases/test_scripts.gd, Kachinsky:tests/run_tests.gd, Kachinsky:themes/placeholder.gd, Kachinsky:tools/fx.sh, Kachinsky:tools/fx_compile.gd, Kachinsky:tools/hooks/pre-push, Kachinsky:tools/pipeline-check.sh, Kachinsky:tools/quality_gate.sh, Kachinsky:tools/screens.gd, Kachinsky:ui/effect_lab.gd, Kachinsky:ui/overlay.gd, Kachinsky:view/ground.gdshader, Kachinsky:view/main.gd, Kachinsky:view/sounds.gd, Kachinsky:view/sparks.gd, Kachinsky:view/sprite_factory.gd]
+reviewed: 2026-12-22T17:08Z
 ---
 
 ## What it is
