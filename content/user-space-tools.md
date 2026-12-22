@@ -9,7 +9,7 @@ location: home:.local/bin
 fed_by: []
 feeds: [claude-assistant]
 sources: [home:.local/bin]
-reviewed: 2026-12-14T11:07Z
+reviewed: 2026-12-22T00:49Z
 ---
 
 ## What it is
@@ -50,7 +50,7 @@ c -reads the upgrade steps in-> nt
 They give Claude Code language servers (programs that report code errors and definitions through the Language Server Protocol, LSP), build tools and helpers. The exception is [Elixir](https://elixir-lang.org/) 1.18 with Erlang/OTP 27 (OTP is the Open Telecom Platform, Erlang's standard libraries): those were installed with the system package manager `apt` by Giovanni, for the wiki.
 
 ## How it does it
-Small wrapper scripts on the `PATH` (the list of folders searched for commands) in `~/.local/bin`. pyright lives in `~/.local/share/pyright-pkg` because a virtual environment was not possible, and kotlin-lsp in `~/.local/opt/kotlin-lsp`. The exact paths and upgrade steps are kept in [[claude-auto-memory]].
+Small wrapper scripts on the `PATH` (the list of folders searched for commands) in `~/.local/bin`. pyright lives in `~/.local/share/pyright-pkg` because a virtual environment was not possible, and kotlin-lsp in `~/.local/opt/kotlin-lsp`. Since 2026-12-21 the Claude Code plugin that connects kotlin-lsp (`kotlin-lsp@claude-plugins-official`) is switched off in `~/.claude/settings.json` (`enabledPlugins`), because it had not been used since 2026-10-23; the program itself is still installed, and setting the entry back to `true` reconnects it. The exact paths and upgrade steps are kept in [[claude-auto-memory]].
 
 ## Where it sits in the pipeline
 Under the work of every project.
