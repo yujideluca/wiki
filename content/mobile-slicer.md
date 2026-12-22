@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer-spike
 fed_by: [giovanni, claude-code]
 feeds: [phone]
 sources: [home:dev/mobile-slicer/docs/adr/0032-the-page-needs-webview-96-and-says-so-on-an-older-one.md, home:dev/mobile-slicer/tools/old_android_ui_run.sh, home:dev/mobile-slicer/docs/adr/0030-content-files-are-opened-through-an-unstable-provider-client.md, home:dev/mobile-slicer/docs/adr/0031-the-recent-apps-picture-is-switched-off-with-one-activity-call.md, home:dev/mobile-slicer/docs/evidence/issues9-10-56-20261220/README.md, home:dev/mobile-slicer/docs/adr/0029-a-part-of-a-multi-frame-file-is-written-as-a-new-file-of-its-frames.md, home:dev/mobile-slicer/docs/evidence/second-reader-20261220.md, home:dev/mobile-slicer-spike/REPORT.md, home:dev/ideas/mobile-slicer-design.md, home:dev/ideas/mobile-slicer.md, home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/docs/REQUIREMENTS.md, home:dev/mobile-slicer/docs/adr/0022-the-window-counts-in-value-steps.md, home:dev/mobile-slicer/docs/adr/0023-uneven-means-off-the-even-grid.md, home:dev/mobile-slicer/docs/adr/0026-an-anonymised-file-keeps-only-the-picture.md]
-reviewed: 2026-12-22T01:10Z
+reviewed: 2026-12-22T13:39Z
 ---
 
 ## What it is
