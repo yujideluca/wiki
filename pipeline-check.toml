@@ -1,6 +1,6 @@
 # Limits for tools/pipeline-check (ADR-0005). Changed only by Giovanni, in a commit with a decision-log row saying why.
 projeto = "wiki"
-aviso_a = 0.8
+aviso_a = 0.8            # share of a limit that warns: there is still time to act before the limit is reached
 
 [gate]
 command = "tools/quality_gate.sh"
@@ -12,14 +12,15 @@ pure_dirs = []                       # the wiki has no pure/framework split to e
 [[fitness]]
 id = "arquivo-maior"                 # no Elixir or Elm file with several jobs (largest today: Main.elm, 578)
 kind = "max_file_lines"
-limit = 800
+limit = 800  # a very long file usually holds parts that change separately; warns only, a file is split by meaning (Giovanni 2026-12-22)
+warn_only = true
 dirs = ["server/lib", "frontend/src"]
 extensions = ["ex", "elm"]
 
 [[fitness]]
 id = "gate-segundos"
 kind = "gate_seconds"
-limit = 1200
+limit = 1200  # a slow gate gets skipped
 
 [github]
 repo = "yujideluca/wiki"

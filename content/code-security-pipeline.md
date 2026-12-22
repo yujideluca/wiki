@@ -8,7 +8,7 @@ status: active
 fed_by: []
 feeds: []
 sources: [project-template:README.md, project-template:CLAUDE.md, pipeline-check:src/lib.rs, wiki:docs/adr/0003-login-gate-and-decoy.md, workflow-memory:mem/privacy-patterns.tsv]
-reviewed: 2026-12-14T16:25Z
+reviewed: 2026-12-22T17:10Z
 ---
 
 ## What it is
@@ -18,7 +18,7 @@ This is the entry node of a small set of pages that explain how Giovanni's softw
 trigger t1: Someone changes code and pushes it | [[branch-protection-explained]]
 step s1: The local pre-push check runs the gate before main is pushed | [[branch-protection-explained]]
 step s2: Automatic checks on GitHub run the same gate | [[ci-explained]]
-step s3: The gate runs tests, requirement tags, mutation and size limits | [[quality-gate-explained]]
+step s3: The gate runs tests, requirement tags, mutation, limits and code rules | [[quality-gate-explained]]
 step s4: The secret scanners look for keys, tokens and personal data | [[security-layers]]
 decide d1: Does any check fail?
 step s5: The push or merge is stopped and the change is fixed

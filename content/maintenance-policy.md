@@ -22,7 +22,7 @@ It defines technical debt: anything that works today but makes the next change s
 A limitation found while working becomes an issue in the same session, and the monthly review checks the list. Since 2026-10-24 a program checks the rules: [[pipeline-check]] (in its own repository, pinned in `pipeline-check.version`) runs the gate, the architecture rule and the fitness limits, computes the DORA figures and fails when a limit is crossed ([[maintenance-pipeline]]); on a private repository of a free GitHub plan, which cannot require the check, a local pre-push check stands in for branch protection.
 
 ## Where it sits in the pipeline
-Part of the template, copied into each project.
+Part of the template, copied into each project. How the code itself is written and divided is a separate rule set, the [[code-structure-guideline]].
 
 ## Who receives its output
 The [[monthly-architecture-review]] and every Claude session (through each project's CLAUDE.md).
