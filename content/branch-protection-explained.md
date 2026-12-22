@@ -9,7 +9,7 @@ location: project-template:tools/hooks/pre-push
 fed_by: []
 feeds: []
 sources: [project-template:tools/hooks/pre-push, pipeline-check:src/lib.rs, workflow-memory:pipeline-check.toml, codex-pbar:pipeline-check.toml, machine-bootstrap:DESIGN.md]
-reviewed: 2026-12-22T17:10Z
+reviewed: 2026-12-22T17:45Z
 ---
 
 ## What it is

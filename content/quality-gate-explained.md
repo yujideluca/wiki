@@ -9,7 +9,7 @@ location: project-template:tools/quality_gate.sh
 fed_by: []
 feeds: []
 sources: [project-template:tools/quality_gate.sh, project-template:pipeline-check.toml, pipeline-check:src/lib.rs, pipeline-check:src/traceability.rs]
-reviewed: 2026-12-22T17:10Z
+reviewed: 2026-12-22T17:45Z
 ---
 
 ## What it is

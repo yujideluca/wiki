@@ -9,7 +9,7 @@ location: project-template:CLAUDE.md
 fed_by: []
 feeds: []
 sources: [project-template:CLAUDE.md, project-template:pipeline-check.toml, pipeline-check:src/code_rules.rs, pipeline-check:tests/code_rules.rs, pipeline-check:src/fitness.rs, pipeline-check:docs/REQUIREMENTS.md, pipeline-check:DESIGN.md]
-reviewed: 2026-12-22T17:10Z
+reviewed: 2026-12-22T17:45Z
 ---
 
 ## What it is

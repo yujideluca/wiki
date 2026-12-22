@@ -9,7 +9,7 @@ location: pipeline-check:src
 fed_by: [fitness-check]
 feeds: [quizapp-ci, skill-revisao-manutencao]
 sources: [pipeline-check:LICENSE, pipeline-check:src/lib.rs, pipeline-check:src/gate.rs, pipeline-check:src/shellcheck.rs, pipeline-check:src/code_rules.rs, pipeline-check:src/fitness.rs, pipeline-check:src/github.rs, pipeline-check:src/prepush.rs, pipeline-check:src/traceability.rs, pipeline-check:docs/adr/0003-one-repository-consumed-by-version.md, pipeline-check:DESIGN.md, pipeline-check:docs/TESTES-AUTOMATIZADOS.md, QuizApp:pipeline-check.toml, QuizApp:tools/pipeline-check.sh, QuizApp:docs/adr/0013-program-measures-skill-judges.md]
-reviewed: 2026-12-22T17:10Z
+reviewed: 2026-12-22T17:45Z
 ---
 
 ## What it is
