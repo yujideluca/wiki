@@ -7,7 +7,7 @@ project: none
 status: active
 location: project-template:
 fed_by: []
-feeds: [quizapp, wiki]
+feeds: [quizapp, wiki, kachinsky]
 sources: [project-template:README.md, project-template:CLAUDE.md, project-template:DESIGN.md, project-template:pipeline-check.version]
 reviewed: 2026-12-14T16:25Z
 ---
