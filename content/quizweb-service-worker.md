@@ -19,7 +19,7 @@ reviewed: 2026-11-07T13:23Z
 It caches every file of the app. It tries the network first and uses the cache only as the offline fallback, so a deploy shows up on the next open; after 4 seconds without an answer it uses the saved copy, so the app still opens quickly on a bad connection. The page reloads once when a new worker takes over.
 
 ## How it does it
-When any cached file changes, the `VERSION` constant in the file must be raised, so installed copies notice the change and update.(It is an offline cache key: `v13` after the maintenance commit of 2026-11-06, and `v14` since the FSP-Fälle port of the same day (FSP: Fachsprachprüfung, the German medical-language exam), which also caches `src/fsp.js` and `vocab/fsp_cases.json`; [[quizweb-fsp]]. `v15` since the script-style cases of 2026-11-07.)
+When any cached file changes, the `VERSION` constant in the file must be raised, so installed copies notice the change and update.(It is an offline cache key: `v13` after the maintenance commit of 2026-11-06, and `v14` since the FSP-Fälle port of the same day (FSP: Fachsprachprüfung, the German medical-language exam), which also caches `src/fsp.js` and `vocab/fsp_cases.json`; [[quizweb-fsp]]. `v15` since the script-style cases of 2026-11-07.) `v16` since 2026-12-22, when two comments in `src/store.js` changed.
 
 ## Where it sits in the pipeline
 Between [[github-pages]] and the browser.
