@@ -9,7 +9,7 @@ location: QuizApp:core/src/main/java/dev/yuji/quiz/domain/GameMode.kt
 fed_by: []
 feeds: [card-factory]
 sources: [QuizApp:core/src/main/java/dev/yuji/quiz/domain/GameMode.kt, QuizApp:DESIGN.md, QuizApp:app/src/main/assets/content.json, QuizApp:docs/adr/0014-fsp-case-simulations.md]
-reviewed: 2026-12-14T16:25Z
+reviewed: 2026-12-23T04:26Z
 ---
 
 ## What it is

@@ -9,7 +9,7 @@ location: project-template:
 fed_by: []
 feeds: []
 sources: [project-template:README.md, project-template:CLAUDE.md, project-template:pipeline-check.toml, project-template:tools/quality_gate.sh, project-template:.github/workflows/quality-gate.yml, project-template:docs/TESTES-AUTOMATIZADOS.md]
-reviewed: 2026-12-14T16:25Z
+reviewed: 2026-12-23T04:26Z
 ---
 
 ## What it is
@@ -17,7 +17,7 @@ A repository is a project folder tracked by [Git](https://git-scm.com/), a tool 
 
 ## What it does
 The skeleton has these parts:
-- `CLAUDE.md` (and `AGENTS.md` for Codex): the principles and working rules for the assistant, each principle paired with the check that enforces it.
+- `CLAUDE.md`: the principles and working rules for the assistant, each principle paired with the check that enforces it. The template has no `AGENTS.md` (the matching file for the Codex assistant); some projects added their own.
 - `DESIGN.md`: diagrams of the system and the decision log, a table with one row per decision and its maintenance type.
 - `docs/adr/`: one file per structural decision ([[adr-explained]]).
 - `docs/REQUIREMENTS.md`: the promises of the program, each with an ID such as `PC-3`; `docs/TRACEABILITY.md` is the generated table that maps each ID to its tests ([[check-traceability]]).
@@ -29,7 +29,7 @@ The skeleton has these parts:
 - `.github/workflows/quality-gate.yml`: the automatic checks on GitHub ([[ci-explained]]).
 
 ## How it does it
-New projects copy the template folder; the wiki page [[new-project]] describes the steps. Not every older project has every part: [[checks-remote-terminal]] and [[checks-processing-sketches]] have a lighter gate, and [[checks-status-quo]] still carries placeholder gate steps.
+New projects copy the template folder; the wiki page [[new-project]] describes the steps. Not every older project has every part: [[checks-remote-terminal]] and [[checks-processing-sketches]] have a lighter gate.
 
 ## Where it sits in the pipeline
 It is the shared shape that the per-project pages in [[code-security-pipeline]] refer to.

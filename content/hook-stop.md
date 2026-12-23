@@ -9,7 +9,7 @@ location: workflow-memory:mem/hooks.py
 fed_by: [claude-code-settings]
 feeds: [mem-sync]
 sources: [workflow-memory:mem/hooks.py]
-reviewed: 2026-11-18T06:23Z
+reviewed: 2026-12-23T04:26Z
 ---
 
 ## What it is

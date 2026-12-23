@@ -9,7 +9,7 @@ location: wiki:content
 fed_by: [claude-code, codex, skill-wiki-page-writer]
 feeds: [wiki-build, wiki-check]
 sources: [wiki:content/_kinds.json, wiki:content/_ignore.txt, wiki:AGENTS.md, wiki:CLAUDE.md]
-reviewed: 2026-11-06T21:40Z
+reviewed: 2026-12-23T04:26Z
 ---
 
 ## What it is

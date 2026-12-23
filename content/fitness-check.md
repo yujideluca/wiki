@@ -9,7 +9,7 @@ location: QuizApp:pipeline-check.toml
 fed_by: []
 feeds: [quizapp-quality-gate, pipeline-check]
 sources: [QuizApp:pipeline-check.toml]
-reviewed: 2026-10-24T22:03Z
+reviewed: 2026-12-23T04:26Z
 ---
 
 ## What it is
