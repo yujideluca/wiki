@@ -9,11 +9,11 @@ location: Kachinsky:
 fed_by: [project-template]
 feeds: []
 sources: [Kachinsky:data, Kachinsky:docs, Kachinsky:generated, Kachinsky:run, Kachinsky:scenes, Kachinsky:sim, Kachinsky:tests, Kachinsky:themes, Kachinsky:tools, Kachinsky:ui, Kachinsky:view, Kachinsky:.github/workflows/quality-gate.yml, Kachinsky:.gitignore, Kachinsky:CLAUDE.md, Kachinsky:DESIGN.md, Kachinsky:IDEA.md, Kachinsky:README.md, Kachinsky:export_presets.cfg, Kachinsky:pipeline-check.toml, Kachinsky:pipeline-check.version, Kachinsky:project.godot]
-reviewed: 2026-12-22T19:30Z
+reviewed: 2026-12-23T03:33Z
 ---
 
 ## What it is
-Kachinsky is an original computer game in development (working title). It is a real-time strategy game, which means that both sides command their units at the same time instead of taking turns. Around the battles sits a roguelike run: a chain of battles that starts again after defeat, with new cards collected on the way. It is made with [Godot](https://godotengine.org/), a free program for building games, in its own language GDScript. The state on 2026-12-22 is the first version: a run of two days with four battles, a shop after each battle, 48 original machines and two bosses. Three more days are planned. So far only the computer has played whole runs, no person.
+Kachinsky is an original computer game in development (working title). It is a real-time strategy game, which means that both sides command their units at the same time instead of taking turns. Around the battles sits a roguelike run: a chain of battles that starts again after defeat, with new cards collected on the way. It is made with [Godot](https://godotengine.org/), a free program for building games, in its own language GDScript. The state on 2026-12-22 is the first version: a run of two days with four battles, a shop after each battle, 48 original machines and two bosses. Next, Giovanni plays three runs, then the single battle is improved, and only then three more days follow. So far only the computer has played whole runs, no person.
 
 ## Flow
 trigger t1: An effect of a unit has to change | [[giovanni]]
@@ -83,9 +83,9 @@ The code is kept in the private GitHub repository `yujideluca/Kachinsky`. A GitH
 Debt policy and monthly review as in the template (`docs/MAINTENANCE.md`).
 
 ## What it does
-A run leads through two days. Each day has a small opponent and then a boss, a stronger opponent with a special machine. In a battle the player owns a main station that brings ore, the money of the battle. Cards stand for machines that a station can build for ore. New stations bring more ore and make further cards usable. The battle ends when a main station is destroyed. After it the shop offers two new machines and one improvement for coins. One lost battle per run may be repeated. A battle may also be left once without a penalty. The second time counts as a defeat.
+A run leads through two days. Each day has a small opponent and then a boss, a stronger opponent with a special machine. In a battle the player owns a main station that brings ore, the money of the battle. Cards stand for machines that a station can build for ore. New stations bring more ore and make further cards usable. The battle ends when a main station is destroyed. After it the shop offers two new machines and one improvement for coins. One lost battle per run may be repeated: it pays 40 coins, and the shop then always has a machine at that price. A battle may also be left once without a penalty. The second time counts as a defeat.
 
-Every key can be changed. The parts of the battle display can be moved, and there are two ready arrangements. Holding a key repeats a command, which is called rapid fire, and a small moving picture explains it when it helps. Places nobody has looked at stay dark.
+Every key can be changed. The parts of the battle display can be moved, and there are two ready arrangements. While parts are being moved, the battle stands still and takes no orders. Holding a key repeats a command, which is called rapid fire, and a small moving picture explains it when it helps. Places nobody has looked at stay dark.
 
 The battle is shown on a three-dimensional field with flat pixel figures. The game counts clean stutter-steps: shooting, moving while the weapon reloads, and shooting again. In the Effect Lab (key F1) an effect such as "On hit: slow target by 30% for 2s." is turned into code and used at once on the practice fields. In a run it does not count, so that strength comes only from the shop.
 
