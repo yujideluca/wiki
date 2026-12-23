@@ -9,7 +9,7 @@ location: Kachinsky:
 fed_by: [project-template]
 feeds: []
 sources: [Kachinsky:data, Kachinsky:docs, Kachinsky:generated, Kachinsky:run, Kachinsky:scenes, Kachinsky:sim, Kachinsky:tests, Kachinsky:themes, Kachinsky:tools, Kachinsky:ui, Kachinsky:view, Kachinsky:.github/workflows/quality-gate.yml, Kachinsky:.gitignore, Kachinsky:CLAUDE.md, Kachinsky:DESIGN.md, Kachinsky:IDEA.md, Kachinsky:README.md, Kachinsky:export_presets.cfg, Kachinsky:pipeline-check.toml, Kachinsky:pipeline-check.version, Kachinsky:project.godot]
-reviewed: 2026-12-23T03:33Z
+reviewed: 2026-12-23T03:47Z
 ---
 
 ## What it is
@@ -91,6 +91,8 @@ The battle is shown on a three-dimensional field with flat pixel figures. The ga
 
 ## How it does it
 The rules run 20 times per second and are kept apart from the picture, so that they can be tested without a window. An order does not wait for the next of these steps: it acts at the click (during the pause, when the battle goes on), and the picture draws each unit a little ahead on the way it is going, then glides back onto the exact position. If the order comes in the last tenth of a second before a shot, the shot leaves at once and the reload becomes longer by the same time. The script `tools/latency.gd` opens the real game and measures how long a click takes until the unit is seen moving. The compiler builds code only from fixed patterns and numbers.
+
+Units of the same side slide past each other as if oiled. A walking unit is moved by its own side only sideways and softly, so it keeps its speed. Idle units step out of the way, shooting ones stay, and enemies still block. The script `tools/crowd.gd` measures this in nine crowded situations: how much longer the units need than when each walks alone.
 
 The computer opponent gives its orders the same way as the player and pays the same prices. Its character stands in `data/opponents.json`: when it builds stations, when it attacks and which machines it buys. The script `tools/duel.gd` lets a simple computer player fight each opponent without a window, to see whether it can be beaten in more than one way. The script `tools/playthrough.gd` plays a whole run in the real window and takes pictures. The run is saved after every step, so it goes on after the game was closed.
 
