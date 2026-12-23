@@ -9,7 +9,7 @@ location: QuizWeb:src/controller.js
 fed_by: [quizweb-domain, quizweb-fsp, quizweb-store]
 feeds: [quizweb-app]
 sources: [QuizWeb:src/controller.js]
-reviewed: 2026-11-07T13:23Z
+reviewed: 2026-12-23T15:32Z
 ---
 
 ## What it is
@@ -29,4 +29,4 @@ Between [[quizweb-app]] (the screens) and [[quizweb-domain]].
 
 ## Notes
 
-`importData` refuses backups whose progress or history is null or an array, and refuses a numeric format version newer than 1. It keeps progress entries only when their card identifier matches the entry key, and history counts only when they are positive integers. Invalid individual entries are skipped; this is filtering rather than a complete validation of every progress field.
+`importData` refuses backups whose progress or history is null or an array, and refuses a numeric format version newer than 1. Since 2026-12-23 it keeps a progress entry only when the card identifier matches the entry key, every field has the right type, and no time lies further ahead than the app itself can write (with one day of slack for a clock that runs ahead). Before, a broken entry could silently take a card out of the queues. History counts are kept only when they are positive integers. The number of progress entries left out is returned, and the settings screen shows it.

@@ -9,7 +9,7 @@ location: QuizWeb:src/fsp.js
 fed_by: [fsp-case]
 feeds: [quizweb-app, quizweb-content, quizweb-controller]
 sources: [QuizWeb:src/fsp.js, QuizWeb:tests/fsp.test.js, QuizWeb:tests/architecture.test.js, QuizWeb:src/app.js, QuizWeb:README.md]
-reviewed: 2026-11-07T13:22Z
+reviewed: 2026-12-23T15:32Z
 ---
 
 ## What it is
@@ -35,4 +35,4 @@ Between the shared case file `vocab/fsp_cases.json` (a copy of the app's, compar
 - `fspPassed`, `fspGrade`: pass test and grade from score and card phase
 - `startRun`, `isRunFinished`, `runStep`, `runOrder`: a new run, whether it is over, the current step, the shown answer order
 - `pick`, `nextStep`: pick an answer (ignored after solving, for a repeated wrong pick or an invalid index); move on (only after solving)
-- `runScore`, `partScores`: share of first-try right steps over all steps; right and total per exam part over the finished steps
+- `runScore`, `partScores`: share of first-try right steps over all steps (0 for a case without steps, since 2026-12-23); right and total per exam part over the finished steps

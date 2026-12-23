@@ -8,8 +8,8 @@ status: active
 location: QuizWeb:src/store.js
 fed_by: []
 feeds: [quizweb-controller]
-sources: [QuizWeb:src/store.js]
-reviewed: 2026-12-23T04:26Z
+sources: [QuizWeb:src/store.js, QuizWeb:tests/store.test.js]
+reviewed: 2026-12-23T15:32Z
 ---
 
 ## What it is
@@ -19,7 +19,9 @@ reviewed: 2026-12-23T04:26Z
 It saves and loads everything. Because the data lives only in that device's browser, Settings > Backup saves it to a file and reads it back. A restore brings back progress, answer history and daily goal, but not the theme or the language.
 
 ## How it does it
-Every access is guarded: Safari's private mode can throw an error on storage, and then the app keeps working from a copy in memory for that session instead of crashing.
+Every access is guarded: a browser that blocks storage throws an error, and then the app keeps working from memory for that session. Since 2026-12-23 the player is told so by a notice on every screen, because the progress is lost at reload. Every later write also retries what was refused before, and the notice goes away once everything is stored.
+
+Stored progress or history that cannot be read is not thrown away. The unreadable text is copied to a second key (`quiz.progress.corrupt` or `quiz.history.corrupt`, then `.corrupt.2` and so on) before anything new is written, and a notice with an OK button says so. The key `quiz.damage-unseen` keeps that notice alive across reloads until the player presses OK. The app has no screen to view or restore the copy. `tests/store.test.js` checks all of this.
 
 ## Where it sits in the pipeline
 Under the [[quizweb-controller]].
