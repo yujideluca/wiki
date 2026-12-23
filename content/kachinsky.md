@@ -9,7 +9,7 @@ location: Kachinsky:
 fed_by: [project-template]
 feeds: []
 sources: [Kachinsky:data, Kachinsky:docs, Kachinsky:generated, Kachinsky:run, Kachinsky:scenes, Kachinsky:sim, Kachinsky:tests, Kachinsky:themes, Kachinsky:tools, Kachinsky:ui, Kachinsky:view, Kachinsky:.github/workflows/quality-gate.yml, Kachinsky:.gitignore, Kachinsky:CLAUDE.md, Kachinsky:DESIGN.md, Kachinsky:IDEA.md, Kachinsky:README.md, Kachinsky:export_presets.cfg, Kachinsky:pipeline-check.toml, Kachinsky:pipeline-check.version, Kachinsky:project.godot]
-reviewed: 2026-12-23T04:15Z
+reviewed: 2026-12-23T05:55Z
 ---
 
 ## What it is
@@ -99,7 +99,9 @@ Units of the same side slide past each other as if oiled. A walking unit is move
 The computer opponent gives its orders the same way as the player and pays the same prices. Its character stands in `data/opponents.json`: when it builds stations, when it attacks and which machines it buys. The script `tools/duel.gd` lets a simple computer player fight each opponent without a window, to see whether it can be beaten in more than one way. The script `tools/playthrough.gd` plays a whole run in the real window and takes pictures. The run is saved after every step, so it goes on after the game was closed.
 
 ## Where it sits in the pipeline
-It started from [[project-template]] and uses its quality gate. Start it with `godot --path ~/dev/Kachinsky`. The script `tools/export.sh` builds one file for Linux that needs no Godot. That file has run on one laptop only. A test on clean machines is still open, and there is no Windows version yet.
+It started from [[project-template]] and uses its quality gate. Start it with `godot --path ~/dev/Kachinsky`. The script `tools/export.sh` builds one file for Linux that needs no Godot, and packs it into an archive (`build/kachinsky-linux-x86_64.tar.gz`). Friends get the archive, because a file downloaded alone loses the permission to be started: on Ubuntu a double click on it ended in the message "no app installed".
+
+**Clean Linux systems (2026-12-23).** The workflow `clean-linux` on GitHub unpacks the archive on bare images of Ubuntu, Debian, Fedora, Arch and Linux Mint, starts the game on a virtual screen and fails when the title is not in the picture. It runs when the export changes and every Monday. The first run passed on all five. The game was also started by hand on the real desktops of the same five systems in virtual machines (`docs/CLEAN-LINUX.md` in the repository). Real graphics cards other than the one in Giovanni's laptop, sound and a download through a browser are untested. There is no Windows version yet.
 
 ## Who receives its output
 [[giovanni]], who plays the first version and decides about the next step.
