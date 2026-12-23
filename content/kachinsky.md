@@ -9,7 +9,7 @@ location: Kachinsky:
 fed_by: [project-template]
 feeds: []
 sources: [Kachinsky:data, Kachinsky:docs, Kachinsky:generated, Kachinsky:run, Kachinsky:scenes, Kachinsky:sim, Kachinsky:tests, Kachinsky:themes, Kachinsky:tools, Kachinsky:ui, Kachinsky:view, Kachinsky:.github/workflows/clean-linux.yml, Kachinsky:.github/workflows/quality-gate.yml, Kachinsky:.gitignore, Kachinsky:CLAUDE.md, Kachinsky:DESIGN.md, Kachinsky:IDEA.md, Kachinsky:README.md, Kachinsky:export_presets.cfg, Kachinsky:pipeline-check.toml, Kachinsky:pipeline-check.version, Kachinsky:project.godot]
-reviewed: 2026-12-23T17:25Z
+reviewed: 2026-12-23T17:38Z
 ---
 
 ## What it is
@@ -85,7 +85,7 @@ Debt policy and monthly review as in the template (`docs/MAINTENANCE.md`).
 ## What it does
 A run leads through two days. Each day has a small opponent and then a boss, a stronger opponent with a special machine. In a battle the player owns a main station that brings ore, the money of the battle. Cards stand for machines that a station can build for ore. New stations bring more ore and make further cards usable. The battle ends when a main station is destroyed. After it the shop offers two new machines and one improvement for coins. One lost battle per run may be repeated: it pays 40 coins, and the shop then always has a machine at that price. A battle may also be left once without a penalty. The second time counts as a defeat.
 
-The game starts in full screen; the menus or the key F11 change that, and the choice is saved. The view of the field moves with the arrow keys, with the mouse at the edge of the screen (in full screen), with the middle mouse button held, with a click on the small map, and with a double click in the list of stations. Units and stations can be saved on the number keys 1 to 5 with Ctrl. With Shift held, orders are done one after the other, for example move, attack, move on, and the way is drawn on the field.
+The game starts in full screen; the menus or the key F11 change that, and the choice is saved. The view of the field moves with the arrow keys, with the mouse at the edge of the screen (in full screen), with the middle mouse button held, with a click on the small map, and with a double click in the list of stations. General controls work as in the well-known game StarCraft 2: Escape cancels what was ordered last and pays it back, the menu is on F10, units can patrol or follow another unit, and each station has its own gathering place. Units and stations can be saved on the number keys with Ctrl. With Shift held, orders are done one after the other, for example move, attack, move on, and the way is drawn on the field.
 
 Every key can be changed. The parts of the battle display can be moved, and there are two ready arrangements. While parts are being moved, the battle stands still and takes no orders. Holding a key repeats a command, which is called rapid fire, and a small moving picture explains it when it helps. Places nobody has looked at stay dark.
 
