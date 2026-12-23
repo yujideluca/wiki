@@ -1,7 +1,7 @@
 ---
 id: wiki
-title: Wiki (this site)
-aliases: [wiki, concept wiki]
+title: Data master (this site)
+aliases: [data master, wiki, concept wiki]
 kind: project
 project: none
 status: active
@@ -10,11 +10,11 @@ fed_by: [claude-code, project-template]
 feeds: []
 sources: [wiki:docs/2026-10-22-wiki-design.md, wiki:DESIGN.md, wiki:docs/REQUIREMENTS.md, wiki:docs/adr, wiki:CLAUDE.md]
 memory: [#f1e117]
-reviewed: 2026-12-23T04:26Z
+reviewed: 2026-12-23T17:15:19Z
 ---
 
 ## What it is
-This site is a wiki: an encyclopedia of every project, program, skill and process in Giovanni's systems, with a map that shows how they connect. Each topic has its own page, written so that a reader who knows nothing about the system or its technical language can follow it. New to a word? Open the [[glossary]], which explains the terms used on the pages. The repository `yujideluca/wiki` is public (since 2026-10-25), the folder is `~/dev/wiki`, and the project was started on 2026-10-22 from [[project-template]].
+This site, called Data master, is a wiki: an encyclopedia of every project, program, skill and process in Giovanni's systems, with a map that shows how they connect. Each topic has its own page, written so that a reader who knows nothing about the system or its technical language can follow it. New to a word? Open the [[glossary]], which explains the terms used on the pages. The repository `yujideluca/wiki` is public (since 2026-10-25), the folder is `~/dev/wiki`, and the project was started on 2026-10-22 from [[project-template]].
 
 ## Flow
 trigger t1: Claude finishes a task that changed a system | [[end-of-task]]

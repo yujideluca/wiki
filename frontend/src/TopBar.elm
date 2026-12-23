@@ -41,7 +41,7 @@ topBar model =
                 , text
                     (case model.route of
                         MapView ->
-                            "Wiki"
+                            s.appName
 
                         ArticleView _ ->
                             s.backToMap

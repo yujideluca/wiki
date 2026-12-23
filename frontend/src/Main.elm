@@ -488,10 +488,10 @@ view model =
     { title =
         case ( model.route, model.article ) of
             ( ArticleView _, Loaded art ) ->
-                art.title ++ " · Wiki"
+                art.title ++ " · " ++ s.appName
 
             _ ->
-                "Wiki"
+                s.appName
     , body =
         [ div [ A.class ("app " ++ routeClass model.route) ]
             [ TopBar.topBar model

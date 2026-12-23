@@ -1,4 +1,6 @@
-# Wiki
+# Data master
+
+The site is called "Data master"; the repository, the `wiki` command and the service keep the name `wiki`.
 
 Private wiki of Giovanni's projects and workflow: a Dark-style map of every program, skill and process, hover for a
 summary, click for the full page. English only. Online at

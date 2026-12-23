@@ -135,6 +135,10 @@ Newest first. **Type** is the ISO/IEC/IEEE 14764 maintenance category: *correcti
 | 2026-10-22 | Initial | Elm front end, Elixir back end (ADR-0002) | Giovanni's choice of languages |
 | 2026-10-22 | Initial | Project started from `~/dev/project-template` | Golden path: ADRs, requirements, gate and CI from day one |
 
+### 2026-12-23: the site is called "Data master" (BR-1)
+
+Type: perfective. Giovanni renamed the site. The shown name lives in `UiText.appName` (top bar, tab title) and in the title of page `wiki`. The repository, folder, `wiki` command, service and address keep the name `wiki`: renaming them would break hooks, links and the sign-in. The decoy page stays anonymous.
+
 ## 5. Known limitations
 
 Tracked as GitHub Issues labelled `debt` (see `docs/MAINTENANCE.md`). At the start:

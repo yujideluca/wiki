@@ -4,7 +4,8 @@ module UiText exposing (Strings, sectionHeading, strings)
 
 
 type alias Strings =
-    { search : String
+    { appName : String
+    , search : String
     , noResults : String
     , whatItIs : String
     , whatItDoes : String
@@ -56,7 +57,8 @@ type alias Strings =
 
 strings : Strings
 strings =
-    { search = "Search the system…"
+    { appName = "Data master"
+    , search = "Search the system…"
     , noResults = "Nothing found"
     , whatItIs = "What it is"
     , whatItDoes = "What it does"

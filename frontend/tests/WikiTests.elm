@@ -1152,6 +1152,11 @@ suite =
             , test "the glossary link is named" <|
                 \_ ->
                     UiText.strings.glossary |> Expect.equal "Glossary"
+
+            -- REQ BR-1
+            , test "the site is called Data master" <|
+                \_ ->
+                    UiText.strings.appName |> Expect.equal "Data master"
             ]
         ]
 
