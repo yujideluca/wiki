@@ -10,7 +10,7 @@ fed_by: [claude-code, project-template]
 feeds: []
 sources: [wiki:docs/2026-10-22-wiki-design.md, wiki:DESIGN.md, wiki:docs/REQUIREMENTS.md, wiki:docs/adr, wiki:CLAUDE.md]
 memory: [#f1e117]
-reviewed: 2026-12-23T17:15:19Z
+reviewed: 2026-12-23T17:17Z
 ---
 
 ## What it is
