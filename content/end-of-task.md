@@ -8,14 +8,14 @@ status: active
 fed_by: []
 feeds: []
 sources: [home:.claude/CLAUDE.md, wiki:server/lib/wiki/cli.ex]
-reviewed: 2026-11-22T22:52Z
+reviewed: 2026-12-23T04:44Z
 ---
 
 ## What it is
 This page describes what Claude does every time it finishes a task, so that the memory and this wiki never fall behind what has actually been built. Giovanni decided on 2026-10-22 that the wiki update is tied to the `mem use` report.
 
 ## Flow
-trigger t1: Claude finishes a coding task | [[claude-code]]
+trigger t1: Claude finishes a task that changed something | [[claude-code]]
 trigger t2: Claude tries to stop after code changes without publishing | [[wiki-hook-stop]]
 step s1: Proves the work by running checks | [[skill-verification-before-completion]]
 step s2: Writes or updates the English pages | [[wiki-content]]
@@ -54,7 +54,7 @@ When the work runs in instances ([[skill-parallel-instances]]), the instances do
 The rule is written in [[global-claude-md]]; the checks that guard publishing are in [[wiki-check]]; and a safety net, [[wiki-hook-stop]], reminds Claude if it forgot.
 
 ## Where it sits in the pipeline
-It is the last step of every coding task, in any project.
+It is the last step of every task that changed something in Giovanni's systems, whether or not code was written, in any project.
 
 ## Who receives its output
 The wiki content ([[wiki-content]]), [[github]] (where the wiki is stored) and the memory log [[events-log]].

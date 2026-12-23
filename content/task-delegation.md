@@ -10,7 +10,7 @@ fed_by: []
 feeds: []
 sources: [home:.claude/CLAUDE.md, home:.claude/settings.json, workflow-memory:docs/adr/0010-briefings-before-full-text.md]
 memory: [b62cf5]
-reviewed: 2026-12-21T16:42Z
+reviewed: 2026-12-23T04:44Z
 ---
 
 ## What it is
@@ -47,12 +47,12 @@ It sorts every step into one of four levels and gives it to the cheapest level t
 It also limits what every worker has to read. The context is all the text a session carries: instructions, rules, the conversation so far and every file it opened. The model reads the whole context again at each step, so a long session pays for its history many times. The rule therefore says: read a briefing before any full text ([[mem-rules]]), read only the part of a file the task needs, and end the session when its topic is finished.
 
 ## How it does it
-The rule is written in `~/.claude/CLAUDE.md`, the instruction file Claude Code loads in every session, and in the memory rule `work.token-thrift` ([[workflow-memory]]). Two parts do not depend on the model remembering them, because they are settings ([[claude-code-settings]]): a subagent started without a named model runs on Sonnet, and a session whose context grows to the compaction window (`autoCompactWindow`) has its older part replaced by a summary. The window was set to 150,000 tokens on 2026-11-22 and was later raised to 250,000 or 350,000 by model; the file now holds `auto` for all three models, which leaves the size to Claude Code (400,000 tokens on current models with a context of one million tokens, by Claude Code's documentation read on 2026-12-14; see [[claude-code-settings]]). A subagent receives a brief (the goal, the files, what done means) and never the whole conversation.
+The rule is written in `~/.claude/CLAUDE.md`, the instruction file Claude Code loads in every session, and in the memory rule `work.token-thrift` ([[workflow-memory]]). Two parts do not depend on the model remembering them, because they are settings ([[claude-code-settings]]): a subagent started without a named model runs on Sonnet, and a session whose context grows to the compaction window (`autoCompactWindow`) has its older part replaced by a summary. The window was set to 150,000 tokens on 2026-11-22 and was later raised to 250,000 or 350,000 by model; the file now holds `auto` for `claude-opus-5-5`, `claude-sonnet-5-5` and `claude-fable-5-2` (its entry for `claude-opus-5-6` sets no window), which leaves the size to Claude Code (400,000 tokens on current models with a context of one million tokens, by Claude Code's documentation read on 2026-12-14; see [[claude-code-settings]]). A subagent receives a brief (the goal, the files, what done means) and never the whole conversation.
 
 The rule comes from a measurement of 2026-11-22 over 14 days of session records (21,788 calls to a model). The average call carried 149,000 tokens of context, and 86 % of the cost was in calls that carried more than 100,000. Subagents spent 39 % of the cost, most of it on the two largest models. Storing a large context again after a pause of more than about one hour, when the stored copy has expired, cost 14.5 %. Two earlier savings (2026-10-26 and 2026-11-07) had shortened only the text printed at the start of a session, which is under 2 % of an average call, because nothing measured the total. The program [[token-thrift]] now reports the total, so a saving is judged by it.
 
 ## Where it sits in the pipeline
-Inside every Claude Code session, each time the main session is about to do a step or start a helper. Work with 3 or more steps that can run at the same time follows [[skill-parallel-instances]], which adds the state file, the work blocks and the fixed report on top of this rule.
+Inside every Claude Code session, each time the main session is about to do a step or start a helper. Routine work gets no fork (a copy of the session that carries the full context and the main model). Work with 3 or more steps that can run at the same time follows [[skill-parallel-instances]], which adds the state file, the work blocks and the fixed report on top of this rule.
 
 ## Who receives its output
 Giovanni, as lower token use for the same work, visible in the report of [[token-thrift]].
