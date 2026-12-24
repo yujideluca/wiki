@@ -6,7 +6,7 @@ kind: project
 project: none
 status: active
 location: Kachinsky:
-fed_by: [project-template]
+fed_by: [project-template, rts-deckbuilder-protocol]
 feeds: []
 sources: [Kachinsky:data, Kachinsky:docs, Kachinsky:generated, Kachinsky:run, Kachinsky:scenes, Kachinsky:sim, Kachinsky:tests, Kachinsky:themes, Kachinsky:tools, Kachinsky:ui, Kachinsky:view, Kachinsky:.github/workflows/clean-linux.yml, Kachinsky:.github/workflows/quality-gate.yml, Kachinsky:.gitignore, Kachinsky:CLAUDE.md, Kachinsky:DESIGN.md, Kachinsky:IDEA.md, Kachinsky:README.md, Kachinsky:export_presets.cfg, Kachinsky:pipeline-check.toml, Kachinsky:pipeline-check.version, Kachinsky:project.godot]
 reviewed: 2026-12-23T22:41Z
@@ -101,7 +101,7 @@ Eight cheap units have special roles since 2026-12-23. They were built after Gio
 The computer opponent gives its orders the same way as the player and pays the same prices. Since 2026-12-23 it gathers an army before it leaves, guards each attacked station, does not send its boss out alone, takes different ways and times from battle to battle, and may send a small early raid. A further station has no gun and is weak for its first 90 seconds, on both sides. After the target time, the main station of the side that destroyed less on the other half of the field crumbles faster. Its character stands in `data/opponents.json`: when it builds stations, when it attacks and which machines it buys. The script `tools/duel.gd` lets a simple computer player fight each opponent without a window, to see whether it can be beaten in more than one way. The script `tools/playthrough.gd` plays a whole run in the real window and takes pictures. The run is saved after every step, so it goes on after the game was closed.
 
 ## Where it sits in the pipeline
-It started from [[project-template]] and uses its quality gate. Start it with `godot --path ~/dev/Kachinsky`. The script `tools/export.sh` builds one file for Linux that needs no Godot, and packs it into an archive (`build/kachinsky-linux-x86_64.tar.gz`). Friends get the archive, because a file downloaded alone loses the permission to be started: on Ubuntu a double click on it ended in the message "no app installed".
+It started from [[project-template]] and uses its quality gate. Since 2026-12-23 the [[rts-deckbuilder-protocol]] describes in which order the game is to be built and how facts about other games are checked. Start it with `godot --path ~/dev/Kachinsky`. The script `tools/export.sh` builds one file for Linux that needs no Godot, and packs it into an archive (`build/kachinsky-linux-x86_64.tar.gz`). Friends get the archive, because a file downloaded alone loses the permission to be started: on Ubuntu a double click on it ended in the message "no app installed".
 
 **Clean Linux systems (2026-12-23).** The workflow `clean-linux` on GitHub unpacks the archive on bare images of Ubuntu, Debian, Fedora, Arch and Linux Mint, starts the game on a virtual screen and fails when the title is not in the picture. It runs when the export changes and every Monday. The first run passed on all five. The game was also started by hand on the real desktops of the same five systems in virtual machines (`docs/CLEAN-LINUX.md` in the repository). Real graphics cards other than the one in Giovanni's laptop, sound and a download through a browser are untested. There is no Windows version yet.
 

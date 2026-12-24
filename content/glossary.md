@@ -58,6 +58,7 @@ Every reader of the wiki, above all [[giovanni]] and anyone new to the system.
 - **Escript**: an Elixir program packed into one runnable file; see [[wiki-cli]].
 - **Event**: a record that something happened; in the memory, one file per event; see [[events-log]].
 - **Exit code**: the number a program returns when it ends; 0 means success, anything else means an error ([exit status](https://en.wikipedia.org/wiki/Exit_status)).
+- **Fact card**: a small table that records one fact about another game with its value, version, source and certainty; see [[rts-deckbuilder-protocol]].
 - **Fitness function**: an automatic check that a quality of the design has not drifted ([fitness function](https://en.wikipedia.org/wiki/Fitness_function)); see [[fitness-check]].
 - **Fold**: combining a whole list of events into one current state; see [[memory-fold]].
 - **FSP** (Fachsprachprüfung): the German medical-language exam at level C1 that foreign doctors take before being licensed; see [[skill-alemao-goethe-fsp]].

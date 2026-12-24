@@ -6,7 +6,7 @@ kind: actor
 project: none
 status: active
 fed_by: [claude-auto-memory, giovanni, global-claude-md, session-brief, wiki-hook-stop, repo-sync-hook]
-feeds: [mem, mobile-slicer, quizapp, quizweb, wiki, wiki-content, workflow-memory, status-quo]
+feeds: [mem, mobile-slicer, quizapp, quizweb, wiki, wiki-content, workflow-memory, status-quo, rts-deckbuilder-protocol]
 reviewed: 2026-10-22
 ---
 
