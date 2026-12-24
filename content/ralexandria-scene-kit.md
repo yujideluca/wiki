@@ -9,7 +9,7 @@ location: ralexandria:frontend/src/Kit.elm
 fed_by: []
 feeds: []
 sources: [ralexandria:frontend/src/SceneBreastUs.elm, ralexandria:frontend/src/SceneBreastUsCut.elm, ralexandria:frontend/src/SceneBreastMammo.elm, ralexandria:frontend/src/SceneBreastMri.elm, ralexandria:frontend/src/Kit.elm, ralexandria:frontend/tests/KitTests.elm, ralexandria:frontend/src/Scenes.elm, ralexandria:tools/scene_files.py, ralexandria:frontend/src/SceneSasAxialCt.elm, ralexandria:frontend/src/SceneSasAxialCtShape.elm, ralexandria:frontend/src/SceneTendonBand.elm, ralexandria:frontend/src/SceneTendonCross.elm, ralexandria:tests/test_scenes.py, ralexandria:docs/adr/0009-one-shared-kit-for-scene-code.md, ralexandria:docs/SCENE-BUILD-BRIEF.md, ralexandria:docs/REQUIREMENTS.md, ralexandria:pipeline-check.toml]
-reviewed: 2026-12-23T05:01Z
+reviewed: 2026-12-24T12:41Z
 memory: []
 ---
 
@@ -25,7 +25,7 @@ memory: []
 - the fade-in of labels: `appearTime` (0.6 seconds), `appear`, `labelOpacity` and the records `Label` and `Leader`;
 - the caption timeline: `latest`, which returns the item of the last pair whose start time is at or before the time, or a default when there is none;
 - small drawing helpers: `Pt`, `Box`, `dist`, `points`, `pointsOf`, `rect`, `line`, `thinLine`, `paleLine`, `segment`, `segmentWith`.
-The smooth step (an easing curve that eases a value from 0 to 1) stays `Px.ease` in the older stage module `Px.elm`; scenes import it from there.
+The smooth step (an easing curve that eases a value from 0 to 1) stays `Px.ease` in the older stage module `Px.elm`; scenes import it from there. Since 2026-12-24 (requirement RX-278) the stage function `Px.frame` shows a scene's caption without the mark `(one source)`: it passes the caption through `SourceMark.hide` (`frontend/src/SourceMark.elm`), while the caption strings in the scene code keep the mark; see [[ralexandria]].
 
 **Used by several scenes but not yet in a shared module (open, as the steering session reported on 2026-12-15).** Two drawing parts of the positron emission tomography (PET) scenes and one helper are used by several scenes but live in no shared module: the dot for fluorodeoxyglucose (FDG, the sugar that carries the radioactive tracer), the PET picture frame with its key "more is brighter", and `InteractionParts.dashed` (a dashed line, in `frontend/src/InteractionParts.elm`; read in the code: `SceneInteraction.elm` imports it, and `SceneAdrenalNewbornEcho.elm` defines a `dashed` of its own). `Kit.elm` holds none of the three. A second open point: the scene `muscle-fdg-uptake` draws uptake dark (its reference notes say "uptake = dark on the grey scale"), while the other PET scenes draw more tracer brighter, so the key of that picture is the reverse of the others.
 
