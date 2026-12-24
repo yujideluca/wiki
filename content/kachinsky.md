@@ -9,7 +9,7 @@ location: Kachinsky:
 fed_by: [project-template, rts-deckbuilder-protocol]
 feeds: []
 sources: [Kachinsky:data, Kachinsky:docs, Kachinsky:generated, Kachinsky:run, Kachinsky:scenes, Kachinsky:sim, Kachinsky:tests, Kachinsky:themes, Kachinsky:tools, Kachinsky:ui, Kachinsky:view, Kachinsky:.github/workflows/clean-linux.yml, Kachinsky:.github/workflows/quality-gate.yml, Kachinsky:.gitignore, Kachinsky:CLAUDE.md, Kachinsky:DESIGN.md, Kachinsky:IDEA.md, Kachinsky:README.md, Kachinsky:export_presets.cfg, Kachinsky:pipeline-check.toml, Kachinsky:pipeline-check.version, Kachinsky:project.godot]
-reviewed: 2026-12-24T04:15Z
+reviewed: 2026-12-24T05:00Z
 ---
 
 ## What it is
@@ -83,7 +83,7 @@ The code is kept in the private GitHub repository `yujideluca/Kachinsky`. A GitH
 Debt policy and monthly review as in the template (`docs/MAINTENANCE.md`).
 
 ## What it does
-A run leads through two days. Each day has a small opponent and then a boss, a stronger opponent with a special machine. In a battle the player owns a main station that brings ore, the money of the battle. Cards stand for machines that a station can build for ore. New stations bring more ore and make further cards usable. The battle ends when a main station is destroyed. After it the shop offers two new machines and one improvement for coins. One lost battle per run may be repeated: it pays 40 coins, and the shop then always has a machine at that price. A battle may also be left once without a penalty. The second time counts as a defeat.
+A run leads through two days. Each day has a small opponent and then a boss, a stronger opponent with a special machine. In a battle the player owns a main station that brings ore, the money of the battle. Cards stand for machines that a station can build for ore. New stations bring more ore and make further cards usable. The battle ends when a main station is destroyed. After it the shop offers two new machines and one improvement for coins. The improvement goes round the cards: the machine that was offered one least often comes next. One lost battle per run may be repeated: it pays 40 coins, and the shop then always has a machine at that price. A battle may also be left once without a penalty. The second time counts as a defeat.
 
 The game starts in full screen; the menus or the key F11 change that, and the choice is saved. The view of the field moves with the arrow keys, with the mouse at the edge of the screen (in full screen), with the middle mouse button held, with a click on the small map, and with a double click in the list of stations. General controls work as in the well-known game StarCraft 2: Escape cancels what was ordered last and pays it back, the menu is on F10, units can patrol or follow another unit, and each station has its own gathering place. Units and stations can be saved on the number keys with Ctrl. With Shift held, orders are done one after the other, for example move, attack, move on, and the way is drawn on the field. Abilities can be part of such a chain. Saved groups are shown above the selection panel and can be clicked. The controls were compared with a full key list of StarCraft 2 on 2026-12-23. Since then the view can also follow a unit, eight views can be saved, keys change the zoom and the speed of the battle, life bars show while a key is held, Y and a click set the gathering place, and Ctrl and S turn the sound off or on. Commands for things this game does not have, such as idle workers or chat, are left out.
 
@@ -96,7 +96,7 @@ The rules run 20 times per second and are kept apart from the picture, so that t
 
 The figures are not painted by hand. Each machine is a small solid model in `themes/bake/`, and the script `tools/bake_sprites.gd` turns the models into pictures in `themes/sprites/`. After a change to a model the script has to run again; with `-- check` it says which pictures are out of date.
 
-A group sent to a point stands with its middle on that point, and every unit gets a place of its own, never in a rock or a station. If the point lies in or beside the group, the units gather there, so two groups close to each other come together. A unit that was pushed aside goes back to its place.
+A group sent to a point stands with its middle on that point, and every unit gets a place of its own, never in a rock or a station. If the point lies in or beside the group, the units gather there, so two groups close to each other come together. A unit that was pushed aside goes back to its place. No unit on the ground reaches over a wall: large units keep a larger distance and look for ways that are wide enough. The rocks are drawn exactly where units cannot go, and the edge of the field looks like a wall. Flying units cross the rocks, and a jump may lead over one.
 
 Units of the same side slide past each other as if oiled. A walking unit is moved by its own side only sideways and softly, so it keeps its speed. Idle units step out of the way, shooting ones stay, and enemies still block. The script `tools/crowd.gd` measures this in nine crowded situations: how much longer the units need than when each walks alone.
 
