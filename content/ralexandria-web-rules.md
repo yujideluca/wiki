@@ -9,7 +9,7 @@ location: ralexandria:tools/polite.py
 fed_by: []
 feeds: []
 sources: [ralexandria:tools/polite.py, ralexandria:tests/test_polite.py, ralexandria:docs/WEB-RULES.md, ralexandria:docs/blocked-hosts.txt, ralexandria:docs/REQUIREMENTS.md, ralexandria:CLAUDE.md, ralexandria:docs/DECISIONS-FOR-GIOVANNI.md]
-reviewed: 2026-12-26T04:52Z
+reviewed: 2026-12-26T04:57Z
 memory: []
 ---
 
@@ -70,7 +70,7 @@ Still allowed, through the same clock: NCBI Bookshelf (free online medical books
 
 **Limits.** The command only holds back callers that run it first. It does not take any web tool away from an instance, does not see redirects, and does not see a program that skips it.
 
-**Tests and state.** `tests/test_polite.py` has six tests tagged `REQ SB-13` or `REQ SB-14` (a comment naming the requirement a test checks), among them two processes asking at the same time. On the evening of 2026-12-25 the steering session ran the six tests (all passed) and the real commands: two `wait` calls started together for one host were granted 10.00 s apart, a PMC address was refused with exit 3, and `cached PMC8724686` printed the local record. The tool, its tests, the rules file, the block list and the two requirements are committed (saved into the history of the repository, the project folder under version control) as commit `e5dbea1`. The rules file and the block list were changed again the same day with commit `e57d893`, and the rules file once more with commit `7288ba3`.
+**Tests and state.** `tests/test_polite.py` has six tests tagged `REQ SB-13` or `REQ SB-14` (a comment naming the requirement a test checks), among them two processes asking at the same time. The test of `cached` loads the crawler's `fulltext.py`, which exists only on the laptop; on the machine of the continuous integration (CI, the GitHub server that runs the checks after every push) it is skipped and reported as skipped, after the CI run of 2026-12-26 failed on it. On the evening of 2026-12-25 the steering session ran the six tests (all passed) and the real commands: two `wait` calls started together for one host were granted 10.00 s apart, a PMC address was refused with exit 3, and `cached PMC8724686` printed the local record. The tool, its tests, the rules file, the block list and the two requirements are committed (saved into the history of the repository, the project folder under version control) as commit `e5dbea1`. The rules file and the block list were changed again the same day with commit `e57d893`, and the rules file once more with commit `7288ba3`.
 
 ## Where it sits in the pipeline
 It sits in front of every web request made while entries, figures and animated scenes of [[ralexandria]] are researched and written ([[ralexandria-scene-pipeline]]).
