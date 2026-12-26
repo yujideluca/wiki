@@ -9,7 +9,7 @@ location: ralexandria:tools/polite.py
 fed_by: []
 feeds: []
 sources: [ralexandria:tools/polite.py, ralexandria:tests/test_polite.py, ralexandria:docs/WEB-RULES.md, ralexandria:docs/blocked-hosts.txt, ralexandria:docs/REQUIREMENTS.md, ralexandria:CLAUDE.md, ralexandria:docs/DECISIONS-FOR-GIOVANNI.md]
-reviewed: 2026-12-26T13:33Z
+reviewed: 2026-12-26T14:24Z
 memory: []
 ---
 
