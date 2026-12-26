@@ -9,7 +9,7 @@ location: ralexandria:tools/scene_shot.py
 fed_by: []
 feeds: []
 sources: [ralexandria:tools/scene_shot.py, ralexandria:docs/SCENE-BUILD-BRIEF.md, ralexandria:frontend/static/style.css, ralexandria:tools/review.py, ralexandria:docs/REQUIREMENTS.md, ralexandria:docs/adr/0008-load-the-scenes-of-an-entry-on-demand.md, ralexandria:docs/SCENE-PROTOCOL.md, ralexandria:frontend/src/Frames.elm]
-reviewed: 2026-12-26T05:35Z
+reviewed: 2026-12-26T06:07Z
 memory: []
 ---
 
