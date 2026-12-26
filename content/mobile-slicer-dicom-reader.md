@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/core/src
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/core/src, home:dev/mobile-slicer/docs/adr/0021-a-4d-series-is-split-only-by-a-field-that-proves-the-grouping.md, home:dev/mobile-slicer/docs/REQUIREMENTS.md, home:dev/mobile-slicer/core/src/dicom/volumes.rs, home:dev/mobile-slicer/core/src/dicom/header.rs, home:dev/mobile-slicer/core/src/dicom/series.rs]
-reviewed: 2026-12-20T23:01Z
+reviewed: 2026-12-26T22:46Z
 ---
 
 ## What it is
@@ -68,4 +68,4 @@ Colour and robustness work of 2026-12-19 and 2026-12-20 (main of `~/dev/mobile-s
 - A colour series whose images each carry a position and one shared orientation at distinct places is ordered by position, keeps its real gap, gets edge letters and exports in its stored plane (MS-613); any other colour series stays in file order. The memory limit counts a colour voxel as 4 bytes (MS-608), the safe side because some graphics chips pad three bytes to four. The two messages for unsupported colour types follow the wording rules of the app (MS-607).
 - A CT whose values are not Hounsfield units is recognised by the viewer, which no longer offers the Hounsfield presets (MS-662, issue 48); see [[mobile-slicer-viewer]].
 - Fuzzing (MS-16, MS-550): the fuzz smoke run of the quality gate found a second fault on 2026-12-19. A file meta group (the first header group of a DICOM file) whose declared length reaches over an element of another group got past the structure check, and the parser then reserved memory for a length nobody had checked (an out-of-memory report on a 314-byte input). The check now ends the group where its declared length says, like the parser, and refuses such a file.
-
+- Unreadable attributes (2026-12-26, MS-763, issue 73): a rescale value (the slope and intercept that turn stored numbers into Hounsfield units, the density scale of CT) or a pixel attribute (Number of Frames, Samples per Pixel, Bits Stored, High Bit, Pixel Representation, Planar Configuration) that is in the file but is no number makes the reader refuse the file and name the attribute. Before, it was read as absent, so stored numbers could have passed as Hounsfield units. An absent or empty attribute keeps the meaning the DICOM standard gives it. No real file with this fault was seen; the test files are made by hand.

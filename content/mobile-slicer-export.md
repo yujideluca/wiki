@@ -9,7 +9,7 @@ location: home:dev/mobile-slicer/app/src/exports
 fed_by: []
 feeds: []
 sources: [home:dev/mobile-slicer/docs/APP-COMMANDS.md, home:dev/mobile-slicer/DESIGN.md, home:dev/mobile-slicer/docs/adr/0022-the-window-counts-in-value-steps.md, home:dev/mobile-slicer/docs/adr/0023-uneven-means-off-the-even-grid.md, home:dev/mobile-slicer/docs/adr/0025-the-acquired-plane-is-the-plane-of-the-stored-slices-whatever-its-name.md, home:dev/mobile-slicer/docs/adr/0026-an-anonymised-file-keeps-only-the-picture.md, home:dev/mobile-slicer/core/src/anonymise/picture.rs, home:dev/mobile-slicer/core/src/anonymise/tests/picture.rs]
-reviewed: 2026-12-20T23:01Z
+reviewed: 2026-12-26T22:46Z
 ---
 
 ## What it is
@@ -66,3 +66,5 @@ Export work of 2026-12-19 and 2026-12-20 (main of `~/dev/mobile-slicer`, decisio
 (4) Wording and notes. The range choice is called "Slice range" for a stack, "Frame range" for a loop and "Image range" for other series (MS-568, MS-570 to MS-573). A series loaded as a range says which slices it holds, on the export screens at step 1 and as a summary row "Loaded part". An uneven or tilted series carries a note that its pictures are the stored slices one after another and claim no distance (MS-574).
 
 (5) Share files and the share sheet (2026-12-20, issue 47 hypotheses 10 and 11, MS-679, MS-680, MS-684, MS-685; commits in `~/dev/mobile-slicer`, not pushed). Seen on the Motorola: a test receiver could read a shared picture at once but not 25 seconds later, after the person had tapped Done (the page had emptied the cache), and an export left with Home finished in the background, the chooser was blocked by Android, and the result still said "The share sheet was opened". Fixed as described under Destination above; the Storage check now says the staged export is removed when the next export or the app starts. Release-run steps I47a and I47b check it on the phone.
+
+(6) Failures that are said (2026-12-26, issue 73). A text in First or Last of a range that is no whole number changes nothing and the page says "Type a whole number. The range was not changed."; before, it silently became 1 (MS-754, seen on the Android 13 emulator with "1.5" and with an empty field). Progress that cannot be read is said on the running screen (MS-753), and an MP4 export without a video file fails with "The video was not written." (MS-745). Blackening an anonymised DICOM file refuses the file when its number of frames cannot be read or differs from the list of frames to cover, so no frame keeps burned-in text because nobody decided about it (MS-764).
