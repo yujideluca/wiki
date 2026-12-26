@@ -42,6 +42,8 @@ It builds, tests, documents and releases the software in `~/dev`: [[quizapp]], [
 ## How it does it
 When a chat starts it reads the [[session-brief]] printed by [[hook-session-start]], then follows the global instructions in [[global-claude-md]] and each project's own CLAUDE.md. It works with the tools and permissions in [[claude-code-settings]], and finishes with `wiki publish` and `mem use`.
 
+On the laptop, sessions start heavy programs through [[cpu-run]], so that they share the processor.
+
 ## Where it sits in the pipeline
 Between [[giovanni]] (who asks and approves) and the repositories it changes. It never talks to other Claude instances directly: anything shared goes through [[workflow-memory]] or the repositories.
 

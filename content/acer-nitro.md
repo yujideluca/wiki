@@ -29,6 +29,8 @@ The laptop has 23 GB of RAM (the fast working memory) and two SSDs (solid-state 
 
 The Nvidia graphics driver has two halves that must have the same version: a part loaded into the kernel (the core of the operating system) when the laptop starts, and the programs and libraries that games use. The automatic security updates (`unattended-upgrades`) can replace the second half while the laptop is running, but the first half only changes at a restart. Between 2026-12-05 and 2026-12-11 the two halves differed (libraries 595.112.07, kernel part 595.99.02, no restart since 2026-11-27): `nvidia-smi` failed, [Vulkan](https://en.wikipedia.org/wiki/Vulkan) (the graphics interface that Steam games use) no longer saw the Nvidia card, and the game The Bazaar closed at start with every version of Proton (the layer that runs Windows games on Linux). Restarting the laptop on 2026-12-11 fixed it; the game was then started in Steam and ran on the Nvidia card. To check: `cat /proc/driver/nvidia/version` and `nvidia-smi` must show the same version number. The note with the details is in `~/fixes/LEIAME.md`.
 
+Heavy programs started by Claude sessions share the 12 processor threads through the script [[cpu-run]].
+
 ## Where it sits in the pipeline
 The "pipeline" in this wiki is the chain of steps work passes through. The laptop is the ground floor under all of it: the project [[laptop-setup]] describes what is installed on it, and everything else runs on top. The tool [[machine-bootstrap]] records this laptop's setup so it can be rebuilt after a reinstall.
 
