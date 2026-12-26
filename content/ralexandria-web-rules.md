@@ -9,7 +9,7 @@ location: ralexandria:tools/polite.py
 fed_by: []
 feeds: []
 sources: [ralexandria:tools/polite.py, ralexandria:tests/test_polite.py, ralexandria:docs/WEB-RULES.md, ralexandria:docs/blocked-hosts.txt, ralexandria:docs/REQUIREMENTS.md, ralexandria:CLAUDE.md, ralexandria:docs/DECISIONS-FOR-GIOVANNI.md]
-reviewed: 2026-12-26T01:40Z
+reviewed: 2026-12-26T02:37Z
 memory: []
 ---
 
@@ -51,9 +51,12 @@ It offers two commands. Neither makes a network request itself.
 ## How it does it
 **One clock per host.** For each host there is one small file in `data/polite/`. `wait` locks that file, so that other callers for the same host queue behind it, waits until 10 seconds after the time written there, writes the new time and lets go. A different host has its own file and does not wait.
 
-**The block list.** One line per entry: a host, or a host with the start of a path, then the date and the reason. A host entry matches that host exactly, not its subdomains (names put in front of it). On 2026-12-25 it held:
+**The block list.** One line per entry: a host, or a host with the start of a path, then the date and the reason. A host entry matches that host exactly, not its subdomains (names put in front of it). On 2026-12-25, after the last change of that day, it held:
 - `pmc.ncbi.nlm.nih.gov`, `www.ncbi.nlm.nih.gov/pmc`, `www.ncbi.nlm.nih.gov/research/bionlp` and `eutils.ncbi.nlm.nih.gov`: PMC and the interfaces of NCBI (National Center for Biotechnology Information, which runs PMC) that serve its texts.
 - `europepmc.org`: its `robots.txt` (the file in which a site says what automated programs may fetch) shuts out agents.
+- `www.ajnr.org`: its `robots.txt` answered the first request with a bot check (web error code 403, access refused).
+- `www.cureus.com`: code 403 at the first request to an article page; `assets.cureus.com` belongs to the same publisher.
+- `media.springernature.com`: code 503 (service unavailable) three times in 7 requests, with a page reading "abnormal network traffic".
 
 Still allowed, through the same clock: NCBI Bookshelf (free online medical books) and the web service of Europe PMC, another archive of articles, at `www.ebi.ac.uk` (EBI, the European Bioinformatics Institute). Only the steering session (the Claude session that hands out the work and collects it) edits the list. PMC is unblocked only when Giovanni says the reCAPTCHA is gone; the run does not test it.
 
@@ -61,15 +64,16 @@ Still allowed, through the same clock: NCBI Bookshelf (free online medical books
 1. Run `wait` before every request to the internet, by any tool. A redirect (the site sending the visitor on) to another host needs its own `wait`.
 2. A blocked address is not requested by any tool or by another address of the same site. The work is looked for elsewhere; if there is no other way it is not read now and not cited.
 3. The resolver `fulltext.py` ([[radiology-fulltext-resolver]]) is used only for works that `cached` finds, because its network routes lead to NCBI.
-4. After a captcha, a bot check, a login page or the web error codes 401, 403 or 429 (access refused or too many requests), the instance stops using that site, does not retry and reports it.
-5. The site's `robots.txt` holds as before.
+4. After a captcha, a bot check, a login page or the web error codes 401, 403 or 429 (access refused or too many requests), the instance stops using that site, does not retry, does not go around it, and reports the address and the time. The steering session then blocks the site for all instances in `docs/blocked-hosts.txt` and reports it to [[giovanni]]. Whether the whole run halts is settled by the project's rule "Automatic run" (it halts when a site shuts the project out). In the night of 2026-12-25 the run went on after such refusals, because Giovanni had answered the first one (PMC) that evening with "the run goes on, avoid the site"; applying that answer to the later sites is the steering session's reading and waits for his confirmation.
+5. A search with the session's own web search tool needs no `wait`, because it is not a request from this laptop to a site; opening a result does.
+6. A site's `robots.txt` holds: it is read once per site, after a `wait`, before the first other request there, and no path it forbids to all programs is requested. On Wikimedia Commons (a free library of pictures) `/w/` (with `api.php` and `index.php`, the addresses programs usually use), `/api/` and `/wiki/Special:` are forbidden, except `/wiki/Special:Redirect/page/`. So files are found with the web search or on a `/wiki/File:` or `/wiki/Category:` page and fetched from `upload.wikimedia.org`.
 
 **Limits.** The command only holds back callers that run it first. It does not take any web tool away from an instance, does not see redirects, and does not see a program that skips it.
 
-**Tests and state.** `tests/test_polite.py` has six tests tagged `REQ SB-13` or `REQ SB-14` (a comment naming the requirement a test checks), among them two processes asking at the same time. On the evening of 2026-12-25 the steering session ran the six tests (all passed) and the real commands: two `wait` calls started together for one host were granted 10.00 s apart, a PMC address was refused with exit 3, and `cached PMC8724686` printed the local record. The tool was not yet committed then (saved into the history of the repository, the project folder under version control).
+**Tests and state.** `tests/test_polite.py` has six tests tagged `REQ SB-13` or `REQ SB-14` (a comment naming the requirement a test checks), among them two processes asking at the same time. On the evening of 2026-12-25 the steering session ran the six tests (all passed) and the real commands: two `wait` calls started together for one host were granted 10.00 s apart, a PMC address was refused with exit 3, and `cached PMC8724686` printed the local record. The tool, its tests, the rules file, the block list and the two requirements are committed (saved into the history of the repository, the project folder under version control) as commit `e5dbea1`. The rules file and the block list were changed again the same day with commit `e57d893`.
 
 ## Where it sits in the pipeline
 It sits in front of every web request made while entries, figures and animated scenes of [[ralexandria]] are researched and written ([[ralexandria-scene-pipeline]]).
 
 ## Who receives its output
-The writing instances, which send their request only after `ok`, and the steering session, which halts the run when a site shows a block.
+The writing instances, which send their request only after `ok`, and the steering session, which blocks a refusing site for all instances and reports it to Giovanni. Such decisions are logged in `docs/DECISIONS-FOR-GIOVANNI.md`.
