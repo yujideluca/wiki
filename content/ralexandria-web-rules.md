@@ -1,0 +1,75 @@
+---
+id: ralexandria-web-rules
+title: polite.py and the web rules (one waiting clock per website, and blocked sites)
+aliases: [polite.py, tools/polite.py, docs/WEB-RULES.md, blocked-hosts.txt, web rules, SB-13, SB-14, one clock for all instances]
+kind: program
+project: ralexandria
+status: active
+location: ralexandria:tools/polite.py
+fed_by: []
+feeds: []
+sources: [ralexandria:tools/polite.py, ralexandria:tests/test_polite.py, ralexandria:docs/WEB-RULES.md, ralexandria:docs/blocked-hosts.txt, ralexandria:docs/REQUIREMENTS.md, ralexandria:CLAUDE.md, ralexandria:docs/DECISIONS-FOR-GIOVANNI.md]
+reviewed: 2026-12-26T01:40Z
+memory: []
+---
+
+## What it is
+A small Python command, `tools/polite.py`, and a rules file, `docs/WEB-RULES.md`, that keep the Claude instances writing [[ralexandria]] from asking one website too often. An instance is one running copy of Claude, the AI (artificial intelligence) model that does the writing; several run at the same time on the laptop. A host is the computer name in a web address, such as `www.ebi.ac.uk`.
+
+The reason: on 2026-12-25 PMC (PubMed Central, a free archive of medical journal articles) showed a reCAPTCHA, a test that asks a visitor to prove to be a person, which a site shows when it suspects automated traffic. Several instances had used PMC at once, each keeping its own 10-second pause, so together they sent requests every few seconds. The site sees one computer, not several instances. Giovanni decided that the run goes on and that PMC is avoided entirely until the reCAPTCHA is gone: only full texts already stored on the laptop are used.
+
+## Architecture
+### Context
+person g: Giovanni — says when a blocked site may be used again | [[giovanni]]
+system s: polite.py — one waiting clock per host and a list of refused addresses
+external i: Writing instances — ask before every web request | [[ralexandria-scene-pipeline]]
+external f: Full-text resolver — owns the local store of article texts | [[radiology-fulltext-resolver]]
+
+i -ask for their turn from-> s
+s -looks into the store of-> f
+g -lifts a block through the steering session-> s
+
+### Containers
+container w: wait command — refuses a blocked address or waits for the host's turn
+container c: cached command — says whether an article's full text is stored locally
+store t: State files — the time of the last permission, one file per host, in data/polite/
+store b: Block list — docs/blocked-hosts.txt
+store k: Full-text store — the cache of the resolver fulltext.py | [[radiology-fulltext-resolver]]
+
+w -reads refused addresses from-> b
+w -locks and writes-> t
+c -reads records in-> k
+
+## What it does
+It offers two commands. Neither makes a network request itself.
+
+- `python3 -I tools/polite.py wait <url>` (a URL, Uniform Resource Locator, is a web address) returns once at least 10 seconds have passed since it last gave permission for that host to any process (running program) on the laptop. It then prints `ok <host> waited <seconds>`, and the caller sends its one request. This is requirement SB-13.
+- `python3 -I tools/polite.py cached <identifier>` says whether the article is already stored with its body text, without using the network. The identifier is a DOI (Digital Object Identifier, the permanent code of an article), a PMID (PubMed identifier, its number in the PubMed index), a PMCID (PubMed Central identifier) or a web address. It prints the path of the stored record, or ends with exit code 3. An exit code is the number a command leaves behind to say how it ended.
+
+`wait` also ends with exit code 3, printing `blocked` and the reason, for an address listed in `docs/blocked-hosts.txt` (requirement SB-14). Exit code 2 means an error from outside, such as a malformed address or an unreadable list.
+
+## How it does it
+**One clock per host.** For each host there is one small file in `data/polite/`. `wait` locks that file, so that other callers for the same host queue behind it, waits until 10 seconds after the time written there, writes the new time and lets go. A different host has its own file and does not wait.
+
+**The block list.** One line per entry: a host, or a host with the start of a path, then the date and the reason. A host entry matches that host exactly, not its subdomains (names put in front of it). On 2026-12-25 it held:
+- `pmc.ncbi.nlm.nih.gov`, `www.ncbi.nlm.nih.gov/pmc`, `www.ncbi.nlm.nih.gov/research/bionlp` and `eutils.ncbi.nlm.nih.gov`: PMC and the interfaces of NCBI (National Center for Biotechnology Information, which runs PMC) that serve its texts.
+- `europepmc.org`: its `robots.txt` (the file in which a site says what automated programs may fetch) shuts out agents.
+
+Still allowed, through the same clock: NCBI Bookshelf (free online medical books) and the web service of Europe PMC, another archive of articles, at `www.ebi.ac.uk` (EBI, the European Bioinformatics Institute). Only the steering session (the Claude session that hands out the work and collects it) edits the list. PMC is unblocked only when Giovanni says the reCAPTCHA is gone; the run does not test it.
+
+**The rules file.** `docs/WEB-RULES.md` wins over every brief (written instruction to an instance), and every launch text names it. In short:
+1. Run `wait` before every request to the internet, by any tool. A redirect (the site sending the visitor on) to another host needs its own `wait`.
+2. A blocked address is not requested by any tool or by another address of the same site. The work is looked for elsewhere; if there is no other way it is not read now and not cited.
+3. The resolver `fulltext.py` ([[radiology-fulltext-resolver]]) is used only for works that `cached` finds, because its network routes lead to NCBI.
+4. After a captcha, a bot check, a login page or the web error codes 401, 403 or 429 (access refused or too many requests), the instance stops using that site, does not retry and reports it.
+5. The site's `robots.txt` holds as before.
+
+**Limits.** The command only holds back callers that run it first. It does not take any web tool away from an instance, does not see redirects, and does not see a program that skips it.
+
+**Tests and state.** `tests/test_polite.py` has six tests tagged `REQ SB-13` or `REQ SB-14` (a comment naming the requirement a test checks), among them two processes asking at the same time. On the evening of 2026-12-25 the steering session ran the six tests (all passed) and the real commands: two `wait` calls started together for one host were granted 10.00 s apart, a PMC address was refused with exit 3, and `cached PMC8724686` printed the local record. The tool was not yet committed then (saved into the history of the repository, the project folder under version control).
+
+## Where it sits in the pipeline
+It sits in front of every web request made while entries, figures and animated scenes of [[ralexandria]] are researched and written ([[ralexandria-scene-pipeline]]).
+
+## Who receives its output
+The writing instances, which send their request only after `ok`, and the steering session, which halts the run when a site shows a block.
