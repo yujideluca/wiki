@@ -9,7 +9,7 @@ location: Kachinsky:
 fed_by: [project-template, rts-deckbuilder-protocol]
 feeds: []
 sources: [Kachinsky:data, Kachinsky:docs, Kachinsky:generated, Kachinsky:run, Kachinsky:scenes, Kachinsky:sim, Kachinsky:tests, Kachinsky:themes, Kachinsky:tools, Kachinsky:ui, Kachinsky:view, Kachinsky:.github/workflows/clean-linux.yml, Kachinsky:.github/workflows/quality-gate.yml, Kachinsky:.gitignore, Kachinsky:CLAUDE.md, Kachinsky:DESIGN.md, Kachinsky:IDEA.md, Kachinsky:README.md, Kachinsky:export_presets.cfg, Kachinsky:pipeline-check.toml, Kachinsky:pipeline-check.version, Kachinsky:project.godot]
-reviewed: 2026-12-27T03:58Z
+reviewed: 2026-12-27T09:31Z
 ---
 
 ## What it is
@@ -68,13 +68,13 @@ How this project follows the golden path of [[project-template]].
 3. **Everything is original and in English**: units, companies, names, map and art are made for this game.
 
 ### Decisions
-Decision records are in `docs/adr`. The first one of its own chooses Godot with GDScript and effects compiled from English sentences. A later one, architecture decision record (ADR) 0004, makes orders act at the moment of the click. ADR 0005 separates battle, opponent, run and the order of the screens. ADR 0006 gives each opponent with a strategy its own small program part on top of the ordinary opponent. ADR 0007 makes the pages of the wiki in the game from the rules and data themselves. ADR 0009 lets the battle draw the solid machines themselves instead of pictures of them.
+Decision records are in `docs/adr`. The first one of its own chooses Godot with GDScript and effects compiled from English sentences. A later one, architecture decision record (ADR) 0004, makes orders act at the moment of the click. ADR 0005 separates battle, opponent, run and the order of the screens. ADR 0006 gives each opponent with a strategy its own small program part on top of the ordinary opponent. ADR 0007 makes the pages of the wiki in the game from the rules and data themselves. ADR 0009 lets the battle draw the solid machines themselves instead of pictures of them. ADR 0010 says that only real simulated fights judge the balance of the units, while mathematics proposes what to try.
 
 ### Requirements
 The requirements start with KA and stand in `docs/REQUIREMENTS.md`, each with a tagged test.
 
 ### Quality gate
-`tools/quality_gate.sh` first lets Godot read the pictures in, which a fresh copy of the repository needs once, then compares the generated code with the sentences, runs the tests in several parts side by side, and starts the game without a window for 120 frames.
+`tools/quality_gate.sh` first lets Godot read the pictures in, which a fresh copy of the repository needs once, then compares the generated code with the sentences, runs the tests in several parts side by side, then those of the balance check, and starts the game without a window for 120 frames.
 
 ### Continuous integration
 The code is kept in the private GitHub repository `yujideluca/Kachinsky`. A GitHub workflow runs the quality gate there on every push.
@@ -129,6 +129,10 @@ No number in the wiki of the game is typed. `run/wiki.gd` makes the pages from t
 The design document names which unit should beat which. Since 2026-12-26 a test holds these pairs: in duels in which both sides have units for the same amount of ore, the named one must win. Three pairs did not hold at first, so Giovanni had two units changed. The Slab, a heavy machine for the front line, now also hits what stands within 0.3 m of its target, and the Lobber, a gun with long reach, fires every 2.7 seconds instead of every 3. The results of all duels stand in `data/duels.json`; after a change of units `tools/duel_table.gd` measures them again. No person has played with the new values yet.
 
 Machines that fight at close range, such as Burr or Slab, need a moment after they stop running. Since 2026-12-26 the time from the stop to the hit is 15 % longer than the time between two of their hits, also at the first attack. Giovanni chose this, knowing that a target that keeps walking is then no longer hit. A step of up to 0.3 m, as when machines push each other in a crowd, does not count as running. The rule stands in `sim/world.gd`. To keep the pairs above, Burr, Bumper and Sledge got more health. One battle was played with it in the real window by the script; no person has played it yet.
+
+Since 2026-12-27 the game has an automatic check of its balance, that is, of whether each unit is worth its price. It is started with `tools/balance.sh`: a quick look takes some minutes, `tools/balance.sh all` about an hour. Random mixed armies fight each other under the real rules without a window, 48,000 fights in eight situations: three sizes of army, a narrow pass, the opponents of a run, and enemies that are mostly flyers, heavy machines or swarms. A regression, a calculation that finds how much each unit added to the results, gives every unit a fair price and says how sure it is. A unit is called too strong or too weak only when its price is surely off by more than 15 % and a second, separate set of fights says the same. Otherwise the word is "undecided". A mathematical model based on Lanchester's equations (formulas for how two armies wear each other down) proposes armies for a search that asks which units nobody can do without. The model names the right winner in about nine of ten fights it has not seen, but it decides no verdict. At the end 2,000 whole battles between computer players are compared with the prices.
+
+The check also tests itself. Copies of one unit under many names must raise no alarm, and wrong prices put in on purpose must be found. On 2026-12-27 it gave no false verdict among 120 equal copies. It found all 18 wrong prices of 25 % or more, and called the six of 13 % or 15 % undecided. The script `tools/balance/mutants.py` puts small mistakes into the code of the check and counts how many the tests notice. The first full result calls five units too strong (Pelter, Canopy, Slab, Fuse, Tether) and five too weak (Gantry, Patch, Bellows, Solder, Dynamo). Of the five strong ones only Pelter surely helps to win whole battles. The check changes no unit; [[giovanni]] decides that. It says nothing about how people play, and healing after a won fight is not counted. The result stands in `docs/balance/REPORT.md`, the method in `docs/2026-12-27-balance-check-design.md`.
 
 ## Where it sits in the pipeline
 It started from [[project-template]] and uses its quality gate. Since 2026-12-23 the [[rts-deckbuilder-protocol]] describes in which order the game is to be built and how facts about other games are checked. Start it with `godot --path ~/dev/Kachinsky`. The script `tools/export.sh` builds one file for Linux that needs no Godot, and packs it into an archive (`build/kachinsky-linux-x86_64.tar.gz`). Friends get the archive, because a file downloaded alone loses the permission to be started: on Ubuntu a double click on it ended in the message "no app installed".
