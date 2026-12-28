@@ -31,6 +31,8 @@ The Nvidia graphics driver has two halves that must have the same version: a par
 
 Wi-Fi: the wireless card is a MediaTek MT7921. On 2026-12-26 its power saving was switched off, because connections had been unstable (the system log shows "connection to AP lost", AP meaning the wireless access point). Two settings files do this: `/etc/NetworkManager/conf.d/zz-wifi-powersave-off.conf` (the card no longer sleeps between data packets; active at once) and `/etc/modprobe.d/mt7921e-aspm.conf` (the card's connection inside the laptop, PCIe, no longer saves power, a feature called ASPM; active only after a restart). Whether this makes the Wi-Fi stable is not yet proven. One network, MedMais, accepts the password but still gives the laptop no network address: seven requests were sent and no reply was seen, while a phone connects there. The notes and how to undo the change are in `~/fixes/LEIAME.md`.
 
+One Windows program is installed under Wine (a program that runs Windows programs on Linux): [[vagent]], the local agent of a certificate company.
+
 Heavy programs started by Claude sessions share the 12 processor threads through the script [[cpu-run]].
 
 ## Where it sits in the pipeline
