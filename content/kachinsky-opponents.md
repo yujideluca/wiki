@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T11:18Z
+reviewed: 2026-12-28T11:42Z
 ---
 
 ## What it is
@@ -185,7 +185,7 @@ Attack the new station before their army is ready.
 
 **Units that do well against these cards**
 
-[[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Canopy]], [[kachinsky-longview|Awl]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Mallet]], [[kachinsky-longview|Gantry]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Canopy]], [[kachinsky-longview|Gantry]].
+[[kachinsky-anvil|Anchor]], [[kachinsky-longview|Awl]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Mallet]], [[kachinsky-longview|Gantry]], [[kachinsky-longview|Auger]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Gantry]].
 
 ### Gate Wardens
 
@@ -207,7 +207,7 @@ Take more stations while they wait, then outnumber them.
 
 **Units that do well against these cards**
 
-[[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Anchor]], [[kachinsky-spark|Burr]], [[kachinsky-anvil|Slab]], [[kachinsky-anvil|Pick]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Pick]].
+[[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Anchor]], [[kachinsky-spark|Burr]], [[kachinsky-anvil|Slab]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Pick]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Pick]].
 
 ### Iron Haulers
 
@@ -229,7 +229,7 @@ Damage against heavy machines pays off. Meet them at home.
 
 **Units that do well against these cards**
 
-[[kachinsky-longview|Auger]], [[kachinsky-longview|Awl]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Pick]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Pick]].
+[[kachinsky-longview|Auger]], [[kachinsky-longview|Awl]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Sledge]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Sledge]].
 
 ### Survey Team
 
@@ -319,7 +319,7 @@ Expand too, then strike with a full army before minute four.
 
 **Units that do well against these cards**
 
-[[kachinsky-spark|Burr]], [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Mallet]], [[kachinsky-longview|Awl]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Canopy]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Canopy]].
+[[kachinsky-spark|Burr]], [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Mallet]], [[kachinsky-longview|Awl]], [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Pelter]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Anchor]].
 
 ### The Surveyor
 
@@ -342,7 +342,7 @@ Rush the long guns with your whole army.
 
 **Units that do well against these cards**
 
-[[kachinsky-longview|Coil]], [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Gantry]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Rake]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Coil]], [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Gantry]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Rake]].
+[[kachinsky-longview|Coil]], [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Gantry]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Rake]], [[kachinsky-longview|Pelter]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Coil]], [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Gantry]], [[kachinsky-anvil|Rake]].
 
 ### The Quartermaster
 

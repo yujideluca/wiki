@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T11:18Z
+reviewed: 2026-12-28T11:42Z
 ---
 
 ## What it is
@@ -118,7 +118,7 @@ You start every run of Longview with it. In a run these opponents may bring it: 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
 - won clearly: [[kachinsky-spark|Lancet]] +91 %, [[kachinsky-anvil|Sledge]] +80 %, [[kachinsky-spark|Flit]] +75 %, [[kachinsky-anvil|Caisson]] +74 %, Auger +74 %, Awl +67 %, [[kachinsky-anvil|Thistle]] +65 %, [[kachinsky-anvil|Pick]] +64 %, Plumb +64 %, [[kachinsky-spark|Vane]] +60 %, [[kachinsky-anvil|Girder]] +60 %, [[kachinsky-spark|Vault]] +60 %, [[kachinsky-anvil|Mallet]] +56 %, Dowel +55 %, [[kachinsky-spark|Clamp]] +53 %, Sail +52 %
-- won narrowly: Coil +49 %, [[kachinsky-spark|Tack]] +47 %, [[kachinsky-anvil|Bumper]] +45 %, Resin +43 %, [[kachinsky-spark|Nail]] +42 %, Mast +41 %, [[kachinsky-anvil|Anchor]] +39 %, [[kachinsky-anvil|Rampart]] +32 %, [[kachinsky-spark|Tether]] +30 %, [[kachinsky-anvil|Canopy]] +27 %, [[kachinsky-anvil|Bolt]] +22 %, [[kachinsky-anvil|Brick]] +22 %, [[kachinsky-spark|Chisel]] +16 %, Lobber +12 %, Gantry +12 %, [[kachinsky-spark|Piston]] +11 %, [[kachinsky-anvil|Derrick]] +11 %
+- won narrowly: Coil +49 %, [[kachinsky-spark|Tack]] +47 %, [[kachinsky-anvil|Canopy]] +47 %, [[kachinsky-anvil|Bumper]] +45 %, Resin +43 %, [[kachinsky-spark|Nail]] +42 %, Mast +41 %, [[kachinsky-anvil|Anchor]] +39 %, [[kachinsky-anvil|Rampart]] +32 %, [[kachinsky-spark|Tether]] +30 %, [[kachinsky-anvil|Bolt]] +22 %, [[kachinsky-anvil|Brick]] +22 %, [[kachinsky-spark|Chisel]] +16 %, Lobber +12 %, Gantry +12 %, [[kachinsky-spark|Piston]] +11 %, [[kachinsky-anvil|Derrick]] +11 %
 - even: [[kachinsky-spark|Dash]] +10 %, Squall +9 %, [[kachinsky-spark|Cinder]] +6 %, [[kachinsky-spark|Kettle]] +2 %, [[kachinsky-anvil|Trivet]] 0 %, [[kachinsky-spark|Grinder]] -8 %, Bobbin -10 %
 - lost narrowly: [[kachinsky-anvil|Millstone]] -11 %, [[kachinsky-anvil|Slab]] -16 %, [[kachinsky-spark|Fuse]] -16 %, [[kachinsky-spark|Sickle]] -19 %, [[kachinsky-anvil|Flail]] -28 %, [[kachinsky-spark|Burr]] -30 %, Sieve -31 %, Tripod -38 %, [[kachinsky-spark|Squib]] -41 %, [[kachinsky-anvil|Rake]] -42 %, Press -43 %, [[kachinsky-spark|Shears]] -44 %, [[kachinsky-anvil|Stamper]] -49 %
 - lost clearly: [[kachinsky-anvil|Mainspring]] -74 %
@@ -131,7 +131,7 @@ Of the same company and near in cost: Awl, Dowel, Patch, Resin.
 
 Awl is a [[kachinsky-rules|light]] ground unit of Longview. Its role: needle against heavy machines. You get 2 of them for 100 ore. It shoots from up to 7 m away and hits only the ground, and hurts [[kachinsky-rules|heavy]] machines most. With each hit it [[kachinsky-rules|slows]] its target down by 20 % for 1 second, but only if the target is [[kachinsky-rules|heavy]].
 
-**Good against:** [[kachinsky-anvil|Sledge]], [[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Girder]], [[kachinsky-anvil|Bumper]], [[kachinsky-anvil|Canopy]], [[kachinsky-spark|Piston]].
+**Good against:** [[kachinsky-anvil|Sledge]], [[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Girder]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Bumper]], [[kachinsky-spark|Piston]].
 
 **Weak against:** [[kachinsky-spark|Shears]], [[kachinsky-spark|Burr]], Pelter, Coil, [[kachinsky-anvil|Rake]], [[kachinsky-spark|Fuse]].
 
@@ -186,7 +186,7 @@ You start every run of Longview with it. In a run these opponents may bring it: 
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-anvil|Sledge]] +86 %, [[kachinsky-anvil|Mallet]] +81 %, [[kachinsky-anvil|Girder]] +74 %, [[kachinsky-anvil|Bumper]] +65 %, [[kachinsky-anvil|Canopy]] +65 %, [[kachinsky-spark|Piston]] +63 %, [[kachinsky-anvil|Slab]] +58 %, [[kachinsky-anvil|Anchor]] +54 %, [[kachinsky-anvil|Brick]] +53 %, [[kachinsky-anvil|Trivet]] +50 %
+- won clearly: [[kachinsky-anvil|Sledge]] +86 %, [[kachinsky-anvil|Mallet]] +81 %, [[kachinsky-anvil|Girder]] +74 %, [[kachinsky-anvil|Canopy]] +71 %, [[kachinsky-anvil|Bumper]] +65 %, [[kachinsky-spark|Piston]] +63 %, [[kachinsky-anvil|Slab]] +58 %, [[kachinsky-anvil|Anchor]] +54 %, [[kachinsky-anvil|Brick]] +53 %, [[kachinsky-anvil|Trivet]] +50 %
 - won narrowly: [[kachinsky-anvil|Flail]] +49 %, [[kachinsky-anvil|Rampart]] +41 %, [[kachinsky-anvil|Stamper]] +39 %, [[kachinsky-anvil|Millstone]] +37 %, [[kachinsky-anvil|Derrick]] +36 %, Gantry +16 %
 - even: Auger 0 %
 - lost narrowly: Press -18 %, Squall -28 %, [[kachinsky-anvil|Thistle]] -31 %, Plumb -32 %, Lobber -33 %, Mast -36 %, Dowel -40 %, [[kachinsky-anvil|Pick]] -41 %, [[kachinsky-spark|Squib]] -41 %, [[kachinsky-spark|Clamp]] -43 %, [[kachinsky-spark|Vault]] -45 %, Resin -46 %, Tripod -46 %
@@ -300,8 +300,8 @@ Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except w
 - won clearly: [[kachinsky-spark|Fuse]] +79 %, [[kachinsky-anvil|Pick]] +70 %, [[kachinsky-spark|Tether]] +61 %, [[kachinsky-spark|Burr]] +52 %
 - won narrowly: [[kachinsky-anvil|Derrick]] +42 %, [[kachinsky-spark|Chisel]] +40 %, [[kachinsky-anvil|Thistle]] +35 %, Awl +33 %, Tripod +24 %, Dowel +12 %, Plumb +12 %
 - even: [[kachinsky-spark|Nail]] +8 %, [[kachinsky-anvil|Sledge]] +1 %, [[kachinsky-spark|Squib]] 0 %, Bobbin -1 %, Auger -8 %, Mast -10 %
-- lost narrowly: [[kachinsky-anvil|Brick]] -11 %, Resin -11 %, Squall -11 %, Pelter -12 %, [[kachinsky-spark|Grinder]] -18 %, [[kachinsky-spark|Dash]] -20 %, [[kachinsky-spark|Clamp]] -21 %, [[kachinsky-anvil|Girder]] -22 %, [[kachinsky-anvil|Bolt]] -23 %, [[kachinsky-anvil|Bumper]] -26 %, [[kachinsky-spark|Shears]] -33 %, [[kachinsky-spark|Cinder]] -33 %, [[kachinsky-anvil|Flail]] -36 %, [[kachinsky-spark|Vault]] -38 %, [[kachinsky-anvil|Rake]] -40 %, Sieve -40 %, Press -40 %, [[kachinsky-anvil|Slab]] -43 %, [[kachinsky-spark|Piston]] -43 %, [[kachinsky-anvil|Mallet]] -43 %, [[kachinsky-spark|Tack]] -45 %
-- lost clearly: [[kachinsky-anvil|Canopy]] -50 %, Coil -51 %, [[kachinsky-anvil|Stamper]] -55 %, [[kachinsky-anvil|Trivet]] -61 %, [[kachinsky-anvil|Rampart]] -61 %, [[kachinsky-anvil|Millstone]] -68 %, [[kachinsky-anvil|Anchor]] -73 %, Gantry -74 %
+- lost narrowly: [[kachinsky-anvil|Brick]] -11 %, Resin -11 %, Squall -11 %, Pelter -12 %, [[kachinsky-spark|Grinder]] -18 %, [[kachinsky-spark|Dash]] -20 %, [[kachinsky-spark|Clamp]] -21 %, [[kachinsky-anvil|Girder]] -22 %, [[kachinsky-anvil|Bolt]] -23 %, [[kachinsky-anvil|Bumper]] -26 %, [[kachinsky-spark|Shears]] -33 %, [[kachinsky-spark|Cinder]] -33 %, [[kachinsky-anvil|Flail]] -36 %, [[kachinsky-spark|Vault]] -38 %, [[kachinsky-anvil|Rake]] -40 %, Sieve -40 %, Press -40 %, [[kachinsky-anvil|Slab]] -43 %, [[kachinsky-spark|Piston]] -43 %, [[kachinsky-anvil|Mallet]] -43 %, [[kachinsky-anvil|Canopy]] -43 %, [[kachinsky-spark|Tack]] -45 %
+- lost clearly: Coil -51 %, [[kachinsky-anvil|Stamper]] -55 %, [[kachinsky-anvil|Trivet]] -61 %, [[kachinsky-anvil|Rampart]] -61 %, [[kachinsky-anvil|Millstone]] -68 %, [[kachinsky-anvil|Anchor]] -73 %, Gantry -74 %
 - lost, cannot hit it: [[kachinsky-spark|Flit]] -100 %, [[kachinsky-spark|Kettle]] -100 %, [[kachinsky-spark|Vane]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Caisson]] -100 %, Sail -100 %, [[kachinsky-anvil|Mainspring]] -100 %, [[kachinsky-spark|Lancet]] -100 %
 
 **Similar units**
@@ -371,8 +371,8 @@ Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except w
 - won clearly: [[kachinsky-spark|Lancet]] +73 %, Auger +63 %, [[kachinsky-anvil|Sledge]] +57 %, [[kachinsky-anvil|Caisson]] +56 %
 - won narrowly: [[kachinsky-spark|Flit]] +44 %, Awl +40 %, [[kachinsky-anvil|Thistle]] +36 %, Plumb +33 %, [[kachinsky-spark|Vane]] +30 %, [[kachinsky-anvil|Pick]] +22 %, Sail +18 %, [[kachinsky-spark|Sickle]] +16 %, [[kachinsky-anvil|Mallet]] +14 %
 - even: [[kachinsky-spark|Clamp]] +8 %, Resin +8 %, [[kachinsky-spark|Grinder]] +1 %, Squall +1 %, [[kachinsky-anvil|Derrick]] 0 %, [[kachinsky-anvil|Bumper]] -3 %, [[kachinsky-anvil|Rampart]] -8 %
-- lost narrowly: Lobber -12 %, [[kachinsky-spark|Squib]] -12 %, [[kachinsky-spark|Vault]] -13 %, Mast -14 %, [[kachinsky-anvil|Girder]] -16 %, [[kachinsky-spark|Cinder]] -18 %, Bobbin -19 %, [[kachinsky-spark|Tack]] -28 %, [[kachinsky-spark|Nail]] -30 %, Press -30 %, [[kachinsky-spark|Tether]] -31 %, [[kachinsky-anvil|Millstone]] -33 %, [[kachinsky-spark|Dash]] -34 %, [[kachinsky-anvil|Bolt]] -35 %, [[kachinsky-spark|Chisel]] -36 %, [[kachinsky-anvil|Brick]] -36 %, Sieve -38 %, [[kachinsky-anvil|Slab]] -40 %, [[kachinsky-spark|Piston]] -40 %, [[kachinsky-anvil|Anchor]] -41 %, [[kachinsky-anvil|Mainspring]] -42 %, [[kachinsky-spark|Kettle]] -43 %, [[kachinsky-anvil|Trivet]] -44 %, Coil -46 %
-- lost clearly: [[kachinsky-anvil|Flail]] -51 %, [[kachinsky-anvil|Canopy]] -53 %, [[kachinsky-spark|Fuse]] -54 %, Pelter -55 %, [[kachinsky-anvil|Rake]] -56 %, Tripod -57 %, Gantry -58 %, [[kachinsky-anvil|Stamper]] -58 %, [[kachinsky-spark|Shears]] -59 %, [[kachinsky-spark|Burr]] -62 %
+- lost narrowly: Lobber -12 %, [[kachinsky-spark|Squib]] -12 %, [[kachinsky-spark|Vault]] -13 %, Mast -14 %, [[kachinsky-anvil|Girder]] -16 %, [[kachinsky-spark|Cinder]] -18 %, Bobbin -19 %, [[kachinsky-spark|Tack]] -28 %, [[kachinsky-spark|Nail]] -30 %, Press -30 %, [[kachinsky-spark|Tether]] -31 %, [[kachinsky-anvil|Millstone]] -33 %, [[kachinsky-spark|Dash]] -34 %, [[kachinsky-anvil|Bolt]] -35 %, [[kachinsky-spark|Chisel]] -36 %, [[kachinsky-anvil|Brick]] -36 %, Sieve -38 %, [[kachinsky-anvil|Slab]] -40 %, [[kachinsky-spark|Piston]] -40 %, [[kachinsky-anvil|Anchor]] -41 %, [[kachinsky-anvil|Mainspring]] -42 %, [[kachinsky-spark|Kettle]] -43 %, [[kachinsky-anvil|Trivet]] -44 %, [[kachinsky-anvil|Canopy]] -46 %, Coil -46 %
+- lost clearly: [[kachinsky-anvil|Flail]] -51 %, [[kachinsky-spark|Fuse]] -54 %, Pelter -55 %, [[kachinsky-anvil|Rake]] -56 %, Tripod -57 %, Gantry -58 %, [[kachinsky-anvil|Stamper]] -58 %, [[kachinsky-spark|Shears]] -59 %, [[kachinsky-spark|Burr]] -62 %
 
 **Similar units**
 
@@ -441,8 +441,8 @@ Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except w
 - won clearly: [[kachinsky-spark|Lancet]] +90 %, Bobbin +77 %, Squall +58 %, [[kachinsky-spark|Kettle]] +53 %
 - won narrowly: Awl +32 %, [[kachinsky-spark|Grinder]] +25 %, [[kachinsky-anvil|Rampart]] +19 %, [[kachinsky-anvil|Stamper]] +17 %
 - even: [[kachinsky-anvil|Sledge]] +10 %, [[kachinsky-spark|Sickle]] +2 %, Tripod +1 %, Mast -4 %
-- lost narrowly: [[kachinsky-spark|Vault]] -11 %, Lobber -12 %, [[kachinsky-anvil|Rake]] -13 %, [[kachinsky-spark|Vane]] -14 %, [[kachinsky-anvil|Flail]] -18 %, [[kachinsky-anvil|Caisson]] -19 %, [[kachinsky-anvil|Millstone]] -21 %, [[kachinsky-anvil|Girder]] -23 %, [[kachinsky-anvil|Thistle]] -24 %, [[kachinsky-spark|Tack]] -26 %, [[kachinsky-spark|Squib]] -27 %, [[kachinsky-spark|Tether]] -27 %, [[kachinsky-spark|Dash]] -28 %, [[kachinsky-spark|Nail]] -30 %, [[kachinsky-spark|Piston]] -31 %, [[kachinsky-anvil|Bumper]] -31 %, [[kachinsky-anvil|Bolt]] -32 %, [[kachinsky-anvil|Derrick]] -32 %, Dowel -33 %, [[kachinsky-spark|Shears]] -34 %, Auger -34 %, [[kachinsky-spark|Clamp]] -35 %, Coil -35 %, [[kachinsky-spark|Flit]] -38 %, Resin -38 %, [[kachinsky-anvil|Mallet]] -41 %, [[kachinsky-anvil|Pick]] -45 %, [[kachinsky-spark|Cinder]] -47 %, [[kachinsky-anvil|Anchor]] -48 %, [[kachinsky-anvil|Brick]] -48 %
-- lost clearly: Sieve -50 %, [[kachinsky-anvil|Mainspring]] -50 %, [[kachinsky-anvil|Canopy]] -51 %, [[kachinsky-spark|Chisel]] -55 %, [[kachinsky-spark|Fuse]] -58 %, [[kachinsky-anvil|Slab]] -59 %, Gantry -61 %, Press -63 %, Pelter -64 %, Sail -68 %, [[kachinsky-spark|Burr]] -77 %, [[kachinsky-anvil|Trivet]] -79 %
+- lost narrowly: [[kachinsky-spark|Vault]] -11 %, Lobber -12 %, [[kachinsky-anvil|Rake]] -13 %, [[kachinsky-spark|Vane]] -14 %, [[kachinsky-anvil|Flail]] -18 %, [[kachinsky-anvil|Caisson]] -19 %, [[kachinsky-anvil|Millstone]] -21 %, [[kachinsky-anvil|Girder]] -23 %, [[kachinsky-anvil|Thistle]] -24 %, [[kachinsky-spark|Tack]] -26 %, [[kachinsky-spark|Squib]] -27 %, [[kachinsky-spark|Tether]] -27 %, [[kachinsky-spark|Dash]] -28 %, [[kachinsky-spark|Nail]] -30 %, [[kachinsky-spark|Piston]] -31 %, [[kachinsky-anvil|Bumper]] -31 %, [[kachinsky-anvil|Bolt]] -32 %, [[kachinsky-anvil|Derrick]] -32 %, Dowel -33 %, [[kachinsky-spark|Shears]] -34 %, Auger -34 %, [[kachinsky-spark|Clamp]] -35 %, Coil -35 %, [[kachinsky-spark|Flit]] -38 %, Resin -38 %, [[kachinsky-anvil|Mallet]] -41 %, [[kachinsky-anvil|Pick]] -45 %, [[kachinsky-anvil|Canopy]] -45 %, [[kachinsky-spark|Cinder]] -47 %, [[kachinsky-anvil|Anchor]] -48 %, [[kachinsky-anvil|Brick]] -48 %
+- lost clearly: Sieve -50 %, [[kachinsky-anvil|Mainspring]] -50 %, [[kachinsky-spark|Chisel]] -55 %, [[kachinsky-spark|Fuse]] -58 %, [[kachinsky-anvil|Slab]] -59 %, Gantry -61 %, Press -63 %, Pelter -64 %, Sail -68 %, [[kachinsky-spark|Burr]] -77 %, [[kachinsky-anvil|Trivet]] -79 %
 
 **Similar units**
 
@@ -454,7 +454,7 @@ Resin is a [[kachinsky-rules|light]] ground unit of Longview. Its role: sticky g
 
 **Good against:** [[kachinsky-spark|Lancet]], [[kachinsky-anvil|Sledge]], Auger, [[kachinsky-anvil|Caisson]], [[kachinsky-spark|Flit]], Awl.
 
-**Weak against:** [[kachinsky-anvil|Mainspring]], Gantry, [[kachinsky-anvil|Mallet]], [[kachinsky-spark|Burr]], [[kachinsky-anvil|Stamper]], [[kachinsky-anvil|Canopy]].
+**Weak against:** [[kachinsky-anvil|Mainspring]], Gantry, [[kachinsky-anvil|Mallet]], [[kachinsky-spark|Burr]], [[kachinsky-anvil|Stamper]], [[kachinsky-spark|Tack]].
 
 | Value | Resin |
 | --- | --- |
@@ -509,7 +509,7 @@ Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except w
 - won clearly: [[kachinsky-spark|Lancet]] +84 %, [[kachinsky-anvil|Sledge]] +65 %, Auger +58 %, [[kachinsky-anvil|Caisson]] +57 %, [[kachinsky-spark|Flit]] +51 %
 - won narrowly: Awl +46 %, [[kachinsky-anvil|Thistle]] +42 %, [[kachinsky-spark|Vane]] +41 %, Plumb +38 %, [[kachinsky-anvil|Pick]] +32 %, [[kachinsky-anvil|Girder]] +28 %, [[kachinsky-anvil|Derrick]] +21 %, Bobbin +19 %, [[kachinsky-anvil|Bumper]] +13 %, Mast +13 %, [[kachinsky-spark|Nail]] +12 %, Lobber +11 %
 - even: [[kachinsky-spark|Tether]] +9 %, Tripod +4 %, Squall 0 %, [[kachinsky-spark|Dash]] -4 %, Dowel -8 %, [[kachinsky-spark|Vault]] -9 %, [[kachinsky-anvil|Bolt]] -10 %
-- lost narrowly: [[kachinsky-anvil|Brick]] -16 %, [[kachinsky-spark|Squib]] -18 %, [[kachinsky-spark|Grinder]] -23 %, [[kachinsky-spark|Clamp]] -24 %, Sail -25 %, Coil -28 %, [[kachinsky-spark|Sickle]] -29 %, [[kachinsky-anvil|Rampart]] -29 %, [[kachinsky-spark|Kettle]] -30 %, [[kachinsky-anvil|Millstone]] -31 %, Sieve -31 %, [[kachinsky-anvil|Rake]] -33 %, [[kachinsky-anvil|Anchor]] -33 %, [[kachinsky-spark|Cinder]] -35 %, Press -35 %, [[kachinsky-anvil|Trivet]] -35 %, [[kachinsky-anvil|Slab]] -36 %, [[kachinsky-spark|Fuse]] -40 %, [[kachinsky-spark|Chisel]] -40 %, [[kachinsky-spark|Piston]] -40 %, [[kachinsky-anvil|Flail]] -40 %, Pelter -43 %, [[kachinsky-spark|Shears]] -45 %, [[kachinsky-spark|Tack]] -48 %, [[kachinsky-anvil|Canopy]] -48 %
+- lost narrowly: [[kachinsky-anvil|Brick]] -16 %, [[kachinsky-spark|Squib]] -18 %, [[kachinsky-spark|Grinder]] -23 %, [[kachinsky-spark|Clamp]] -24 %, Sail -25 %, Coil -28 %, [[kachinsky-spark|Sickle]] -29 %, [[kachinsky-anvil|Rampart]] -29 %, [[kachinsky-spark|Kettle]] -30 %, [[kachinsky-anvil|Millstone]] -31 %, Sieve -31 %, [[kachinsky-anvil|Rake]] -33 %, [[kachinsky-anvil|Anchor]] -33 %, [[kachinsky-spark|Cinder]] -35 %, Press -35 %, [[kachinsky-anvil|Trivet]] -35 %, [[kachinsky-anvil|Slab]] -36 %, [[kachinsky-anvil|Canopy]] -36 %, [[kachinsky-spark|Fuse]] -40 %, [[kachinsky-spark|Chisel]] -40 %, [[kachinsky-spark|Piston]] -40 %, [[kachinsky-anvil|Flail]] -40 %, Pelter -43 %, [[kachinsky-spark|Shears]] -45 %, [[kachinsky-spark|Tack]] -48 %
 - lost clearly: [[kachinsky-anvil|Stamper]] -51 %, [[kachinsky-spark|Burr]] -54 %, [[kachinsky-anvil|Mallet]] -61 %, Gantry -62 %, [[kachinsky-anvil|Mainspring]] -68 %
 
 **Similar units**
@@ -622,7 +622,7 @@ In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[ka
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
 - won clearly: [[kachinsky-spark|Lancet]] +82 %, [[kachinsky-anvil|Sledge]] +63 %, [[kachinsky-spark|Flit]] +57 %
-- won narrowly: Auger +45 %, [[kachinsky-spark|Vane]] +44 %, [[kachinsky-anvil|Pick]] +44 %, [[kachinsky-anvil|Caisson]] +42 %, [[kachinsky-anvil|Thistle]] +40 %, Awl +36 %, [[kachinsky-anvil|Girder]] +35 %, [[kachinsky-anvil|Brick]] +30 %, [[kachinsky-anvil|Millstone]] +25 %, [[kachinsky-anvil|Canopy]] +24 %, [[kachinsky-spark|Clamp]] +21 %, [[kachinsky-spark|Shears]] +20 %, [[kachinsky-spark|Nail]] +17 %, [[kachinsky-anvil|Slab]] +16 %, [[kachinsky-spark|Dash]] +15 %, [[kachinsky-spark|Piston]] +14 %, Dowel +14 %, [[kachinsky-spark|Vault]] +13 %, [[kachinsky-anvil|Bumper]] +12 %
+- won narrowly: Auger +45 %, [[kachinsky-spark|Vane]] +44 %, [[kachinsky-anvil|Pick]] +44 %, [[kachinsky-anvil|Caisson]] +42 %, [[kachinsky-anvil|Thistle]] +40 %, Awl +36 %, [[kachinsky-anvil|Girder]] +35 %, [[kachinsky-anvil|Canopy]] +30 %, [[kachinsky-anvil|Brick]] +30 %, [[kachinsky-anvil|Millstone]] +25 %, [[kachinsky-spark|Clamp]] +21 %, [[kachinsky-spark|Shears]] +20 %, [[kachinsky-spark|Nail]] +17 %, [[kachinsky-anvil|Slab]] +16 %, [[kachinsky-spark|Dash]] +15 %, [[kachinsky-spark|Piston]] +14 %, Dowel +14 %, [[kachinsky-spark|Vault]] +13 %, [[kachinsky-anvil|Bumper]] +12 %
 - even: Lobber +10 %, [[kachinsky-anvil|Bolt]] +10 %, [[kachinsky-spark|Cinder]] +9 %, [[kachinsky-anvil|Derrick]] +7 %, [[kachinsky-spark|Kettle]] +5 %, Plumb +4 %, [[kachinsky-anvil|Flail]] -4 %, [[kachinsky-spark|Tether]] -4 %
 - lost narrowly: [[kachinsky-spark|Sickle]] -11 %, Bobbin -12 %, Resin -13 %, [[kachinsky-anvil|Rake]] -16 %, [[kachinsky-spark|Chisel]] -17 %, [[kachinsky-spark|Squib]] -18 %, [[kachinsky-spark|Grinder]] -19 %, [[kachinsky-spark|Tack]] -19 %, Tripod -21 %, Coil -31 %, [[kachinsky-anvil|Trivet]] -32 %, [[kachinsky-spark|Fuse]] -33 %, [[kachinsky-anvil|Rampart]] -38 %, Pelter -41 %, Sail -41 %, [[kachinsky-spark|Burr]] -43 %, Squall -45 %, [[kachinsky-anvil|Stamper]] -45 %, [[kachinsky-anvil|Mallet]] -49 %
 - lost clearly: [[kachinsky-anvil|Anchor]] -52 %, Gantry -56 %, Press -58 %, Sieve -69 %, [[kachinsky-anvil|Mainspring]] -69 %
@@ -691,7 +691,7 @@ Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except w
 - won narrowly: [[kachinsky-spark|Grinder]] +41 %, [[kachinsky-anvil|Thistle]] +40 %, Lobber +40 %, Dowel +38 %, Pelter +31 %, Resin +31 %, [[kachinsky-spark|Clamp]] +26 %, [[kachinsky-spark|Squib]] +24 %, Squall +23 %, Bobbin +21 %
 - even: [[kachinsky-spark|Cinder]] +7 %, [[kachinsky-anvil|Rampart]] -1 %, [[kachinsky-spark|Nail]] -3 %, Auger -5 %
 - lost narrowly: [[kachinsky-spark|Tether]] -19 %, [[kachinsky-spark|Shears]] -21 %, [[kachinsky-anvil|Bolt]] -21 %, [[kachinsky-anvil|Bumper]] -23 %, [[kachinsky-spark|Dash]] -31 %, [[kachinsky-spark|Tack]] -38 %, Tripod -38 %, [[kachinsky-anvil|Derrick]] -41 %, Coil -44 %, [[kachinsky-anvil|Rake]] -48 %
-- lost clearly: [[kachinsky-anvil|Girder]] -51 %, [[kachinsky-anvil|Sledge]] -53 %, [[kachinsky-anvil|Brick]] -55 %, [[kachinsky-spark|Vault]] -55 %, Press -60 %, [[kachinsky-anvil|Mallet]] -62 %, [[kachinsky-spark|Piston]] -66 %, [[kachinsky-anvil|Stamper]] -67 %, [[kachinsky-anvil|Flail]] -69 %, [[kachinsky-anvil|Slab]] -70 %, [[kachinsky-anvil|Millstone]] -75 %, [[kachinsky-anvil|Anchor]] -77 %, Gantry -77 %, [[kachinsky-anvil|Trivet]] -78 %, [[kachinsky-anvil|Canopy]] -84 %
+- lost clearly: [[kachinsky-anvil|Girder]] -51 %, [[kachinsky-anvil|Sledge]] -53 %, [[kachinsky-anvil|Brick]] -55 %, [[kachinsky-spark|Vault]] -55 %, Press -60 %, [[kachinsky-anvil|Mallet]] -62 %, [[kachinsky-spark|Piston]] -66 %, [[kachinsky-anvil|Stamper]] -67 %, [[kachinsky-anvil|Flail]] -69 %, [[kachinsky-anvil|Slab]] -70 %, [[kachinsky-anvil|Millstone]] -75 %, [[kachinsky-anvil|Anchor]] -77 %, Gantry -77 %, [[kachinsky-anvil|Trivet]] -78 %, [[kachinsky-anvil|Canopy]] -82 %
 - lost, cannot hit it: [[kachinsky-spark|Flit]] -100 %, [[kachinsky-spark|Kettle]] -100 %, [[kachinsky-spark|Vane]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Caisson]] -100 %, Sail -100 %, [[kachinsky-anvil|Mainspring]] -100 %, [[kachinsky-spark|Lancet]] -100 %
 
 **Similar units**
@@ -754,7 +754,7 @@ In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[ka
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
 - won clearly: [[kachinsky-anvil|Girder]] +86 %, [[kachinsky-anvil|Derrick]] +84 %, [[kachinsky-anvil|Sledge]] +75 %, [[kachinsky-anvil|Mallet]] +71 %, [[kachinsky-anvil|Bumper]] +66 %, [[kachinsky-anvil|Millstone]] +63 %, Gantry +56 %, [[kachinsky-anvil|Rampart]] +50 %
-- won narrowly: [[kachinsky-spark|Piston]] +49 %, [[kachinsky-anvil|Stamper]] +48 %, [[kachinsky-anvil|Slab]] +46 %, Press +38 %, [[kachinsky-anvil|Brick]] +35 %, Plumb +34 %, [[kachinsky-anvil|Flail]] +30 %, [[kachinsky-anvil|Anchor]] +28 %, [[kachinsky-anvil|Canopy]] +27 %
+- won narrowly: [[kachinsky-spark|Piston]] +49 %, [[kachinsky-anvil|Stamper]] +48 %, [[kachinsky-anvil|Slab]] +46 %, [[kachinsky-anvil|Canopy]] +45 %, Press +38 %, [[kachinsky-anvil|Brick]] +35 %, Plumb +34 %, [[kachinsky-anvil|Flail]] +30 %, [[kachinsky-anvil|Anchor]] +28 %
 - even: Lobber +8 %, [[kachinsky-anvil|Trivet]] +7 %, Sieve +5 %, Awl 0 %, [[kachinsky-spark|Squib]] -10 %
 - lost narrowly: Squall -12 %, Tripod -28 %, [[kachinsky-spark|Grinder]] -45 %, Mast -45 %, Bobbin -45 %, [[kachinsky-anvil|Thistle]] -47 %
 - lost clearly: [[kachinsky-anvil|Pick]] -53 %, [[kachinsky-spark|Clamp]] -54 %, [[kachinsky-spark|Vault]] -57 %, Resin -58 %, Coil -60 %, [[kachinsky-spark|Nail]] -62 %, [[kachinsky-anvil|Bolt]] -63 %, Dowel -63 %, [[kachinsky-spark|Tether]] -63 %, [[kachinsky-spark|Dash]] -64 %, [[kachinsky-spark|Shears]] -65 %, [[kachinsky-spark|Cinder]] -65 %, [[kachinsky-anvil|Rake]] -67 %, [[kachinsky-spark|Tack]] -67 %, [[kachinsky-spark|Chisel]] -69 %, Pelter -74 %, [[kachinsky-spark|Burr]] -76 %, [[kachinsky-spark|Fuse]] -76 %
@@ -817,7 +817,7 @@ Coil is a [[kachinsky-rules|light]] ground unit of Longview. Its role: stuns a g
 
 **Good against:** [[kachinsky-spark|Lancet]], Tripod, [[kachinsky-spark|Flit]], [[kachinsky-anvil|Thistle]], Awl, Auger.
 
-**Weak against:** [[kachinsky-spark|Burr]], [[kachinsky-spark|Fuse]], Pelter, [[kachinsky-anvil|Slab]], [[kachinsky-spark|Cinder]], [[kachinsky-anvil|Canopy]].
+**Weak against:** [[kachinsky-spark|Burr]], [[kachinsky-spark|Fuse]], Pelter, [[kachinsky-anvil|Slab]], [[kachinsky-spark|Cinder]], [[kachinsky-anvil|Mallet]].
 
 | Value | Coil |
 | --- | --- |
@@ -874,7 +874,7 @@ Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except w
 - won clearly: [[kachinsky-spark|Lancet]] +82 %, Tripod +71 %, [[kachinsky-spark|Flit]] +69 %, [[kachinsky-anvil|Thistle]] +65 %, Awl +65 %, Auger +60 %, [[kachinsky-anvil|Caisson]] +59 %, [[kachinsky-anvil|Derrick]] +58 %, Squall +56 %, [[kachinsky-spark|Vault]] +54 %, Lobber +51 %, [[kachinsky-anvil|Sledge]] +50 %, [[kachinsky-spark|Tether]] +50 %
 - won narrowly: [[kachinsky-spark|Kettle]] +48 %, [[kachinsky-anvil|Bumper]] +47 %, Dowel +46 %, [[kachinsky-spark|Vane]] +45 %, [[kachinsky-spark|Nail]] +44 %, [[kachinsky-spark|Sickle]] +44 %, Sieve +44 %, Gantry +40 %, Press +38 %, [[kachinsky-anvil|Millstone]] +35 %, Plumb +35 %, [[kachinsky-anvil|Rampart]] +33 %, [[kachinsky-anvil|Bolt]] +32 %, Mast +31 %, [[kachinsky-spark|Grinder]] +28 %, Resin +28 %, Bobbin +26 %, [[kachinsky-anvil|Stamper]] +24 %, [[kachinsky-anvil|Pick]] +23 %, [[kachinsky-anvil|Flail]] +21 %, [[kachinsky-spark|Dash]] +17 %, [[kachinsky-anvil|Brick]] +15 %, [[kachinsky-spark|Squib]] +15 %, [[kachinsky-anvil|Girder]] +13 %, [[kachinsky-anvil|Trivet]] +12 %
 - even: [[kachinsky-spark|Tack]] +10 %, Sail +9 %, [[kachinsky-anvil|Rake]] +3 %, [[kachinsky-spark|Shears]] +2 %
-- lost narrowly: [[kachinsky-anvil|Mainspring]] -11 %, [[kachinsky-anvil|Anchor]] -12 %, [[kachinsky-spark|Clamp]] -13 %, [[kachinsky-spark|Piston]] -15 %, [[kachinsky-spark|Chisel]] -25 %, [[kachinsky-anvil|Mallet]] -26 %, [[kachinsky-anvil|Canopy]] -32 %, [[kachinsky-spark|Cinder]] -35 %, [[kachinsky-anvil|Slab]] -42 %, Pelter -49 %
+- lost narrowly: [[kachinsky-anvil|Mainspring]] -11 %, [[kachinsky-anvil|Anchor]] -12 %, [[kachinsky-spark|Clamp]] -13 %, [[kachinsky-spark|Piston]] -15 %, [[kachinsky-anvil|Canopy]] -23 %, [[kachinsky-spark|Chisel]] -25 %, [[kachinsky-anvil|Mallet]] -26 %, [[kachinsky-spark|Cinder]] -35 %, [[kachinsky-anvil|Slab]] -42 %, Pelter -49 %
 - lost clearly: [[kachinsky-spark|Fuse]] -55 %, [[kachinsky-spark|Burr]] -59 %
 
 **Similar units**
@@ -1005,7 +1005,7 @@ Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except w
 - won narrowly: [[kachinsky-spark|Tether]] +48 %, Pelter +43 %, Lobber +40 %, [[kachinsky-anvil|Bumper]] +38 %, [[kachinsky-spark|Burr]] +36 %, Resin +35 %, [[kachinsky-spark|Nail]] +34 %, [[kachinsky-spark|Clamp]] +32 %, Dowel +30 %, Bobbin +30 %, [[kachinsky-anvil|Mallet]] +27 %, [[kachinsky-anvil|Derrick]] +20 %, [[kachinsky-anvil|Girder]] +19 %, Squall +19 %, [[kachinsky-anvil|Rake]] +18 %, Awl +18 %, [[kachinsky-spark|Cinder]] +13 %
 - even: [[kachinsky-anvil|Bolt]] +4 %, [[kachinsky-anvil|Rampart]] -4 %, [[kachinsky-spark|Piston]] -9 %
 - lost narrowly: [[kachinsky-anvil|Trivet]] -15 %, [[kachinsky-spark|Shears]] -16 %, [[kachinsky-anvil|Brick]] -17 %, [[kachinsky-anvil|Flail]] -23 %, [[kachinsky-spark|Tack]] -25 %, [[kachinsky-spark|Vault]] -27 %, [[kachinsky-anvil|Stamper]] -28 %, [[kachinsky-anvil|Slab]] -29 %, Auger -38 %, Coil -38 %, [[kachinsky-anvil|Millstone]] -44 %
-- lost clearly: [[kachinsky-anvil|Sledge]] -50 %, Gantry -53 %, [[kachinsky-anvil|Canopy]] -67 %, [[kachinsky-anvil|Anchor]] -72 %
+- lost clearly: [[kachinsky-anvil|Sledge]] -50 %, Gantry -53 %, [[kachinsky-anvil|Canopy]] -62 %, [[kachinsky-anvil|Anchor]] -72 %
 - lost, cannot hit it: [[kachinsky-spark|Flit]] -100 %, [[kachinsky-spark|Kettle]] -100 %, [[kachinsky-spark|Vane]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Caisson]] -100 %, Sail -100 %, [[kachinsky-anvil|Mainspring]] -100 %, [[kachinsky-spark|Lancet]] -100 %
 
 **Similar units**
@@ -1018,7 +1018,7 @@ Gantry is a [[kachinsky-rules|heavy]] ground unit of Longview. Its role: late co
 
 **Good against:** [[kachinsky-spark|Tether]], [[kachinsky-spark|Flit]], [[kachinsky-spark|Sickle]], Sieve, [[kachinsky-spark|Dash]], Lobber.
 
-**Weak against:** [[kachinsky-anvil|Canopy]], Auger, [[kachinsky-anvil|Sledge]], [[kachinsky-spark|Piston]], [[kachinsky-anvil|Slab]], Coil.
+**Weak against:** Auger, [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Sledge]], [[kachinsky-spark|Piston]], [[kachinsky-anvil|Slab]], Coil.
 
 | Value | Gantry |
 | --- | --- |
@@ -1071,7 +1071,7 @@ Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except w
 - won narrowly: [[kachinsky-anvil|Mallet]] +48 %, [[kachinsky-spark|Kettle]] +47 %, [[kachinsky-anvil|Stamper]] +46 %, Tripod +45 %, [[kachinsky-anvil|Caisson]] +44 %, [[kachinsky-anvil|Flail]] +36 %, [[kachinsky-anvil|Bolt]] +35 %, [[kachinsky-spark|Shears]] +30 %, [[kachinsky-anvil|Brick]] +28 %, [[kachinsky-anvil|Millstone]] +25 %, [[kachinsky-spark|Cinder]] +24 %, [[kachinsky-anvil|Trivet]] +21 %, [[kachinsky-spark|Chisel]] +17 %, [[kachinsky-spark|Tack]] +17 %, [[kachinsky-spark|Clamp]] +16 %, Sail +15 %
 - even: [[kachinsky-spark|Vault]] +2 %, [[kachinsky-anvil|Pick]] -1 %, [[kachinsky-spark|Lancet]] -4 %, [[kachinsky-anvil|Rampart]] -9 %
 - lost narrowly: Pelter -12 %, Awl -16 %, [[kachinsky-anvil|Mainspring]] -20 %, [[kachinsky-anvil|Anchor]] -21 %, Coil -40 %, [[kachinsky-anvil|Slab]] -42 %, [[kachinsky-spark|Piston]] -43 %
-- lost clearly: [[kachinsky-anvil|Sledge]] -51 %, Auger -56 %, [[kachinsky-anvil|Canopy]] -59 %
+- lost clearly: [[kachinsky-anvil|Sledge]] -51 %, [[kachinsky-anvil|Canopy]] -53 %, Auger -56 %
 
 **Similar units**
 
@@ -1135,7 +1135,7 @@ Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except w
 - won clearly: [[kachinsky-spark|Lancet]] +80 %, [[kachinsky-anvil|Pick]] +76 %, [[kachinsky-spark|Flit]] +61 %, [[kachinsky-spark|Squib]] +59 %
 - won narrowly: Mast +45 %, [[kachinsky-spark|Fuse]] +44 %, [[kachinsky-spark|Sickle]] +39 %, [[kachinsky-spark|Chisel]] +35 %, [[kachinsky-spark|Burr]] +33 %, Awl +28 %, [[kachinsky-spark|Clamp]] +21 %, [[kachinsky-spark|Grinder]] +20 %, [[kachinsky-spark|Vane]] +18 %, [[kachinsky-spark|Tether]] +18 %, [[kachinsky-anvil|Thistle]] +15 %, [[kachinsky-anvil|Derrick]] +13 %, [[kachinsky-anvil|Sledge]] +13 %, Auger +12 %, Lobber +11 %
 - even: [[kachinsky-spark|Cinder]] +9 %, [[kachinsky-anvil|Bumper]] +4 %, Bobbin +4 %, Resin 0 %, Dowel -1 %, Pelter -9 %
-- lost narrowly: [[kachinsky-spark|Nail]] -12 %, [[kachinsky-anvil|Caisson]] -12 %, [[kachinsky-anvil|Mallet]] -14 %, [[kachinsky-anvil|Girder]] -16 %, Press -19 %, [[kachinsky-anvil|Rake]] -20 %, [[kachinsky-anvil|Flail]] -22 %, [[kachinsky-spark|Dash]] -23 %, [[kachinsky-spark|Piston]] -23 %, Sieve -23 %, Tripod -23 %, [[kachinsky-spark|Kettle]] -26 %, [[kachinsky-spark|Shears]] -26 %, [[kachinsky-anvil|Brick]] -29 %, [[kachinsky-anvil|Trivet]] -30 %, [[kachinsky-anvil|Bolt]] -34 %, Sail -34 %, [[kachinsky-anvil|Slab]] -40 %, [[kachinsky-anvil|Canopy]] -43 %, [[kachinsky-anvil|Rampart]] -43 %, [[kachinsky-anvil|Stamper]] -47 %
+- lost narrowly: [[kachinsky-spark|Nail]] -12 %, [[kachinsky-anvil|Caisson]] -12 %, [[kachinsky-anvil|Mallet]] -14 %, [[kachinsky-anvil|Girder]] -16 %, Press -19 %, [[kachinsky-anvil|Rake]] -20 %, [[kachinsky-anvil|Flail]] -22 %, [[kachinsky-spark|Dash]] -23 %, [[kachinsky-spark|Piston]] -23 %, Sieve -23 %, Tripod -23 %, [[kachinsky-spark|Kettle]] -26 %, [[kachinsky-spark|Shears]] -26 %, [[kachinsky-anvil|Brick]] -29 %, [[kachinsky-anvil|Trivet]] -30 %, [[kachinsky-anvil|Bolt]] -34 %, Sail -34 %, [[kachinsky-anvil|Canopy]] -35 %, [[kachinsky-anvil|Slab]] -40 %, [[kachinsky-anvil|Rampart]] -43 %, [[kachinsky-anvil|Stamper]] -47 %
 - lost clearly: [[kachinsky-anvil|Millstone]] -53 %, Gantry -54 %, Coil -56 %, [[kachinsky-spark|Tack]] -57 %, Plumb -58 %, [[kachinsky-anvil|Anchor]] -63 %, [[kachinsky-spark|Vault]] -63 %, [[kachinsky-anvil|Mainspring]] -75 %
 
 **Similar units**
@@ -1207,7 +1207,7 @@ Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except w
 - won clearly: [[kachinsky-anvil|Pick]] +81 %, [[kachinsky-spark|Chisel]] +79 %, [[kachinsky-spark|Squib]] +62 %, [[kachinsky-spark|Fuse]] +60 %, Dowel +57 %
 - won narrowly: [[kachinsky-anvil|Thistle]] +48 %, [[kachinsky-anvil|Derrick]] +47 %, Awl +46 %, [[kachinsky-anvil|Sledge]] +40 %, Pelter +38 %, Sieve +38 %, Auger +28 %, [[kachinsky-spark|Burr]] +24 %, Squall +23 %, [[kachinsky-anvil|Mallet]] +22 %, Mast +21 %, [[kachinsky-anvil|Bumper]] +16 %
 - even: [[kachinsky-spark|Cinder]] +8 %, [[kachinsky-spark|Clamp]] +2 %, [[kachinsky-spark|Tether]] +2 %, Plumb -1 %, [[kachinsky-anvil|Girder]] -2 %, Resin -4 %, [[kachinsky-spark|Grinder]] -5 %, [[kachinsky-spark|Shears]] -7 %
-- lost narrowly: [[kachinsky-spark|Nail]] -20 %, [[kachinsky-anvil|Stamper]] -20 %, [[kachinsky-anvil|Flail]] -22 %, Lobber -24 %, [[kachinsky-spark|Piston]] -28 %, [[kachinsky-anvil|Rake]] -33 %, [[kachinsky-anvil|Slab]] -35 %, [[kachinsky-spark|Tack]] -35 %, [[kachinsky-anvil|Bolt]] -38 %, [[kachinsky-anvil|Brick]] -39 %, [[kachinsky-anvil|Anchor]] -40 %, Bobbin -41 %, Gantry -45 %, [[kachinsky-spark|Vault]] -48 %, [[kachinsky-anvil|Canopy]] -49 %, [[kachinsky-anvil|Millstone]] -49 %
+- lost narrowly: [[kachinsky-spark|Nail]] -20 %, [[kachinsky-anvil|Stamper]] -20 %, [[kachinsky-anvil|Flail]] -22 %, Lobber -24 %, [[kachinsky-spark|Piston]] -28 %, [[kachinsky-anvil|Rake]] -33 %, [[kachinsky-anvil|Slab]] -35 %, [[kachinsky-spark|Tack]] -35 %, [[kachinsky-anvil|Canopy]] -37 %, [[kachinsky-anvil|Bolt]] -38 %, [[kachinsky-anvil|Brick]] -39 %, [[kachinsky-anvil|Anchor]] -40 %, Bobbin -41 %, Gantry -45 %, [[kachinsky-spark|Vault]] -48 %, [[kachinsky-anvil|Millstone]] -49 %
 - lost clearly: [[kachinsky-anvil|Trivet]] -50 %, [[kachinsky-spark|Dash]] -54 %, Press -60 %, [[kachinsky-anvil|Rampart]] -66 %, Coil -71 %
 - lost, cannot hit it: [[kachinsky-spark|Flit]] -100 %, [[kachinsky-spark|Kettle]] -100 %, [[kachinsky-spark|Vane]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Caisson]] -100 %, Sail -100 %, [[kachinsky-anvil|Mainspring]] -100 %, [[kachinsky-spark|Lancet]] -100 %
 
@@ -1279,7 +1279,7 @@ Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except w
 - won clearly: [[kachinsky-anvil|Pick]] +82 %, [[kachinsky-spark|Burr]] +68 %, [[kachinsky-anvil|Thistle]] +57 %, [[kachinsky-spark|Chisel]] +57 %, Awl +54 %, [[kachinsky-spark|Fuse]] +50 %
 - won narrowly: Auger +45 %, Tripod +41 %, [[kachinsky-anvil|Sledge]] +29 %, [[kachinsky-spark|Grinder]] +28 %, [[kachinsky-anvil|Bumper]] +26 %, [[kachinsky-spark|Squib]] +24 %, [[kachinsky-anvil|Derrick]] +21 %, Dowel +19 %, [[kachinsky-anvil|Flail]] +18 %, [[kachinsky-spark|Clamp]] +14 %, [[kachinsky-spark|Nail]] +14 %, Mast +12 %
 - even: Pelter +10 %, [[kachinsky-spark|Shears]] +9 %, [[kachinsky-spark|Piston]] +8 %, [[kachinsky-spark|Cinder]] +8 %, [[kachinsky-spark|Tether]] +8 %, [[kachinsky-anvil|Brick]] +7 %, [[kachinsky-anvil|Girder]] +3 %, Lobber +1 %, Squall -4 %
-- lost narrowly: [[kachinsky-spark|Dash]] -14 %, [[kachinsky-anvil|Bolt]] -15 %, Resin -19 %, Sieve -21 %, [[kachinsky-spark|Tack]] -23 %, Coil -26 %, [[kachinsky-anvil|Slab]] -27 %, [[kachinsky-anvil|Rake]] -27 %, [[kachinsky-spark|Vault]] -27 %, [[kachinsky-anvil|Canopy]] -28 %, [[kachinsky-anvil|Trivet]] -28 %, Press -30 %, [[kachinsky-anvil|Rampart]] -35 %, [[kachinsky-anvil|Mallet]] -39 %
+- lost narrowly: [[kachinsky-spark|Dash]] -14 %, [[kachinsky-anvil|Bolt]] -15 %, Resin -19 %, Sieve -21 %, [[kachinsky-spark|Tack]] -23 %, [[kachinsky-anvil|Canopy]] -24 %, Coil -26 %, [[kachinsky-anvil|Slab]] -27 %, [[kachinsky-anvil|Rake]] -27 %, [[kachinsky-spark|Vault]] -27 %, [[kachinsky-anvil|Trivet]] -28 %, Press -30 %, [[kachinsky-anvil|Rampart]] -35 %, [[kachinsky-anvil|Mallet]] -39 %
 - lost clearly: [[kachinsky-anvil|Millstone]] -52 %, [[kachinsky-anvil|Stamper]] -54 %, Gantry -66 %, Plumb -77 %, [[kachinsky-anvil|Anchor]] -80 %
 - lost, cannot hit it: [[kachinsky-spark|Flit]] -100 %, [[kachinsky-spark|Kettle]] -100 %, [[kachinsky-spark|Vane]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Caisson]] -100 %, Sail -100 %, [[kachinsky-anvil|Mainspring]] -100 %, [[kachinsky-spark|Lancet]] -100 %
 
