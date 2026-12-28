@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T15:03Z
+reviewed: 2026-12-28T17:40Z
 ---
 
 ## What it is
@@ -220,9 +220,9 @@ Reach is the distance from which a unit can hit, measured from edge to edge. Uni
 
 Put short reach in front and long reach behind it. Against long guns do not stand still: run in, most of them fire slowly. A unit at a station has its gun beside it, which reaches 7 m.
 
-**Rocks**
+**Walls**
 
-Rocks stop walking, but not shots. A long gun behind a [[kachinsky-fields|rock]] is hard to catch.
+Walls stop walking, but not shots. A long gun behind a [[kachinsky-fields|wall]] is hard to catch.
 
 ### Light
 
@@ -242,7 +242,7 @@ Heavy machines belong in front. Before you build them, look whether the enemy ha
 
 ### Flying units
 
-Flyers move above the field. Only units that can hit the air can touch them. They cross [[kachinsky-fields|rocks]] and stations and take the straight way. Many ground units cannot hit them at all, and some guns do far more damage to flyers than to others.
+Flyers move above the field. Only units that can hit the air can touch them. They cross [[kachinsky-fields|walls]], the void beside the floor and stations and take the straight way. Many ground units cannot hit them at all, and some guns do far more damage to flyers than to others.
 
 **Defence**
 
@@ -370,7 +370,7 @@ Stun what is dangerous and slow: a big gun loses a large hit by it. Stun the fro
 
 ### Pushing
 
-A push moves an enemy a short way back, straight away from the one who pushes. An ordinary attack moves nobody, however many attack; only units whose text says so push. A push never puts a unit into a rock, and stations cannot be pushed.
+A push moves an enemy a short way back, straight away from the one who pushes. An ordinary attack moves nobody, however many attack; only units whose text says so push. A push never puts a unit into a wall or off the floor, and stations cannot be pushed.
 
 **How to use it well**
 
@@ -386,7 +386,7 @@ Start it when the unit has a target in reach, not on the way there. It helps mos
 
 ### Jumps
 
-Some units can be at another place in one moment: a short jump towards the mouse, or back home to a station. A short jump may lead over a [[kachinsky-fields|rock]] or past enemies, never into rock or a station. After it the unit goes on with its order. A jump home ends all its orders, and enemies stop chasing it.
+Some units can be at another place in one moment: a short jump towards the mouse, or back home to a station. A short jump may lead over a [[kachinsky-fields|wall]] or past enemies, never into a wall, off the floor or into a station. After it the unit goes on with its order. A jump home ends all its orders, and enemies stop chasing it.
 
 **How to use it well**
 

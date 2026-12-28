@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T15:03Z
+reviewed: 2026-12-28T17:40Z
 ---
 
 ## What it is
@@ -376,7 +376,7 @@ A high lead means a clear victory with most of the army alive. Less than 10 % in
 
 **What it does not say**
 
-A duel knows no rocks, no mixed armies and no clever orders. Guns behind a front line do better than here, and so do units you [[kachinsky-rules|move well]]. Healers and helpers have no duels, because they cannot win alone.
+A duel knows no walls, no mixed armies and no clever orders. Guns behind a front line do better than here, and so do units you [[kachinsky-rules|move well]]. Healers and helpers have no duels, because they cannot win alone.
 
 **How to use it well**
 

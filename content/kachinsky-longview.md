@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T15:03Z
+reviewed: 2026-12-28T17:40Z
 ---
 
 ## What it is
@@ -538,7 +538,7 @@ Solder is a [[kachinsky-rules|light]] [[kachinsky-rules|flyer]] of Longview. Its
 
 **How to use it well**
 
-It follows your army over rocks and heals units on the ground and in the air, so it is the only healer for flyers. It has no weapon and is thin. Keep it behind, away from guns that hit air.
+It follows your army over walls and heals units on the ground and in the air, so it is the only healer for flyers. It has no weapon and is thin. Keep it behind, away from guns that hit air.
 
 **With ranks and upgrades**
 
@@ -912,7 +912,7 @@ Sail is a [[kachinsky-rules|light]] [[kachinsky-rules|flyer]] of Longview. Its r
 
 **How to use it well**
 
-Use its reach and fly over rocks where nobody can follow, and hit those who cannot shoot up. Guns against air and the air fighter [[kachinsky-spark|Vane]] beat it. Move back while it reloads.
+Use its reach and fly over walls or beside the floor where nobody can follow, and hit those who cannot shoot up. Guns against air and the air fighter [[kachinsky-spark|Vane]] beat it. Move back while it reloads.
 
 **With ranks and upgrades**
 

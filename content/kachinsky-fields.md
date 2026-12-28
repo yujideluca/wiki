@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T15:03Z
+reviewed: 2026-12-28T17:40Z
 ---
 
 ## What it is
@@ -18,14 +18,14 @@ reviewed: 2026-12-28T15:03Z
 ## What it does
 ### Hollow
 
-Hollow is a field of narrow passes with a deep hollow in the middle. All battles of a [[kachinsky-modes|run]] are fought on it. Armies can only come through the pass in the north, the hollow or the pass in the south. One free station site lies in the middle, and both sides want it.
+Hollow is a field of narrow passes with a large round platform in the middle, half closed by two curved walls. All battles of a [[kachinsky-modes|run]] are fought on it. Armies can only come through the pass in the north, the middle platform or the pass in the south. A curved wall also covers each of the free sites on your side. One free station site lies in the middle, and both sides want it.
 
 | Value | Hollow |
 | --- | --- |
 | Size | 144 x 96 m |
 | Free station sites | 5 |
 | In the middle | one site |
-| Rocks | 12 |
+| Walls | 6 |
 | Between the main stations | 131 m in a straight line |
 | Used in | [[kachinsky-modes|runs]] and [[kachinsky-modes|practice]] |
 
@@ -35,14 +35,14 @@ Look at all passes, because an attack may take any of them. Hold one with a toug
 
 ### Yard
 
-Yard is an open field with only a few single rocks. You can choose it in [[kachinsky-modes|practice]]. There are no narrow passes, so attacks may come from any side. Each side has its own free station sites, none lies in the middle.
+Yard is an open field of wide platforms with only a few pillars and two short walls. You can choose it in [[kachinsky-modes|practice]]. There are no narrow passes, so attacks may come from any side. Each side has its own free station sites, none lies in the middle.
 
 | Value | Yard |
 | --- | --- |
 | Size | 144 x 96 m |
 | Free station sites | 6 |
 | In the middle | no site |
-| Rocks | 10 |
+| Walls | 9 |
 | Between the main stations | 128 m in a straight line |
 | Used in | [[kachinsky-modes|practice]] |
 
@@ -50,9 +50,9 @@ Yard is an open field with only a few single rocks. You can choose it in [[kachi
 
 Speed and numbers are worth more here, a wall is easily walked around. Keep your army in the middle between your stations and look at the minimap often. Your sites are safer to take early than on Hollow.
 
-### Rocks and ways
+### Walls and ways
 
-Rocks close parts of the field. Units on the ground walk around them, [[kachinsky-rules|flyers]] cross them. Your units find the way by themselves. Large machines need wider gaps, so they may take another way than small ones. Rocks stop neither sight nor shots.
+A field is made of round platforms over a dark void, with a few walls on them. Units on the ground walk around the walls and never leave the floor, [[kachinsky-rules|flyers]] cross both. Your units find the way by themselves. Large machines need wider gaps, so they may take another way than small ones. Walls stop neither sight nor shots.
 
 **How to use it well**
 
@@ -60,11 +60,11 @@ In a narrow pass only the first of an army can fight. Hold one with a tough mach
 
 **The fields**
 
-Hollow has narrow passes, Yard is open. Your own units slide past each other and do not block a pass, enemies do.
+Hollow has narrow passes, Yard is open. Turned upside down each looks the same, so both sides have the same ways and sites. Your own units slide past each other and do not block a pass, enemies do.
 
 ### Sight and fog
 
-You see only what is near your own units and stations. The rest of the field lies in fog. Units see 11 m far, stations 14 m. Enemies outside of that are hidden. An enemy station you have seen once stays known. Rocks do not block the view. In [[kachinsky-modes|Training]] without an opponent, [[kachinsky-modes|All units]], [[kachinsky-modes|Stutter-step]] and [[kachinsky-modes|Skirmish]] you see everything.
+You see only what is near your own units and stations. The rest of the field lies in fog. Units see 11 m far, stations 14 m. Enemies outside of that are hidden. An enemy station you have seen once stays known. Walls do not block the view. In [[kachinsky-modes|Training]] without an opponent, [[kachinsky-modes|All units]], [[kachinsky-modes|Stutter-step]] and [[kachinsky-modes|Skirmish]] you see everything.
 
 **How to use it well**
 
