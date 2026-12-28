@@ -131,7 +131,10 @@ svg.map:active { cursor: grabbing; }
 .article code { font-family: var(--mono); font-size: .86em; background: var(--code-bg); padding: 1px 4px; border-radius: 3px; }
 .article pre { background: var(--pre-bg); border: 1px solid var(--rule); padding: 10px 12px; overflow-x: auto; border-radius: 4px; }
 .article pre code { background: none; padding: 0; }
-.article table:not(.infobox table) { border-collapse: collapse; font-family: var(--ui); font-size: 14px; }
+/* A table wider than the page scrolls inside itself, so a phone never has to move the whole page (TB-1). */
+.article table:not(.infobox table) { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-family: var(--ui); font-size: 14px; line-height: 1.4; margin: 12px 0 20px; }
+.article table:not(.infobox table) :is(th, td) { padding: 6px 12px 6px 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+.article table:not(.infobox table) th { font-weight: 600; vertical-align: bottom; }
 .article .lead { font-size: 18px; }
 .notice { font-family: var(--ui); font-size: 13px; background: var(--box-head); border-left: 3px solid var(--link); padding: 8px 12px; }
 .notice.stale { background: var(--box-head); border-color: #c9a14a; }

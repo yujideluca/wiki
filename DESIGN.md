@@ -3,7 +3,7 @@
 What the system is, how it is built and why. Living document: updated in the same commit as the change.
 The approved design and build plan of 2026-10-22 are in `docs/2026-10-22-wiki-design.md`.
 
-Last updated: 2026-12-22
+Last updated: 2026-12-28
 
 ## 1. What it is
 
@@ -82,6 +82,7 @@ Newest first. **Type** is the ISO/IEC/IEEE 14764 maintenance category: *correcti
 
 | Date | Type | Decision | Why |
 |---|---|---|---|
+| 2026-12-28 | Perfective | **Tables in articles have space, lines and their own scrolling** (TB-1, `frontend/static/style.css`): cells stood without any gap, and a wide table was cut off or moved the whole page on a phone. | Giovanni wants all facts about the game Kachinsky here; its unit comparison has twelve columns. |
 | 2026-12-22 | Adaptive | **pipeline-check v0.9.0 and the code-structure rules** (Giovanni's decision of 2026-12-22): the four rules are in `CLAUDE.md`, every limit in `pipeline-check.toml` says which damage it prevents; the file-length limit only warns (`warn_only = true`; his words: "nur Warnung"); `[code_rules]` waits for issue #8. | A failure must not pass as a result, and code is divided where the work divides it. |
 | 2026-12-14 | Preventive | **Monthly architecture review** (due 2026-11-22, run late): pipeline-check v0.8.0, local mode, report of 2026-12-14: 0 falhas, 1 aviso (arquivo-maior, MapView.elm 647 of 800 lines), 0 pulados; 4 proposals created as wiki#4 (Plug 1.20.3 and hpax 1.1.0 advisories, `mix hex.audit`), #5 (MapView size), #6 (DESIGN.md behind the code), #7 (coverage 88 %, scratch-folder rule). Fixed in the same review: three input defects of `wiki hold` (`Hold`, tests in `server/test/hold_input_test.exs`) and the GitHub Actions on Node 20 (checkout, setup-node, cache, upload-artifact, now on Node 24 versions). DORA block: retrabalho 100 %, preventive share 0 % in the 30-day window, so the top debt (#4) is scheduled. The dependency update of #4 is a deploy and waits for Giovanni. Next review 2027-01-14 | Monthly review standard (ADR-0013): the program measures, the skill judges |
 | 2026-11-25 | Corrective | **Cloud skill sync freshness follows content changes** (ST-7): use the Claude bucket manifest `lastUpdated` time instead of the bucket and two sync-marker write times; keep real descendants watched, and warn/fall back on invalid metadata or missing listed skills. | A no-change sync rewrites metadata every round and repeatedly reopens a correctly reviewed skills page. The producer preserves `lastUpdated` on no-change rounds and advances it on additions/removals. |

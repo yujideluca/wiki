@@ -97,4 +97,4 @@ Source: G = stated by Giovanni, D = derived by Claude Code and accepted (design 
 | TC-1 | On the map one finger pans (the point of the globe under the finger stays under it) and two fingers pinch around their midpoint | G |
 | TC-2 | Nothing but a pinch zooms the map by touch: a double tap, quick repeated taps or circles of one finger never zoom it | G |
 | TC-3 | Every touch event restates the fingers that are down, so a missed lift cannot leave a phantom finger that turns the next touch into a pinch | D |
-
+| TB-1 | A table in an article can be read: its cells have space and a line below, and one wider than the page scrolls inside itself, not with the whole page | G |
