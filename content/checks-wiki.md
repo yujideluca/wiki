@@ -8,7 +8,7 @@ status: active
 fed_by: []
 feeds: []
 sources: [wiki:tools/quality_gate.sh, wiki:pipeline-check.toml, wiki:CLAUDE.md, wiki:docs/REQUIREMENTS.md, wiki:.github/workflows/quality-gate.yml, wiki:server/test/map_css_test.exs]
-reviewed: 2026-12-23T17:22Z
+reviewed: 2026-12-28T11:13Z
 ---
 
 ## What it is

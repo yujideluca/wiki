@@ -9,7 +9,7 @@ location: wiki:site
 fed_by: [wiki-build]
 feeds: [wiki-router]
 sources: [wiki:frontend/static]
-reviewed: 2026-12-23T17:22Z
+reviewed: 2026-12-28T11:13Z
 ---
 
 ## What it is

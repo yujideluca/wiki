@@ -9,7 +9,7 @@ location: wiki:frontend
 fed_by: [wiki-article-view, wiki-flow-view, wiki-map-view, wiki-router, wiki-search]
 feeds: [giovanni]
 sources: [wiki:frontend/src/Main.elm, wiki:frontend/src/TopBar.elm, wiki:frontend/src/UiText.elm, wiki:frontend/src/MapScreen.elm, wiki:frontend/src/MapGeometry.elm, wiki:frontend/src/MapEdges.elm, wiki:frontend/src/MapLabels.elm, wiki:frontend/src/MapCamera.elm, wiki:frontend/src/Globe.elm, wiki:frontend/src/GlobeGrab.elm, wiki:frontend/src/Touch.elm, wiki:frontend/src/Motion.elm, wiki:frontend/static/style.css, wiki:frontend/static/index.html, wiki:server/test/map_css_test.exs]
-reviewed: 2026-12-23T17:22Z
+reviewed: 2026-12-28T11:13Z
 ---
 
 ## What it is

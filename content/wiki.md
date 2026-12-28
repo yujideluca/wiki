@@ -10,7 +10,7 @@ fed_by: [claude-code, project-template]
 feeds: []
 sources: [wiki:docs/2026-10-22-wiki-design.md, wiki:DESIGN.md, wiki:docs/REQUIREMENTS.md, wiki:docs/adr, wiki:CLAUDE.md]
 memory: [#f1e117]
-reviewed: 2026-12-23T17:17Z
+reviewed: 2026-12-28T11:13Z
 ---
 
 ## What it is
@@ -104,7 +104,7 @@ How this project follows the golden path of [[project-template]].
 The design file `DESIGN.md` keeps the C4 diagrams and a decision log, newest first, each row with its maintenance type. Architecture decision records (ADRs, short notes that keep the reasons for a decision) in `docs/adr/`: 0002 Elm front end and Elixir back end; 0003 one login gate with a decoy page for everyone else; 0004 pages as Markdown with a header, checked before publishing; 0005 a program measures and a skill judges; 0006 the review time is kept in the page; 0007 the flowchart section; 0008 the architecture and practices sections on project pages; 0009 review claims are checked and the publish stamp is shared between sessions; 0010 the map is one camera on a globe; 0011 the wiki is English only. See also the [[monthly-architecture-review]].
 
 ### Requirements
-90 requirements in `docs/REQUIREMENTS.md`, grouped by a two-letter prefix (login AU, decoy DC, content CO, flowcharts FL, project pages PJ, map MP, phone layout MB and more). MP-10 keeps text selection disabled inside the globe while article text remains selectable. Each one has a test tagged `REQ <ID>`, and the traceability check ([[check-traceability]]) fails when one has none.
+92 requirements in `docs/REQUIREMENTS.md`, grouped by a two-letter prefix (login AU, decoy DC, content CO, flowcharts FL, project pages PJ, map MP, phone layout MB and more). MP-10 keeps text selection disabled inside the globe while article text remains selectable. Each one has a test tagged `REQ <ID>`, and the traceability check ([[check-traceability]]) fails when one has none.
 
 ### Quality gate
 [[wiki-quality-gate]] is one script, five steps: the Elixir tests; the Elm tests and the optimized build; requirement traceability; the content rules (`wiki check`); the fitness functions (largest file, gate time, bundle size).
@@ -116,6 +116,6 @@ Continuous integration (CI) means automatic checks on every push. The workflow `
 Technical debt is tracked as GitHub issues labelled `debt` (P1 to P3) under the [[maintenance-policy]]. The [[monthly-architecture-review]] checks the project every month; the last was done on 2026-12-14 (a month late) and the next is due 2027-01-14. That review ran `pipeline-check` v0.8.0 (0 failures, 1 warning: `frontend/src/MapView.elm` has 647 of its 800 allowed lines), fixed three input defects of `wiki hold` ([[wiki-hook-stop]]) and moved the GitHub actions of the CI to Node 24 versions ([[wiki-quality-gate]]), and opened four debt issues: 4 (P2) Plug 1.20.3 and hpax 1.1.0 have published security advisories (`mix hex.audit`; the router uses no `Plug.Parsers` and the server listens on the local address only, so they are not reachable, but they are listed); 5 (P3) the size of `MapView.elm`; 6 (P3) `DESIGN.md` is behind the code (no decision rows for the hold feature and the Plug and Bandit upgrade, a containers diagram that misses several modules, and it still says the repository is private although it is public); 7 (P3) backend line coverage of 88 % against a 90 % threshold that is not in the gate. The update for issue 4 (plug 1.20.6, bandit 1.16.0, hpax 1.1.1) was merged into `main` and deployed on 2026-12-14, checked on the running server (a page fetched while signed in was not checked), and the issue is closed.
 
 ## Notes
-The 2026-11-01 staleness audit is recorded in `docs/2026-11-01-wiki-stale-audit.md` and architecture decision record 0009. Publication now checks review claims; one session cannot clear another's pending documentation merely by publishing. Local `wiki:` sources follow `WIKI_ROOT`, and independent processes use distinct temporary state paths. On 2026-12-14 the tests were 123 backend tests and 193 interface tests, all passing. Separate line-coverage measurement found 88.03% (measured before the hold-input tests were added), below its unchanged 90% measurement threshold; that gap is maintenance proposal 7, not a silently changed limit.
+The 2026-11-01 staleness audit is recorded in `docs/2026-11-01-wiki-stale-audit.md` and architecture decision record 0009. Publication now checks review claims; one session cannot clear another's pending documentation merely by publishing. Local `wiki:` sources follow `WIKI_ROOT`, and independent processes use distinct temporary state paths. On 2026-12-28 the tests were 124 backend tests and 194 interface tests, all passing. Separate line-coverage measurement found 88.03% (measured before the hold-input tests were added), below its unchanged 90% measurement threshold; that gap is maintenance proposal 7, not a silently changed limit.
 
 Cloud skill-sync freshness uses the manifest’s last content-change time instead of routine metadata write times (ST-7). The rule, its conservative fallback and the watched skill files are described in [[wiki-stale]].

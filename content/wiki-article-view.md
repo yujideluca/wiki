@@ -8,8 +8,8 @@ status: active
 location: wiki:frontend/src/ArticleView.elm
 fed_by: []
 feeds: [wiki-frontend]
-sources: [wiki:frontend/src/ArticleView.elm, wiki:frontend/src/WikiText.elm, wiki:frontend/tests/ArticleStepsTests.elm, wiki:frontend/static/style.css]
-reviewed: 2026-11-08T21:05Z
+sources: [wiki:frontend/src/ArticleView.elm, wiki:frontend/src/WikiText.elm, wiki:frontend/tests/ArticleStepsTests.elm, wiki:frontend/static/style.css, wiki:server/test/article_css_test.exs]
+reviewed: 2026-12-28T11:13Z
 ---
 
 ## What it is
@@ -23,7 +23,7 @@ On a phone (a window 760 pixels wide or less) the page follows the layout of Wik
 Article text remains selectable. The text-selection blocking for globe gestures is scoped to the map drawing and does not cover articles (MP-10).
 
 ## How it does it
-The Markdown text is rendered with elm-markdown after the `[[id]]` links are rewritten to `/p/<id>` (requirement MP-3); links to other websites open in a new tab (MP-8). It shows a notice when a page may be stale.
+The Markdown text is rendered with elm-markdown after the `[[id]]` links are rewritten to `/p/<id>` (requirement MP-3); links to other websites open in a new tab (MP-8). In a table every cell has space around it and a line below, and a table wider than the page scrolls inside itself, so that the page stays still on a phone (requirement TB-1, checked by `server/test/article_css_test.exs`). It shows a notice when a page may be stale.
 
 ## Where it sits in the pipeline
 Inside the [[wiki-frontend]], at `/p/<id>`.
