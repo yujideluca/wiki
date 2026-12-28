@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T20:33Z
+reviewed: 2026-12-28T21:49Z
 ---
 
 ## What it is
@@ -130,7 +130,7 @@ Each ability in the selection has its button with its key. A bright one is what 
 
 **All layers on top**
 
-Then a shared key takes the abilities that can be repeated first, one unit for each press. A [[kachinsky-rules|switch]] comes only when there are no others, and going home last of all.
+Then a shared key first takes those that change the state of the unit itself, all at once. Next come the others that can be repeated, one unit for each press. A [[kachinsky-rules|switch]] comes only when there are no others, and going home last of all.
 
 **How to use it well**
 
@@ -213,7 +213,7 @@ Learn few at first: the first cards, attack-move (A), the whole army (F2) and a 
 | Patrol (then click) | P | Then click: they walk to and fro between here and there and fight what they meet. |
 | Stop | S | Ends the order of the selected units. |
 | Hold position | H | The selected units stay where they are and only hit what is in reach. |
-| Ability (all without a key of their own) | V | The abilities without a key of their own: one of the selected units uses its ability. Hold it for one after the other. |
+| Ability (all without a key of their own) | V | The abilities without a key of their own: one of the selected units uses its ability. Hold it for one after the other. What only changes the state of the unit, such as Overrun, all use at once. |
 | Select the whole army | F2 | Selects all your units. Twice quickly: look there. |
 | Select all stations | F3 | Selects all your stations. Twice quickly: look at the one on top. |
 | Select the main station | F4 | Selects your main station. Twice quickly: look there. |

@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T20:33Z
+reviewed: 2026-12-28T21:49Z
 ---
 
 ## What it is
@@ -290,7 +290,7 @@ Walk around a gun that has dug in, or attack another station: it cannot follow. 
 
 ### Abilities
 
-Some units have an ability: something strong that they do only when you say so. Select the units and press the key of the ability. That is Ability (V) for all, until you give one [[kachinsky-controls|a key of its own]]. Each press uses the ability of one unit, so a group does not waste all at once. Then that unit has to wait before it can do it again. Every ability in the selection has a button. It fills up from below meanwhile: full and bright means ready. With several units it shows the one that is ready next, and the number says how many are ready now. What a unit does by itself has no button; the tooltip of its card says so.
+Some units have an ability: something strong that they do only when you say so. Select the units and press the key of the ability. That is Ability (V) for all, until you give one [[kachinsky-controls|a key of its own]]. What changes the state of the unit itself, such as the Overrun of [[kachinsky-spark|Nail]] or the Full Steam of [[kachinsky-spark|Piston]], is used by all selected units that are ready, at one press. Of jumps, shots at a target, going home and blowing up each press uses only one, so a group does not waste all at once. Then the unit has to wait before it can do it again. Every ability in the selection has a button. It fills up from below meanwhile: full and bright means ready. With several units it shows the one that is ready next, and the number says how many are ready now. What a unit does by itself has no button; the tooltip of its card says so.
 
 **Kinds of abilities**
 

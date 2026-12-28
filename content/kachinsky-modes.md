@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T20:33Z
+reviewed: 2026-12-28T21:49Z
 ---
 
 ## What it is
@@ -67,7 +67,7 @@ You may leave a battle against a small opponent once and start it again, but the
 
 ### Shop
 
-The shop opens after every battle of a run except the last. There you spend your coins. It has 3 offers: new units and one boost, which raises the rank of a card you have. Once in each visit you may draw new offers for free.
+The shop opens after every battle of a run except the last. There you spend your coins. It has 3 offers: new units and one boost, which raises the rank of a card you have. Once in each visit you may draw anew for free: then every unit on offer is a new one, also where you have just bought. The boost always stands at the right. If you have bought it, it stays there as bought.
 
 **Prices**
 
@@ -75,7 +75,11 @@ A common unit costs 40 coins, an uncommon one 65, a rare one 100. Rare units are
 
 **Room in the deck**
 
-Your deck has 5 places on the first day and 7 from the shop after the first boss. If it is full, a new card replaces one of yours. The old one is gone for this run, with its rank.
+Your deck has 5 places on the first day and 7 from the shop after the first boss. If it is full, a new card replaces one of yours, which is sold in the same step.
+
+**Selling**
+
+Each card in your deck can be sold for 20 coins, whatever its rarity and rank. The button asks once more. A sold unit is gone for this run, with its rank. At least 3 cards stay in the deck.
 
 **How to use it well**
 
