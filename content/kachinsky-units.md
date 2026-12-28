@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T13:34Z
+reviewed: 2026-12-28T15:03Z
 ---
 
 ## What it is
@@ -319,7 +319,8 @@ The main station is where you begin, and the strongest building you have. You ca
 | Value | Main station |
 | --- | --- |
 | Health | 4000 |
-| Income | 6 [[kachinsky-rules|ore]] per second |
+| Income | 6.6 [[kachinsky-rules|ore]] per second |
+| Robots | [[kachinsky-rules|20]] |
 | Unit cards | 3 |
 | Damage | 15 |
 | Can hit | ground and air |
@@ -347,7 +348,8 @@ A station is a further building beside your main station. You can have 3 of them
 | Value | Station |
 | --- | --- |
 | Health | 1200 |
-| Income | 3 [[kachinsky-rules|ore]] per second |
+| Income | 3.3 [[kachinsky-rules|ore]] per second |
+| Robots | [[kachinsky-rules|20]] |
 | Unit cards | 2 |
 | Ore | 180 |
 | Build time | 30 seconds |

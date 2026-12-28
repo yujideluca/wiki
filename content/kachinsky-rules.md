@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T13:34Z
+reviewed: 2026-12-28T15:03Z
 ---
 
 ## What it is
@@ -18,11 +18,11 @@ reviewed: 2026-12-28T13:34Z
 ## What it does
 ### Ore
 
-Ore is the money of a battle. You pay with it for units, upgrades and further stations. It flows by itself, nobody has to dig for it. Your main station brings 6 per second, each finished further station 3 more. Both sides begin with 180.
+Ore is the money of a battle. You pay with it for units, upgrades and further stations. It flows by itself, you give no order for it. Your main station brings 6.6 per second, each finished further station 3.3 more. 50 % of that comes from the robots of the station, as long as they live. Both sides begin with 180.
 
 **How to use it well**
 
-Ore that lies around does nothing. Spend it all the time, and build a further station when no attack is close: it has earned its price back 1 minute after it is finished. In a run the opponent often has another income than you, see [[kachinsky-modes|the table of the days]].
+Ore that lies around does nothing. Spend it all the time, and build a further station when no attack is close: it has earned its price back 54.55 seconds after it is finished. In a run the opponent often has another income than you, see [[kachinsky-modes|the table of the days]].
 
 **What is lost**
 
@@ -44,9 +44,25 @@ A second station pays for itself after a while, opens more cards and counts at t
 
 Stations are neither light nor heavy: extra damage against heavy machines does not count against them. Units shoot at other units first and at stations only after them. Healers cannot mend a station.
 
+### Robots
+
+Every finished station has 20 small robots. They dig ore in four glowing blocks beside it, on the side away from the enemy. The robots of a station bring 50 % of its ore, each the same part. Each has 24 health. A destroyed robot is back after 10 seconds, free of charge, however many are gone. When the station falls, its robots go with it. A building site has none yet: they come at the moment it is finished.
+
+**How to use it well**
+
+Go around the station of an enemy and strike its robots from behind: long guns with splash take several with one shot. A right click on a robot attacks it. On an attack-move your units shoot the station as soon as they see it, so give the order for robots yourself. To stop the ore for good you must destroy the station.
+
+**Your own robots**
+
+They need no orders and cannot fight. Keep a few units near your blocks when small fast groups are about. Select a station to see how many of its robots live.
+
+**Good to know**
+
+Robots are light machines on the ground: what is good against light units is good against them. They do not count as units: they take no place in your army, healers do not mend them, and units walk through them. Enemies shoot at your units first, then at what is nearer, the station or its robots. On an attack-move they go for the station as soon as they see it. In the fog you do not see the robots of the enemy.
+
 ### Building site
 
-A further [[kachinsky-units|station]] is a building site for 30 seconds before it is finished. It begins with 30 % of its health and grows until it is done. Until then it brings no ore, builds nothing and does not shoot. All of that starts at one moment, when it is finished.
+A further [[kachinsky-units|station]] is a building site for 30 seconds before it is finished. It begins with 30 % of its health and grows until it is done. Until then it has no robots, brings no ore, builds nothing and does not shoot. All of that starts at one moment, when it is finished.
 
 **How to use it well**
 
