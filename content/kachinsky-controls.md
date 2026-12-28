@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T11:42Z
+reviewed: 2026-12-28T13:34Z
 ---
 
 ## What it is
@@ -62,7 +62,7 @@ Orders tell the selected units what to do. Without one they stand and fight whoe
 
 **Attack-move**
 
-Give the command Attack-move (A), then click a place. The units walk there and fight everybody they meet. This is the order for every attack.
+Give the command Attack-move (A), then click a place. The units walk there and fight everybody they meet. This is the order for every attack. Units without a weapon that help others look for your own units instead: sent alone, they stop at the first ones that stand or fight on the way and stay with them. A plain move takes them past.
 
 **Stay and wait**
 
@@ -226,7 +226,7 @@ Learn few at first: the first cards, attack-move (A), the whole army (F2) and a 
 | --- | --- | --- |
 | Gathering place (then click) | Y | Then click: new units gather there. |
 | Cancel (click or last thing ordered) | Escape | Ends a waiting click, else takes back what was ordered last and pays it back. |
-| New station | B | Builds a further station at the free place under the mouse, or at the nearest safe one. |
+| New station | B | Then click: a further station is built on that free place, if you see it. |
 | Upgrade power | Z | Upgrade: more damage and healing for all your units. |
 | Upgrade hull | X | Upgrade: all your units take less damage. |
 | Upgrade drive | C | Upgrade: all your units walk faster. |

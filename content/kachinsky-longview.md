@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T11:42Z
+reviewed: 2026-12-28T13:34Z
 ---
 
 ## What it is
@@ -37,7 +37,7 @@ You can start a [[kachinsky-modes|run]] with this company. The first cards are P
 
 **Its opponents**
 
-In a run you may meet [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Surveyor]].
+In a run you may meet [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Marksman]].
 
 **Its units**
 
@@ -111,7 +111,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-You start every run of Longview with it. In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|The Surveyor]].
+You start every run of Longview with it. In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 
@@ -180,7 +180,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-You start every run of Longview with it. In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|The Surveyor]].
+You start every run of Longview with it. In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 
@@ -291,7 +291,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Surveyor]].
+In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 
@@ -362,7 +362,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|The Surveyor]].
+In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 
@@ -432,7 +432,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|The Surveyor]].
+In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 
@@ -500,7 +500,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Surveyor]].
+In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 
@@ -615,7 +615,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Surveyor]].
+In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 
@@ -681,7 +681,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Surveyor]].
+In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 
@@ -747,7 +747,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Surveyor]].
+In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 
@@ -865,7 +865,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Surveyor]].
+In a run these opponents may bring it: [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 
@@ -929,7 +929,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|The Surveyor]].
+In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 
@@ -995,7 +995,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|The Surveyor]].
+In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 
@@ -1061,7 +1061,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|The Surveyor]].
+In a run these opponents may bring it: [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 
@@ -1198,7 +1198,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|The Surveyor]].
+In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 
@@ -1270,7 +1270,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Surveyor]].
+In a run these opponents may bring it: [[kachinsky-opponents|Relay Office]], [[kachinsky-opponents|The Marksman]].
 
 **All duels**
 

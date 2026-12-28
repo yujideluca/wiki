@@ -1,7 +1,7 @@
 ---
 id: kachinsky-opponents
 title: Kachinsky: opponents
-aliases: [Kachinsky bosses, computer opponents, Rust Patrol, Kite Club, Scrap Hive, Ember Runners, Toll Crew, Gate Wardens, Iron Haulers, Survey Team, Relay Office, The Forerunner, The Founder, The Surveyor, The Quartermaster, Night Shift, The Audit, Long Lease, Front Desk, Tea Trolley, Post Room, Second Office, Grand Opening, Quiet Room, Site Visit, Head Office, Long Weekend, Overtime, Planning Desk, Coffee Break, Back Office, Lost Property, Open Day]
+aliases: [Kachinsky bosses, computer opponents, Rust Patrol, Kite Club, Scrap Hive, Ember Runners, Toll Crew, Gate Wardens, Iron Haulers, Survey Team, Relay Office, The Stampede, The Builder, The Marksman, The Phalanx, Restless Crew, Greed Hunters, Titan Builders, First Minute Mob, Mending Crowd, Sky Thieves, Decoy Crew, The Big Bang, Counter Guard, Doorstep Gang, Thunder Fleet, Rolling Fortress, Final Hour, Creeping Guns, Three Fronts, Hidden Blade, The Campers, Tightening Net]
 kind: reference
 project: kachinsky
 status: active
@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T11:42Z
+reviewed: 2026-12-28T13:34Z
 ---
 
 ## What it is
@@ -40,14 +40,14 @@ The opponents of a run on the level Normal; the other [[kachinsky-difficulty|lev
 | Scrap Hive | day 2 | Swarm | 70 s | 40 s | 65 % | none by plan | none by plan | 82 % | 95 % |
 | Survey Team | day 2 | Long range | 100 s | 50 s | 80 % | 80 s | 180 s | 82 % | 95 % |
 | Toll Crew | day 2 | Economy | 120 s | 60 s | 75 % | 35 s | 160 s | 82 % | 95 % |
-| The Forerunner | day 1, boss | Boss rush | 50 s | 40 s | 50 % | none by plan | 150 s | 73 % | 95 % |
-| The Founder | day 1, boss | Boss of stations | 240 s | 60 s | 75 % | 15 s | 170 s | 73 % | 95 % |
-| The Quartermaster | day 1, boss | Boss of heavy blocks | 130 s | 70 s | 65 % | 60 s | 100 s | 73 % | 95 % |
-| The Surveyor | day 1, boss | Boss of long guns | 130 s | 60 s | 80 % | 45 s | 140 s | 73 % | 95 % |
-| The Forerunner | day 2, boss | Boss rush | 50 s | 40 s | 50 % | 60 s, 150 s | 150 s, 230 s, 300 s | 102 % | 88 % |
-| The Founder | day 2, boss | Boss of stations | 240 s | 60 s | 75 % | 15 s, 45 s, 80 s | 170 s, 230 s, 300 s | 85 % | 80 % |
-| The Quartermaster | day 2, boss | Boss of heavy blocks | 130 s | 70 s | 65 % | 60 s, 140 s | 100 s, 180 s, 260 s | 85 % | 80 % |
-| The Surveyor | day 2, boss | Boss of long guns | 130 s | 60 s | 80 % | 45 s, 100 s | 140 s, 220 s, 300 s | 85 % | 80 % |
+| The Stampede | day 1, boss | Boss of speed | 50 s | 40 s | 50 % | none by plan | 150 s | 73 % | 95 % |
+| The Builder | day 1, boss | Boss of stations | 240 s | 60 s | 75 % | 15 s | 170 s | 73 % | 95 % |
+| The Phalanx | day 1, boss | Boss of heavy blocks | 130 s | 70 s | 65 % | 60 s | 100 s | 73 % | 95 % |
+| The Marksman | day 1, boss | Boss of long guns | 130 s | 60 s | 80 % | 45 s | 140 s | 73 % | 95 % |
+| The Stampede | day 2, boss | Boss of speed | 50 s | 40 s | 50 % | 60 s, 150 s | 150 s, 230 s, 300 s | 102 % | 88 % |
+| The Builder | day 2, boss | Boss of stations | 240 s | 60 s | 75 % | 15 s, 45 s, 80 s | 170 s, 230 s, 300 s | 85 % | 80 % |
+| The Phalanx | day 2, boss | Boss of heavy blocks | 130 s | 70 s | 65 % | 60 s, 140 s | 100 s, 180 s, 260 s | 85 % | 80 % |
+| The Marksman | day 2, boss | Boss of long guns | 130 s | 60 s | 80 % | 45 s, 100 s | 140 s, 220 s, 300 s | 85 % | 80 % |
 
 ### How opponents think
 
@@ -67,7 +67,7 @@ The best moment to strike is right after you have beaten an attack: their army i
 
 ### The boss machine
 
-The last battle of each [[kachinsky-modes|day]] is against a boss. At some point it sends one huge machine of its own: the [[kachinsky-units|Forerunner]], the [[kachinsky-units|Founder]], the [[kachinsky-units|Surveyor]] or the [[kachinsky-units|Outfitter]]. No boss comes twice in a run. Only opponents bring such machines: the [[kachinsky-modes|shop]] and the decks never offer you one. It comes at half of the target time, or earlier when you have destroyed 30 % of the money its side gets until the target time. It is announced 20 seconds before. In the battle it bears the name of your opponent.
+The last battle of each [[kachinsky-modes|day]] is against a boss. At some point it sends one huge machine of its own: the [[kachinsky-units|Stampede]], the [[kachinsky-units|Builder]], the [[kachinsky-units|Marksman]] or the [[kachinsky-units|Phalanx]]. No boss comes twice in a run. Only opponents bring such machines: the [[kachinsky-modes|shop]] and the decks never offer you one. It comes at half of the target time, or earlier when you have destroyed 30 % of the money its side gets until the target time. It is announced 20 seconds before. In the battle it bears the name of your opponent.
 
 **What it does**
 
@@ -275,16 +275,16 @@ Shoot the repair machines first.
 
 [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Coil]], [[kachinsky-longview|Gantry]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Rake]], [[kachinsky-anvil|Trivet]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Coil]], [[kachinsky-longview|Gantry]], [[kachinsky-anvil|Rake]].
 
-### The Forerunner
+### The Stampede
 
-The Forerunner is a boss opponent of [[kachinsky-spark|Spark]]. Its style: Boss rush. They come early and often, so hold first.
+The Stampede is a boss opponent of [[kachinsky-spark|Spark]]. Its style: Boss of speed. They come early, fast and again and again. Hold first.
 
-| Value | The Forerunner |
+| Value | The Stampede |
 | --- | --- |
 | Company | [[kachinsky-spark|Spark]] |
-| Kind | Boss rush |
+| Kind | Boss of speed |
 | Met as | boss of a day |
-| Boss machine | [[kachinsky-units|Forerunner]] |
+| Boss machine | [[kachinsky-units|Stampede]] |
 
 **What to do**
 
@@ -298,16 +298,16 @@ Defend the first two waves, expand, then attack with more.
 
 [[kachinsky-longview|Gantry]], [[kachinsky-anvil|Stamper]], [[kachinsky-spark|Fuse]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Flail]], [[kachinsky-spark|Burr]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Gantry]], [[kachinsky-anvil|Stamper]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Flail]].
 
-### The Founder
+### The Builder
 
-The Founder is a boss opponent of [[kachinsky-anvil|Anvil]]. Its style: Boss of stations. The Founder builds first and brings an army late.
+The Builder is a boss opponent of [[kachinsky-anvil|Anvil]]. Its style: Boss of stations. They build station after station and bring their army late.
 
-| Value | The Founder |
+| Value | The Builder |
 | --- | --- |
 | Company | [[kachinsky-anvil|Anvil]] |
 | Kind | Boss of stations |
 | Met as | boss of a day |
-| Boss machine | [[kachinsky-units|Founder]] |
+| Boss machine | [[kachinsky-units|Builder]] |
 
 **What to do**
 
@@ -321,16 +321,16 @@ Expand too, then strike with a full army before minute four.
 
 [[kachinsky-spark|Burr]], [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Mallet]], [[kachinsky-longview|Awl]], [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Pelter]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Anchor]].
 
-### The Surveyor
+### The Marksman
 
-The Surveyor is a boss opponent of [[kachinsky-longview|Longview]]. Its style: Boss of long guns. The Surveyor shells you from far away.
+The Marksman is a boss opponent of [[kachinsky-longview|Longview]]. Its style: Boss of long guns. They shell you from far away and keep their distance.
 
-| Value | The Surveyor |
+| Value | The Marksman |
 | --- | --- |
 | Company | [[kachinsky-longview|Longview]] |
 | Kind | Boss of long guns |
 | Met as | boss of a day |
-| Boss machine | [[kachinsky-units|Surveyor]] |
+| Boss machine | [[kachinsky-units|Marksman]] |
 
 **What to do**
 
@@ -344,16 +344,16 @@ Rush the long guns with your whole army.
 
 [[kachinsky-longview|Coil]], [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Gantry]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Rake]], [[kachinsky-longview|Pelter]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Coil]], [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Gantry]], [[kachinsky-anvil|Rake]].
 
-### The Quartermaster
+### The Phalanx
 
-The Quartermaster is a boss opponent of [[kachinsky-anvil|Anvil]]. Its style: Boss of heavy blocks. Heavy machines come in large blocks, not often.
+The Phalanx is a boss opponent of [[kachinsky-anvil|Anvil]]. Its style: Boss of heavy blocks. Heavy machines come in one shielded block, seldom but hard.
 
-| Value | The Quartermaster |
+| Value | The Phalanx |
 | --- | --- |
 | Company | [[kachinsky-anvil|Anvil]] |
 | Kind | Boss of heavy blocks |
 | Met as | boss of a day |
-| Boss machine | [[kachinsky-units|Outfitter]] |
+| Boss machine | [[kachinsky-units|Phalanx]] |
 
 **What to do**
 
@@ -367,11 +367,11 @@ Bring damage against heavy machines, and expand between blocks.
 
 [[kachinsky-longview|Auger]], [[kachinsky-longview|Awl]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Sledge]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Sledge]].
 
-### Night Shift
+### Restless Crew
 
-Night Shift is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They work through the night. Sleep later.
+Restless Crew is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They hardly give you a minute to breathe.
 
-| Value | Night Shift |
+| Value | Restless Crew |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -380,11 +380,11 @@ Night Shift is an opponent for [[kachinsky-modes|practice]]: a whole battle with
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### The Audit
+### Greed Hunters
 
-The Audit is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They only want to look at your books.
+Greed Hunters is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They punish whoever grows too fast.
 
-| Value | The Audit |
+| Value | Greed Hunters |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -393,11 +393,11 @@ The Audit is an opponent for [[kachinsky-modes|practice]]: a whole battle with s
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Long Lease
+### Titan Builders
 
-Long Lease is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They plan far ahead. There is plenty of time.
+Titan Builders is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. Their small army only buys time for something huge.
 
-| Value | Long Lease |
+| Value | Titan Builders |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -406,11 +406,11 @@ Long Lease is an opponent for [[kachinsky-modes|practice]]: a whole battle with 
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Front Desk
+### First Minute Mob
 
-Front Desk is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. First come, first served.
+First Minute Mob is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They are at your door before you are ready.
 
-| Value | Front Desk |
+| Value | First Minute Mob |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -419,11 +419,11 @@ Front Desk is an opponent for [[kachinsky-modes|practice]]: a whole battle with 
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Tea Trolley
+### Mending Crowd
 
-Tea Trolley is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. Anyone for a warm drink?
+Mending Crowd is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They walk close together and repair each other.
 
-| Value | Tea Trolley |
+| Value | Mending Crowd |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -432,11 +432,11 @@ Tea Trolley is an opponent for [[kachinsky-modes|practice]]: a whole battle with
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Post Room
+### Sky Thieves
 
-Post Room is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. Your letter is on its way.
+Sky Thieves is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. Look up: they come where your army is not.
 
-| Value | Post Room |
+| Value | Sky Thieves |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -445,11 +445,11 @@ Post Room is an opponent for [[kachinsky-modes|practice]]: a whole battle with s
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Second Office
+### Decoy Crew
 
-Second Office is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They have two rooms and use both.
+Decoy Crew is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. What you see first is not what they count on.
 
-| Value | Second Office |
+| Value | Decoy Crew |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -458,11 +458,11 @@ Second Office is an opponent for [[kachinsky-modes|practice]]: a whole battle wi
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Grand Opening
+### The Big Bang
 
-Grand Opening is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. You are invited. Bring friends.
+The Big Bang is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They save everything for one great moment.
 
-| Value | Grand Opening |
+| Value | The Big Bang |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -471,11 +471,11 @@ Grand Opening is an opponent for [[kachinsky-modes|practice]]: a whole battle wi
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Quiet Room
+### Counter Guard
 
-Quiet Room is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. Please keep your voice down.
+Counter Guard is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They let you come to them, then they hit back.
 
-| Value | Quiet Room |
+| Value | Counter Guard |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -484,11 +484,11 @@ Quiet Room is an opponent for [[kachinsky-modes|practice]]: a whole battle with 
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Site Visit
+### Doorstep Gang
 
-Site Visit is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They would just like to see the place.
+Doorstep Gang is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They bet everything on the first minutes.
 
-| Value | Site Visit |
+| Value | Doorstep Gang |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -497,11 +497,11 @@ Site Visit is an opponent for [[kachinsky-modes|practice]]: a whole battle with 
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Head Office
+### Thunder Fleet
 
-Head Office is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. The management will call on you.
+Thunder Fleet is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. Small visits buy time for something big in the air.
 
-| Value | Head Office |
+| Value | Thunder Fleet |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -510,11 +510,11 @@ Head Office is an opponent for [[kachinsky-modes|practice]]: a whole battle with
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Long Weekend
+### Rolling Fortress
 
-Long Weekend is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They take it slowly this time.
+Rolling Fortress is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They fence themselves in, then they roll out slowly.
 
-| Value | Long Weekend |
+| Value | Rolling Fortress |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -523,11 +523,11 @@ Long Weekend is an opponent for [[kachinsky-modes|practice]]: a whole battle wit
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Overtime
+### Final Hour
 
-Overtime is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. Nobody goes home before it is done.
+Final Hour is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They have set a time, and then all of them come.
 
-| Value | Overtime |
+| Value | Final Hour |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -536,11 +536,11 @@ Overtime is an opponent for [[kachinsky-modes|practice]]: a whole battle with st
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Planning Desk
+### Creeping Guns
 
-Planning Desk is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. Everything goes step by step.
+Creeping Guns is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. Quick visitors first, then long guns move closer step by step.
 
-| Value | Planning Desk |
+| Value | Creeping Guns |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -549,11 +549,11 @@ Planning Desk is an opponent for [[kachinsky-modes|practice]]: a whole battle wi
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Coffee Break
+### Three Fronts
 
-Coffee Break is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. One more cup, then another one.
+Three Fronts is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. Watch the small groups, not only the big one.
 
-| Value | Coffee Break |
+| Value | Three Fronts |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -562,11 +562,11 @@ Coffee Break is an opponent for [[kachinsky-modes|practice]]: a whole battle wit
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Back Office
+### Hidden Blade
 
-Back Office is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. Most of the work happens out of sight.
+Hidden Blade is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. Somebody hides near you early. After that they take their time.
 
-| Value | Back Office |
+| Value | Hidden Blade |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -575,11 +575,11 @@ Back Office is an opponent for [[kachinsky-modes|practice]]: a whole battle with
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Lost Property
+### The Campers
 
-Lost Property is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. Something of yours lies with them.
+The Campers is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They settle down before your door and do not leave.
 
-| Value | Lost Property |
+| Value | The Campers |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |
@@ -588,11 +588,11 @@ Lost Property is an opponent for [[kachinsky-modes|practice]]: a whole battle wi
 
 The game does not tell how it fights or what it brings. Its plan is named after the battle.
 
-### Open Day
+### Tightening Net
 
-Open Day is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. Everybody may walk in everywhere.
+Tightening Net is an opponent for [[kachinsky-modes|practice]]: a whole battle with stations and ore, outside of any run. They nibble everywhere and take the field bit by bit.
 
-| Value | Open Day |
+| Value | Tightening Net |
 | --- | --- |
 | Met in | [[kachinsky-modes|Practice]] |
 | Target time | 5 minutes |

@@ -1,7 +1,7 @@
 ---
 id: kachinsky-units
 title: Kachinsky: all units compared
-aliases: [Kachinsky machines, unit strength, balance of the units, Forerunner, Founder, Surveyor, Outfitter, Main station, Station]
+aliases: [Kachinsky machines, unit strength, balance of the units, Stampede, Builder, Marksman, Phalanx, Main station, Station]
 kind: reference
 project: kachinsky
 status: active
@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T11:42Z
+reviewed: 2026-12-28T13:34Z
 ---
 
 ## What it is
@@ -160,11 +160,11 @@ Measured in duels for equal ore, the clearest first.
 | Tripod | mortar, set up before it fires | [[kachinsky-anvil|Pick]], [[kachinsky-spark|Chisel]], [[kachinsky-spark|Squib]], [[kachinsky-spark|Fuse]], [[kachinsky-longview|Dowel]], [[kachinsky-anvil|Thistle]] | [[kachinsky-longview|Coil]], [[kachinsky-anvil|Rampart]], [[kachinsky-longview|Press]], [[kachinsky-spark|Dash]], [[kachinsky-anvil|Trivet]], [[kachinsky-anvil|Millstone]] |
 | Bobbin | slow splash that returns home | [[kachinsky-anvil|Pick]], [[kachinsky-spark|Burr]], [[kachinsky-anvil|Thistle]], [[kachinsky-spark|Chisel]], [[kachinsky-longview|Awl]], [[kachinsky-spark|Fuse]] | [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Plumb]], [[kachinsky-longview|Gantry]], [[kachinsky-anvil|Stamper]], [[kachinsky-anvil|Millstone]], [[kachinsky-anvil|Mallet]] |
 
-### Forerunner
+### Stampede
 
-Forerunner is a [[kachinsky-opponents|boss machine]]: a [[kachinsky-rules|heavy]] ground unit of [[kachinsky-spark|Spark]]. Its role: boss that makes attackers faster. It shoots from up to 3 m away and hits ground and air, with [[kachinsky-rules|splash]]. Every second it [[kachinsky-rules|speeds up]] allies within 9 m by 25 % for 1.5 seconds.
+Stampede is a [[kachinsky-opponents|boss machine]]: a [[kachinsky-rules|heavy]] ground unit of [[kachinsky-spark|Spark]]. Its role: boss that makes attackers faster. It shoots from up to 3 m away and hits ground and air, with [[kachinsky-rules|splash]]. Every second it [[kachinsky-rules|speeds up]] allies within 9 m by 25 % for 1.5 seconds.
 
-| Value | Forerunner |
+| Value | Stampede |
 | --- | --- |
 | Role | boss that makes attackers faster |
 | Company | [[kachinsky-spark|Spark]] |
@@ -198,13 +198,13 @@ Every second it [[kachinsky-rules|speeds up]] allies within 9 m by 25 % for 1.5 
 
 **Who brings it**
 
-These bosses bring it: [[kachinsky-opponents|The Forerunner]]. In the battle it bears their name. No shop and no deck offers it to you.
+These bosses bring it: [[kachinsky-opponents|The Stampede]]. In the battle it bears their name. No shop and no deck offers it to you.
 
-### Founder
+### Builder
 
-Founder is a [[kachinsky-opponents|boss machine]]: a [[kachinsky-rules|heavy]] ground unit of [[kachinsky-anvil|Anvil]]. Its role: boss that speeds up building. It shoots from up to 3 m away and hits ground and air, with [[kachinsky-rules|splash]]. While it lives, the stations of its side work 60 % faster.
+Builder is a [[kachinsky-opponents|boss machine]]: a [[kachinsky-rules|heavy]] ground unit of [[kachinsky-anvil|Anvil]]. Its role: boss that speeds up building. It shoots from up to 3 m away and hits ground and air, with [[kachinsky-rules|splash]]. While it lives, the stations of its side work 60 % faster.
 
-| Value | Founder |
+| Value | Builder |
 | --- | --- |
 | Role | boss that speeds up building |
 | Company | [[kachinsky-anvil|Anvil]] |
@@ -234,13 +234,13 @@ It is slow and has a short reach, so long guns can hit it on the whole way. As l
 
 **Who brings it**
 
-These bosses bring it: [[kachinsky-opponents|The Founder]]. In the battle it bears their name. No shop and no deck offers it to you.
+These bosses bring it: [[kachinsky-opponents|The Builder]]. In the battle it bears their name. No shop and no deck offers it to you.
 
-### Surveyor
+### Marksman
 
-Surveyor is a [[kachinsky-opponents|boss machine]]: a [[kachinsky-rules|heavy]] ground unit of [[kachinsky-longview|Longview]]. Its role: boss that shoots from far away. It shoots from up to 9 m away and hits ground and air, with [[kachinsky-rules|splash]].
+Marksman is a [[kachinsky-opponents|boss machine]]: a [[kachinsky-rules|heavy]] ground unit of [[kachinsky-longview|Longview]]. Its role: boss that shoots from far away. It shoots from up to 9 m away and hits ground and air, with [[kachinsky-rules|splash]].
 
-| Value | Surveyor |
+| Value | Marksman |
 | --- | --- |
 | Role | boss that shoots from far away |
 | Company | [[kachinsky-longview|Longview]] |
@@ -270,13 +270,13 @@ It shoots further than your stations, so do not wait beside them. It has little 
 
 **Who brings it**
 
-These bosses bring it: [[kachinsky-opponents|The Surveyor]]. In the battle it bears their name. No shop and no deck offers it to you.
+These bosses bring it: [[kachinsky-opponents|The Marksman]]. In the battle it bears their name. No shop and no deck offers it to you.
 
-### Outfitter
+### Phalanx
 
-Outfitter is a [[kachinsky-opponents|boss machine]]: a [[kachinsky-rules|heavy]] ground unit of [[kachinsky-anvil|Anvil]]. Its role: boss that shields its army. It shoots from up to 3 m away and hits ground and air, with [[kachinsky-rules|splash]]. Every 2 seconds it [[kachinsky-rules|shields]] allies within 8 m against up to 15 damage for 2.5 seconds.
+Phalanx is a [[kachinsky-opponents|boss machine]]: a [[kachinsky-rules|heavy]] ground unit of [[kachinsky-anvil|Anvil]]. Its role: boss that shields its army. It shoots from up to 3 m away and hits ground and air, with [[kachinsky-rules|splash]]. Every 2 seconds it [[kachinsky-rules|shields]] allies within 8 m against up to 15 damage for 2.5 seconds.
 
-| Value | Outfitter |
+| Value | Phalanx |
 | --- | --- |
 | Role | boss that shields its army |
 | Company | [[kachinsky-anvil|Anvil]] |
@@ -310,7 +310,7 @@ Every 2 seconds it [[kachinsky-rules|shields]] allies within 8 m against up to 1
 
 **Who brings it**
 
-These bosses bring it: [[kachinsky-opponents|The Quartermaster]]. In the battle it bears their name. No shop and no deck offers it to you.
+These bosses bring it: [[kachinsky-opponents|The Phalanx]]. In the battle it bears their name. No shop and no deck offers it to you.
 
 ### Main station
 

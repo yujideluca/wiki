@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T11:42Z
+reviewed: 2026-12-28T13:34Z
 ---
 
 ## What it is
@@ -37,7 +37,7 @@ You can start a [[kachinsky-modes|run]] with this company. The first cards are B
 
 **Its opponents**
 
-In a run you may meet [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|Kite Club]], [[kachinsky-opponents|Scrap Hive]], [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Forerunner]].
+In a run you may meet [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|Kite Club]], [[kachinsky-opponents|Scrap Hive]], [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Stampede]].
 
 **Its units**
 
@@ -113,7 +113,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-You start every run of Spark with it. In a run these opponents may bring it: [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|Scrap Hive]], [[kachinsky-opponents|The Forerunner]].
+You start every run of Spark with it. In a run these opponents may bring it: [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|Scrap Hive]], [[kachinsky-opponents|The Stampede]].
 
 **All duels**
 
@@ -183,7 +183,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Forerunner]].
+In a run these opponents may bring it: [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Stampede]].
 
 **All duels**
 
@@ -248,7 +248,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-You start every run of Spark with it. In a run these opponents may bring it: [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|Kite Club]], [[kachinsky-opponents|Scrap Hive]], [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Forerunner]].
+You start every run of Spark with it. In a run these opponents may bring it: [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|Kite Club]], [[kachinsky-opponents|Scrap Hive]], [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Stampede]].
 
 **All duels**
 
@@ -312,7 +312,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Kite Club]], [[kachinsky-opponents|The Forerunner]].
+In a run these opponents may bring it: [[kachinsky-opponents|Kite Club]], [[kachinsky-opponents|The Stampede]].
 
 **All duels**
 
@@ -448,7 +448,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|Scrap Hive]], [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Forerunner]].
+In a run these opponents may bring it: [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|Scrap Hive]], [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Stampede]].
 
 **All duels**
 
@@ -518,7 +518,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Scrap Hive]], [[kachinsky-opponents|The Forerunner]].
+In a run these opponents may bring it: [[kachinsky-opponents|Scrap Hive]], [[kachinsky-opponents|The Stampede]].
 
 **All duels**
 
@@ -589,7 +589,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|The Forerunner]].
+In a run these opponents may bring it: [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|The Stampede]].
 
 **All duels**
 
@@ -839,7 +839,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|The Forerunner]].
+In a run these opponents may bring it: [[kachinsky-opponents|The Stampede]].
 
 **All duels**
 
@@ -975,7 +975,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Scrap Hive]], [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Forerunner]].
+In a run these opponents may bring it: [[kachinsky-opponents|Scrap Hive]], [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Stampede]].
 
 **All duels**
 
@@ -1046,7 +1046,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|The Forerunner]].
+In a run these opponents may bring it: [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|The Stampede]].
 
 **All duels**
 
@@ -1111,7 +1111,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Forerunner]].
+In a run these opponents may bring it: [[kachinsky-opponents|Rust Patrol]], [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Stampede]].
 
 **All duels**
 
@@ -1319,7 +1319,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Forerunner]].
+In a run these opponents may bring it: [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Stampede]].
 
 **All duels**
 
@@ -1390,7 +1390,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Forerunner]].
+In a run these opponents may bring it: [[kachinsky-opponents|Ember Runners]], [[kachinsky-opponents|The Stampede]].
 
 **All duels**
 

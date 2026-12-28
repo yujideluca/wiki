@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T11:42Z
+reviewed: 2026-12-28T13:34Z
 ---
 
 ## What it is
@@ -34,7 +34,7 @@ Stations are your buildings. You begin with one [[kachinsky-units|main station]]
 
 **How to build one**
 
-The command New station (B) takes the free place under the mouse, or else the nearest free one without enemies. It costs 180 ore. It is refused while enemy ground units stand close to the place.
+Send a unit to a free place first: you can only build where you see the ground at this moment. Then use the command New station (B) and click on the place with the left button, on the field or on the minimap. Rings show the free places: a bright one is in sight, a red one is not. The game never chooses a place for you. A station costs 180 ore, and it is refused while enemy ground units stand close. The unit may leave as soon as the building site stands. Your opponents have to look first too, so a unit of theirs at a free place tells you what comes next.
 
 **How to use it well**
 
@@ -250,7 +250,7 @@ Healing gives hurt units their health back, never more than they had. Some machi
 
 **How to use it well**
 
-Healing is worth most on large machines that live long: a small one is dead before it helps. Keep healers behind the front. On an attack-move they stay behind the army by themselves. A right click on a hurt unit sends a healer to it.
+Healing is worth most on large machines that live long: a small one is dead before it helps. Keep healers behind the front. On an attack-move they stay behind the army by themselves; sent alone, they [[kachinsky-controls|stop at your own units]] on the way. A right click on a hurt unit sends a healer to it.
 
 **Against healers**
 

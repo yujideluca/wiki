@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T11:42Z
+reviewed: 2026-12-28T13:34Z
 ---
 
 ## What it is
@@ -37,7 +37,7 @@ No [[kachinsky-modes|run]] starts with this company, but the [[kachinsky-modes|s
 
 **Its opponents**
 
-In a run you may meet [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Founder]], [[kachinsky-opponents|The Quartermaster]].
+In a run you may meet [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Builder]], [[kachinsky-opponents|The Phalanx]].
 
 **Its units**
 
@@ -118,7 +118,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Founder]], [[kachinsky-opponents|The Quartermaster]].
+In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Builder]], [[kachinsky-opponents|The Phalanx]].
 
 **All duels**
 
@@ -185,7 +185,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|The Founder]].
+In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|The Builder]].
 
 **All duels**
 
@@ -251,7 +251,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|The Founder]].
+In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|The Builder]].
 
 **All duels**
 
@@ -314,7 +314,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|The Founder]].
+In a run these opponents may bring it: [[kachinsky-opponents|The Builder]].
 
 **All duels**
 
@@ -389,7 +389,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Founder]], [[kachinsky-opponents|The Quartermaster]].
+In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Builder]], [[kachinsky-opponents|The Phalanx]].
 
 **All duels**
 
@@ -526,7 +526,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Quartermaster]].
+In a run these opponents may bring it: [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Phalanx]].
 
 **All duels**
 
@@ -596,7 +596,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Founder]], [[kachinsky-opponents|The Quartermaster]].
+In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Builder]], [[kachinsky-opponents|The Phalanx]].
 
 **All duels**
 
@@ -660,7 +660,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|The Founder]].
+In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|The Builder]].
 
 **All duels**
 
@@ -726,7 +726,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Quartermaster]].
+In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Phalanx]].
 
 **All duels**
 
@@ -792,7 +792,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Founder]], [[kachinsky-opponents|The Quartermaster]].
+In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Builder]], [[kachinsky-opponents|The Phalanx]].
 
 **All duels**
 
@@ -861,7 +861,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|The Quartermaster]].
+In a run these opponents may bring it: [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|The Phalanx]].
 
 **All duels**
 
@@ -991,7 +991,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Founder]], [[kachinsky-opponents|The Quartermaster]].
+In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Builder]], [[kachinsky-opponents|The Phalanx]].
 
 **All duels**
 
@@ -1057,7 +1057,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Founder]].
+In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Builder]].
 
 **All duels**
 
@@ -1124,7 +1124,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Quartermaster]].
+In a run these opponents may bring it: [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Phalanx]].
 
 **All duels**
 
@@ -1195,7 +1195,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|The Founder]].
+In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|The Builder]].
 
 **All duels**
 
@@ -1266,7 +1266,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|The Founder]].
+In a run these opponents may bring it: [[kachinsky-opponents|Gate Wardens]], [[kachinsky-opponents|The Builder]].
 
 **All duels**
 
@@ -1331,7 +1331,7 @@ The Hull upgrade makes a unit take less damage. Here it is shown as the health t
 
 **Who brings it**
 
-In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Quartermaster]].
+In a run these opponents may bring it: [[kachinsky-opponents|Toll Crew]], [[kachinsky-opponents|Iron Haulers]], [[kachinsky-opponents|The Phalanx]].
 
 **All duels**
 
