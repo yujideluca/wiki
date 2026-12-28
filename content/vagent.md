@@ -8,8 +8,8 @@ status: active
 location: home:.local/share/wineprefixes/vagent
 fed_by: []
 feeds: []
-sources: [home:.local/share/applications/vagent-valid.desktop]
-reviewed: 2026-12-28T19:50Z
+sources: [home:.local/share/applications/vagent-valid.desktop, home:.local/bin/vagent-valid]
+reviewed: 2026-12-28T19:56Z
 ---
 
 ## What it is
@@ -27,7 +27,7 @@ web -calls-> v
 ### Containers
 person g: Giovanni | [[giovanni]]
 external web: Valid web page
-container l: Menu launcher — the file vagent-valid.desktop
+container l: Menu launcher — the file vagent-valid.desktop, runs a start script
 container a: vagent.exe — the agent, listens on port 22501
 store p: Wine prefix — the separate Windows folder tree of this program
 
@@ -40,10 +40,11 @@ web -connects to-> a
 It listens on port 22501 (a port is a numbered door for network connections) and speaks HTTPS (Hypertext Transfer Protocol Secure, encrypted web traffic) and WebSocket (a connection that stays open so both sides can send messages). The program comes with libraries for fingerprint readers.
 
 What was verified:
-- a real start through the menu launcher, and the port listening;
+- on 2026-12-28, a start of the menu entry with `kioclient exec` (a command of the KDE desktop that opens an entry), followed by a real `getVersion` request over the WebSocket;
 - a certificate issuance: the agent's log shows key generation (creating the certificate's secret key), signing and binding (attaching the issued certificate to that key), Valid sent the issuance confirmation, and a password-protected `.pfx` file (a file that holds a certificate together with its key) was written to `~/Desktop`.
 
 What is not proven:
+- a start from KRunner (the search and launch bar of the KDE desktop) and how the notification looks; neither was observed;
 - that fingerprint readers or a USB token (a plug-in device that holds a certificate) work under Wine; both remain untested.
 
 The Chrome browser needs two settings, otherwise Valid's page says that the WebSocket component is not installed:
@@ -51,7 +52,12 @@ The Chrome browser needs two settings, otherwise Valid's page says that the WebS
 - the certificate of `https://127.0.0.1:22501` (the agent's address on the laptop itself) accepted.
 
 ## How it does it
-It has its own Wine prefix (a folder that acts as a separate Windows installation, so this program does not share settings with other Windows programs): `~/.local/share/wineprefixes/vagent`, where `~` is Giovanni's home folder. The menu launcher `~/.local/share/applications/vagent-valid.desktop` starts `vagent.exe` inside that prefix. The launcher needs two settings, both pointing to the program folder, or `vagent.exe` does not find `vcrypto.exe` (another program file of VAgent): the line `Path=` (the folder the program starts in) and `WINEPATH` (the folders where Wine looks for programs). It does not start by itself on Linux: there is no autostart entry.
+It has its own Wine prefix (a folder that acts as a separate Windows installation, so this program does not share settings with other Windows programs): `~/.local/share/wineprefixes/vagent`, where `~` is Giovanni's home folder. The menu launcher `~/.local/share/applications/vagent-valid.desktop` runs only the script `~/.local/bin/vagent-valid`. The script:
+- sets `WINEPREFIX` (which prefix Wine uses), `WINEPATH` (the folders where Wine looks for programs) and the working folder, so that `vagent.exe` finds `vcrypto.exe` (another program file of VAgent);
+- if the agent is already running, shows a desktop notification saying so and does not start a second copy (a second copy exits because port 22501 is taken);
+- otherwise starts `vagent.exe` and shows a notification when it has started.
+
+It does not start by itself on Linux: there is no autostart entry.
 
 The port accepts connections on all network interfaces, not only from the laptop itself. The laptop's firewall, `ufw` (the program that blocks unwanted incoming connections), is active.
 
