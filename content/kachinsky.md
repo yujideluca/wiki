@@ -9,7 +9,7 @@ location: Kachinsky:
 fed_by: [project-template, rts-deckbuilder-protocol]
 feeds: []
 sources: [Kachinsky:data, Kachinsky:docs, Kachinsky:generated, Kachinsky:run, Kachinsky:scenes, Kachinsky:sim, Kachinsky:tests, Kachinsky:themes, Kachinsky:tools, Kachinsky:ui, Kachinsky:view, Kachinsky:.github/workflows/clean-linux.yml, Kachinsky:.github/workflows/quality-gate.yml, Kachinsky:.gitignore, Kachinsky:CLAUDE.md, Kachinsky:DESIGN.md, Kachinsky:IDEA.md, Kachinsky:README.md, Kachinsky:export_presets.cfg, Kachinsky:pipeline-check.toml, Kachinsky:pipeline-check.version, Kachinsky:project.godot]
-reviewed: 2026-12-28T10:35Z
+reviewed: 2026-12-28T11:18Z
 ---
 
 ## What it is
@@ -84,7 +84,7 @@ Debt policy and monthly review as in the template (`docs/MAINTENANCE.md`).
 
 ## What it does
 ### Everything about the game, page by page
-These pages hold all that one has to know to play and to judge the game. A script makes them from the game itself, so their numbers are those of the game.
+These pages hold all that one has to know to play and to judge the game. The script `tools/wiki_export.sh` makes them from the wiki in the game (`tools/wiki_book.gd` says which part goes to which page), so their numbers are those of the game. It runs again after every change of the game, and a test of the game fails when one of its wiki pages has no place here (requirement KA-217).
 
 - [[kachinsky-units]]: how strong each of the 59 machines is, all in one table, who beats whom, the machines of the bosses and the stations
 - [[kachinsky-spark]], [[kachinsky-anvil]] and [[kachinsky-longview]]: every machine of the three companies in detail
