@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T21:49Z
+reviewed: 2026-12-29T14:43Z
 ---
 
 ## What it is
@@ -70,7 +70,7 @@ Hold position (H) keeps units exactly where they are, they only hit what is in r
 
 **When they are shot**
 
-A unit without an order that is hit from far away goes for the attacker, and those within 5 m help. After that they come back. Units on hold stay.
+A unit without an order that is hit from far away goes for the attacker, and those within 5 m help. After that they come back. They do not walk a long way round a [[kachinsky-fields|wall]] or a [[kachinsky-fields|chasm]] to get at somebody they only see across it; your own order still leads all the way. Units on hold stay.
 
 **How to use it well**
 
@@ -162,7 +162,7 @@ Pause when two things happen at once, give your orders and go on. Pausing costs 
 
 ### The display
 
-The display is everything that lies over the field: minimap, selection, cards, [[kachinsky-rules|ore]], stations and clock. The minimap shows the field, your units and the enemies you see. A click looks there, the order button (Right click) sends the selected units. The clock shows the battle time and the target time, or how the battle ends when it has none. A card shows its key and its price.
+The display is everything that lies over the field: minimap, selection, cards, [[kachinsky-rules|ore]], stations and clock. The minimap shows the field in its own shape, your units and the enemies you see. [[kachinsky-fields|Rich sites]] have a ring of their own there, and the list of stations says which of yours earns double. A click looks there, the order button (Right click) sends the selected units. The clock shows the battle time and the target time, or how the battle ends when it has none. A card shows its key and its price.
 
 **Reports**
 
@@ -369,7 +369,7 @@ Learn few at first: the first cards, attack-move (A), the whole army (F2) and a 
 
 ### This wiki
 
-This part is about the wiki inside the game, not about the one you are reading. The one you are reading is made from it. The wiki explains everything in the game: units, opponents, rules and keys. All numbers are read from the game itself when you open it, so they are never old. The pages are linked, a click on a marked word leads on. It opens with the button Wiki in every main menu: the title, Practice, Training, the menu of a battle, before and after a battle, and the shop. It has its own key too (F12). The search finds names, other words for them and words in the text.
+This part is about the wiki inside the game, not about the one you are reading. The one you are reading is made from it. The wiki explains everything in the game: units, opponents, rules and keys. All numbers are read from the game itself when you open it, so they are never old. The pages are linked, a click on a marked word leads on. It opens with the button Wiki in every main menu: the title, Practice, Training, the menu of a battle, before and after a battle, and the shop. It has its own key too (F12). The search finds names, other words for them and words in the text, also the names that machines had before.
 
 **How to use it well**
 

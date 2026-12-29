@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T21:49Z
+reviewed: 2026-12-29T14:43Z
 ---
 
 ## What it is
@@ -32,6 +32,10 @@ Do not look for the perfect deck at once. Buy an answer to what beat you or hurt
 
 Build units with the card keys (Q), keep them near your station, win the first fight there and then attack with all of them (F2).
 
+**The fields**
+
+Each battle has its field: the first is on [[kachinsky-fields|Hollow]] or [[kachinsky-fields|Yard]], and every later one on a larger field than the one before. The draw belongs to the run, so it does not change when you leave and come back.
+
 ### Days and battles
 
 A run has 2 days. Each has a first battle against a small opponent and then one against a [[kachinsky-opponents|boss]]. The place in the run says how strong the opponent is, its character says how it fights. Later ones have more cards, larger attacks and more stations.
@@ -43,6 +47,10 @@ Their income is a part of yours: below a hundred per cent they earn less than yo
 **How to use it well**
 
 On the first day one station is enough for every card. From the second day on, the [[kachinsky-rules|racks]] count, so put your deck in order before.
+
+**The field**
+
+The battles go from the small [[kachinsky-fields|fields]] to the large ones. On a large field the way to the enemy is long, so send new units on their way early.
 
 **The battles on Normal**
 
@@ -119,7 +127,7 @@ A boost is worth most on the card you build most often. It does not help a card 
 
 ### Retry
 
-One lost battle in each run may be played again. You fight again at once with the same deck and your coins stay; there is no shop in between. A small opponent is the same one with the same cards. A boss never comes twice in a run, so another boss waits for you. The next defeat, at any place, ends the run.
+One lost battle in each run may be played again. You fight again at once with the same deck and your coins stay; there is no shop in between. A small opponent is the same one with the same cards on the same field. A boss never comes twice in a run, so another boss waits for you, perhaps on another field. The next defeat, at any place, ends the run.
 
 **How to use it well**
 
@@ -137,16 +145,16 @@ Opening more units makes you no stronger, it gives the shop more to choose from.
 
 | Finished runs | Units |
 | --- | --- |
-| 0 | [[kachinsky-longview|Awl]], [[kachinsky-anvil|Bolt]], [[kachinsky-anvil|Brick]], [[kachinsky-spark|Burr]], [[kachinsky-spark|Chisel]], [[kachinsky-spark|Cinder]], [[kachinsky-spark|Dash]], [[kachinsky-longview|Dowel]], [[kachinsky-spark|Fuse]], [[kachinsky-anvil|Girder]], [[kachinsky-anvil|Mallet]], [[kachinsky-longview|Mast]], [[kachinsky-spark|Nail]], [[kachinsky-longview|Pelter]], [[kachinsky-spark|Piston]], [[kachinsky-longview|Resin]], [[kachinsky-anvil|Slab]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Thistle]], [[kachinsky-anvil|Trivet]], [[kachinsky-longview|Auger]], [[kachinsky-spark|Bellows]], [[kachinsky-longview|Bobbin]], [[kachinsky-anvil|Bumper]] |
-| 1 | [[kachinsky-spark|Clamp]], [[kachinsky-anvil|Derrick]], [[kachinsky-anvil|Flail]], [[kachinsky-spark|Flit]] |
-| 2 | [[kachinsky-spark|Grinder]], [[kachinsky-spark|Lancet]], [[kachinsky-longview|Lobber]], [[kachinsky-longview|Patch]] |
-| 3 | [[kachinsky-anvil|Pick]], [[kachinsky-longview|Press]], [[kachinsky-anvil|Rake]], [[kachinsky-anvil|Rampart]] |
-| 4 | [[kachinsky-spark|Shears]], [[kachinsky-spark|Sickle]], [[kachinsky-longview|Sieve]], [[kachinsky-anvil|Sledge]] |
-| 5 | [[kachinsky-longview|Solder]], [[kachinsky-longview|Squall]], [[kachinsky-spark|Squib]], [[kachinsky-spark|Tether]] |
-| 6 | [[kachinsky-longview|Tripod]], [[kachinsky-spark|Vane]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Caisson]] |
-| 7 | [[kachinsky-anvil|Canopy]], [[kachinsky-longview|Coil]], [[kachinsky-longview|Dynamo]], [[kachinsky-longview|Gantry]] |
-| 8 | [[kachinsky-spark|Kettle]], [[kachinsky-anvil|Mainspring]], [[kachinsky-anvil|Millstone]], [[kachinsky-longview|Plumb]] |
-| 9 | [[kachinsky-longview|Sail]], [[kachinsky-anvil|Stamper]], [[kachinsky-spark|Vault]] |
+| 0 | [[kachinsky-longview|Skewer]], [[kachinsky-anvil|Carbine]], [[kachinsky-anvil|Brick]], [[kachinsky-spark|Burr]], [[kachinsky-spark|Chisel]], [[kachinsky-spark|Pogo]], [[kachinsky-spark|Dash]], [[kachinsky-longview|Dodger]], [[kachinsky-spark|Fuse]], [[kachinsky-anvil|Bulkhead]], [[kachinsky-anvil|Mallet]], [[kachinsky-longview|Beacon]], [[kachinsky-spark|Nail]], [[kachinsky-longview|Pelter]], [[kachinsky-spark|Piston]], [[kachinsky-longview|Resin]], [[kachinsky-anvil|Slab]], [[kachinsky-spark|Riveter]], [[kachinsky-anvil|Fowler]], [[kachinsky-anvil|Stakegun]], [[kachinsky-longview|Piercer]], [[kachinsky-spark|Bellows]], [[kachinsky-longview|Reeler]], [[kachinsky-anvil|Shover]] |
+| 1 | [[kachinsky-spark|Clamp]], [[kachinsky-anvil|Skywall]], [[kachinsky-anvil|Morningstar]], [[kachinsky-spark|Skimmer]] |
+| 2 | [[kachinsky-spark|Sprayer]], [[kachinsky-spark|Lancet]], [[kachinsky-longview|Catapult]], [[kachinsky-longview|Patch]] |
+| 3 | [[kachinsky-anvil|Pickaxe]], [[kachinsky-longview|Howitzer]], [[kachinsky-anvil|Blunderbuss]], [[kachinsky-anvil|Pillbox]] |
+| 4 | [[kachinsky-spark|Shears]], [[kachinsky-spark|Sickle]], [[kachinsky-longview|Hailstorm]], [[kachinsky-anvil|Splitter]] |
+| 5 | [[kachinsky-longview|Solder]], [[kachinsky-longview|Squall]], [[kachinsky-spark|Keg]], [[kachinsky-spark|Tether]] |
+| 6 | [[kachinsky-longview|Tripod]], [[kachinsky-spark|Swatter]], [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Gunship]] |
+| 7 | [[kachinsky-anvil|Canopy]], [[kachinsky-longview|Coil]], [[kachinsky-longview|Dynamo]], [[kachinsky-longview|Longarm]] |
+| 8 | [[kachinsky-spark|Bomber]], [[kachinsky-anvil|Flagship]], [[kachinsky-anvil|Millstone]], [[kachinsky-longview|Sniper]] |
+| 9 | [[kachinsky-longview|Farshot]], [[kachinsky-anvil|Barrage]], [[kachinsky-spark|Vault]] |
 
 ### Practice
 
@@ -162,13 +170,13 @@ A run can begin with [[kachinsky-longview|Longview]] or [[kachinsky-spark|Spark]
 
 | Deck | Cards |
 | --- | --- |
-| [[kachinsky-longview|Longview]] | [[kachinsky-longview|Pelter]], [[kachinsky-longview|Awl]], [[kachinsky-longview|Patch]] |
-| [[kachinsky-anvil|Anvil]] | [[kachinsky-anvil|Slab]], [[kachinsky-anvil|Rake]], [[kachinsky-anvil|Thistle]] |
-| [[kachinsky-spark|Spark]] | [[kachinsky-spark|Burr]], [[kachinsky-spark|Grinder]], [[kachinsky-spark|Flit]] |
+| [[kachinsky-longview|Longview]] | [[kachinsky-longview|Pelter]], [[kachinsky-longview|Skewer]], [[kachinsky-longview|Patch]] |
+| [[kachinsky-anvil|Anvil]] | [[kachinsky-anvil|Slab]], [[kachinsky-anvil|Blunderbuss]], [[kachinsky-anvil|Fowler]] |
+| [[kachinsky-spark|Spark]] | [[kachinsky-spark|Burr]], [[kachinsky-spark|Sprayer]], [[kachinsky-spark|Skimmer]] |
 
 ### Training
 
-Training is a battle in which you choose everything: the opponent, the day, the [[kachinsky-difficulty|level]], the field and your deck. Every opponent of the game is there, also bosses you have not met. Or you choose no opponent and try your units in peace. The tools work in every training. Nothing of it is kept: no coins, no new units.
+Training is a battle in which you choose everything: the opponent, the day, the [[kachinsky-difficulty|level]], the field and your deck. The fields stand side by side, each with a small picture, and below them a sentence says what the chosen one is like. Every opponent of the game is there, also bosses you have not met. Or you choose no opponent and try your units in peace. The tools work in every training. Nothing of it is kept: no coins, no new units.
 
 **The choices**
 
@@ -184,7 +192,7 @@ Lost to somebody in a run? Choose the same opponent in the training and try anot
 
 ### All units
 
-All units puts one figure of every machine on the field, yours on one side and the same for the enemy. The enemies stand still until you wake them. With the tools you bring out new units of both sides, up to 120 figures each. Nothing is hidden. It has no end and no time limit. The training tools are open at the start; in a small window, where they would hide units, only their bar is there, and its key (N) opens them.
+All units puts one figure of every machine on the field, yours on one side and the same for the enemy. The enemies stand still until you wake them. With the tools you bring out new units of both sides, up to 120 figures each. Nothing is hidden. It has open practice ground of its own, not one of the [[kachinsky-fields|fields]] of the game. It has no end and no time limit. The training tools are open at the start; in a small window, where they would hide units, only their bar is there, and its key (N) opens them.
 
 **How to use it well**
 
@@ -192,7 +200,7 @@ Clear both sides, place a squad of yours and a squad of theirs, and let the enem
 
 ### Stutter-step practice
 
-A small battle that trains the [[kachinsky-rules|stutter-step]]. You lead a few machines with reach against others that have to come close. It ends when one side has no unit left. Nobody builds on the other side.
+A small battle that trains the [[kachinsky-rules|stutter-step]]. You lead a few machines with reach against others that have to come close. It ends when one side has no unit left. Nobody builds on the other side. It is played on open practice ground of its own, not on one of the [[kachinsky-fields|fields]] of the game.
 
 **How to use it well**
 
@@ -200,7 +208,7 @@ Shoot, step back, shoot. The result counts your clean steps and the longest chai
 
 ### Skirmish
 
-A small mixed fight in the middle of the field. Both sides begin with a handful of different machines. It ends when one side has no unit left. Nobody builds on the other side.
+A small mixed fight in the middle of the ground. Both sides begin with a handful of different machines. It ends when one side has no unit left. Nobody builds on the other side. It is played on open practice ground of its own, not on one of the [[kachinsky-fields|fields]] of the game.
 
 **How to use it well**
 
@@ -244,7 +252,7 @@ You can choose the colours of your army in the title menu. They count in every r
 
 **How to use it well**
 
-Colours change no rule, take what you can see best. The sides also differ in shape: the ring under each enemy has studs.
+Colours change no rule, take what you can see best. The sides also differ in shape: the ring under each enemy has studs. In battle every machine also has a rim in the colour of its side, see [[kachinsky-rules|telling machines apart]].
 
 ## How it does it
 Nobody types this page. The script `tools/wiki_export.sh` of the game makes it from the wiki in the game, which reads every number from the data and the rules themselves. After a change of the game the script runs again. Corrections belong into the game (`data/wiki.json` for texts, `data/units.json` for values), not here.

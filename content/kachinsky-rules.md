@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T21:49Z
+reviewed: 2026-12-29T14:43Z
 ---
 
 ## What it is
@@ -18,7 +18,7 @@ reviewed: 2026-12-28T21:49Z
 ## What it does
 ### Ore
 
-Ore is the money of a battle. You pay with it for units, upgrades and further stations. It flows by itself, you give no order for it. Your main station brings 6.6 per second, each finished further station 3.3 more. 50 % of that comes from the robots of the station, as long as they live. Both sides begin with 180.
+Ore is the money of a battle. You pay with it for units, upgrades and further stations. It flows by itself, you give no order for it. Your main station brings 6.6 per second, each finished further station 3.3 more. 50 % of that comes from the robots of the station, as long as they live. Both sides begin with 180. A further station on a [[kachinsky-fields|rich site]] earns double.
 
 **How to use it well**
 
@@ -44,9 +44,13 @@ A second station pays for itself after a while, opens more cards and counts at t
 
 Stations are neither light nor heavy: extra damage against heavy machines does not count against them. Units shoot at other units first and at stations only after them. Healers cannot mend a station.
 
+**Rich sites**
+
+Some fields have [[kachinsky-fields|rich sites]], marked with a ring. A station there earns double, but the place is always more exposed than the safe one behind your main station.
+
 ### Robots
 
-Every finished station has 20 small robots. They dig ore in four glowing blocks beside it, on the side away from the enemy. The robots of a station bring 50 % of its ore, each the same part. Each has 24 health. A destroyed robot is back after 10 seconds, free of charge, however many are gone. When the station falls, its robots go with it. A building site has none yet: they come at the moment it is finished.
+Every finished station has 20 small robots. They dig ore in four glowing blocks beside it, on the side away from the enemy, or as near to that side as walls and drops allow. The robots of a station bring 50 % of its ore, each the same part. Each has 24 health. A destroyed robot is back after 10 seconds, free of charge, however many are gone. When the station falls, its robots go with it. A building site has none yet: they come at the moment it is finished.
 
 **How to use it well**
 
@@ -190,7 +194,7 @@ This is the damage of one hit divided by the time of the whole beat. The pages a
 
 **Whom it hits**
 
-Without an order a unit takes the nearest enemy it can hit. Units come first, stations after them. If the target runs too far away before the hit, the hit misses.
+Without an order a unit takes the nearest enemy it can hit. Units come first, stations after them. It does not set off after an enemy that it only sees across a [[kachinsky-fields|wall]] or a [[kachinsky-fields|chasm]], out of its reach and a long walk away. If the target runs too far away before the hit, the hit misses.
 
 **How to use it well**
 
@@ -220,9 +224,9 @@ Reach is the distance from which a unit can hit, measured from edge to edge. Uni
 
 Put short reach in front and long reach behind it. Against long guns do not stand still: run in, most of them fire slowly. A unit at a station has its gun beside it, which reaches 7 m.
 
-**Walls**
+**Walls and chasms**
 
-Walls stop walking, but not shots. A long gun behind a [[kachinsky-fields|wall]] is hard to catch.
+Walls and [[kachinsky-fields|chasms]] stop walking, but not shots. A long gun behind a [[kachinsky-fields|wall]] or across a drop is hard to catch.
 
 ### Light
 
@@ -242,7 +246,7 @@ Heavy machines belong in front. Before you build them, look whether the enemy ha
 
 ### Flying units
 
-Flyers move above the field. Only units that can hit the air can touch them. They cross [[kachinsky-fields|walls]], the void beside the floor and stations and take the straight way. Many ground units cannot hit them at all, and some guns do far more damage to flyers than to others.
+Flyers move above the field. Only units that can hit the air can touch them. They cross [[kachinsky-fields|walls]], [[kachinsky-fields|chasms]], the void beside the floor and stations and take the straight way. Many ground units cannot hit them at all, and some guns do far more damage to flyers than to others.
 
 **Defence**
 
@@ -278,7 +282,7 @@ The rank of the healer, the Power upgrade and units that strengthen it.
 
 ### Set up, dig in, blow up
 
-Three kinds of machines follow a rule of their own: one has to be set up, one digs in for good, one blows itself up. All do it by themselves, and at once when you press their key. [[kachinsky-longview|Tripod]] has to be set up after every walk before it shoots; it begins when it stops. Its key (V) fixes it in place: then it stays there whatever you order, until you press again. [[kachinsky-anvil|Trivet]] and [[kachinsky-anvil|Rampart]] are built like every card, walk to their place at most 10 m from a station of yours and dig in there: when they stop, or as soon as an enemy is in reach. Their key (V) makes them do it at once where they stand, if a station is near enough. Then they never move again, and nothing pushes them away. [[kachinsky-spark|Squib]] is gone with its first hit, which hurts all around the target. Its key (V) blows it up where it is.
+Three kinds of machines follow a rule of their own: one has to be set up, one digs in for good, one blows itself up. All do it by themselves, and at once when you press their key. [[kachinsky-longview|Tripod]] has to be set up after every walk before it shoots; it begins when it stops. Its key (V) fixes it in place: then it stays there whatever you order, until you press again. [[kachinsky-anvil|Stakegun]] and [[kachinsky-anvil|Pillbox]] are built like every card, walk to their place at most 10 m from a station of yours and dig in there: when they stop, or as soon as an enemy is in reach. Their key (V) makes them do it at once where they stand, if a station is near enough. Then they never move again, and nothing pushes them away. [[kachinsky-spark|Keg]] is gone with its first hit, which hurts all around the target. Its key (V) blows it up where it is.
 
 **How to choose the place**
 
@@ -370,7 +374,7 @@ Stun what is dangerous and slow: a big gun loses a large hit by it. Stun the fro
 
 ### Pushing
 
-A push moves an enemy a short way back, straight away from the one who pushes. An ordinary attack moves nobody, however many attack; only units whose text says so push. A push never puts a unit into a wall or off the floor, and stations cannot be pushed.
+A push moves an enemy a short way back, straight away from the one who pushes. An ordinary attack moves nobody, however many attack; only units whose text says so push. A push never puts a unit into a wall, off the floor or across a [[kachinsky-fields|chasm]], and stations cannot be pushed.
 
 **How to use it well**
 
@@ -386,7 +390,7 @@ Start it when the unit has a target in reach, not on the way there. It helps mos
 
 ### Jumps
 
-Some units can be at another place in one moment: a short jump towards the mouse, or back home to a station. A short jump may lead over a [[kachinsky-fields|wall]] or past enemies, never into a wall, off the floor or into a station. After it the unit goes on with its order. A jump home ends all its orders, and enemies stop chasing it.
+Some units can be at another place in one moment: a short jump towards the mouse, or back home to a station. A short jump may lead over a [[kachinsky-fields|wall]], over a [[kachinsky-fields|chasm]] or past enemies, never into a wall, off the floor or into a station. After it the unit goes on with its order. A jump home ends all its orders, and enemies stop chasing it.
 
 **How to use it well**
 
@@ -395,6 +399,18 @@ Jump out of a splash or away from fighters, and jump at long guns. A unit that g
 **Where home is**
 
 The main station, after its fall the nearest station you still have.
+
+### Telling machines apart
+
+The shape of a machine tells whose company it is and what it does, without reading its name. [[kachinsky-spark|Spark]] machines are lean living giants of electricity with long thin limbs, narrow waists and blades of light. [[kachinsky-anvil|Anvil]] machines are broad, upright mass-produced war machines with square shoulders and plug-in weapons. [[kachinsky-longview|Longview]] machines are duel robots clipped together on a thin frame, with big helmets, heavy forearms and a clean ring or arc of light. The bosses are huge machines of the same companies.
+
+**What it does**
+
+A close fighter carries a solid tool and no barrel. A gun has an open mouth, and one that hits flyers points clearly upwards. A healer of ground units holds two arms open with pads. A machine with a command of its own carries the same small sign, and one that can go home a hoop, on Anvil a small square frame low on its back.
+
+**In a fight**
+
+Each machine has a rim in the colour of its side and a large patch of it on top. In a crowd machines are drawn a little smaller, with shorter health bars, so that they can still be counted. A hit tints a machine for a moment.
 
 ## How it does it
 Nobody types this page. The script `tools/wiki_export.sh` of the game makes it from the wiki in the game, which reads every number from the data and the rules themselves. After a change of the game the script runs again. Corrections belong into the game (`data/wiki.json` for texts, `data/units.json` for values), not here.

@@ -1,7 +1,7 @@
 ---
 id: kachinsky-longview
 title: Kachinsky: machines of Longview
-aliases: [Longview, Pelter, Awl, Patch, Lobber, Dowel, Plumb, Resin, Solder, Mast, Sieve, Auger, Dynamo, Coil, Sail, Press, Gantry, Squall, Tripod, Bobbin]
+aliases: [Longview, Pelter, Skewer, Patch, Catapult, Dodger, Sniper, Resin, Solder, Beacon, Hailstorm, Piercer, Dynamo, Coil, Farshot, Howitzer, Longarm, Squall, Tripod, Reeler]
 kind: reference
 project: kachinsky
 status: active
@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T21:49Z
+reviewed: 2026-12-29T14:43Z
 ---
 
 ## What it is
@@ -31,9 +31,13 @@ Longview is the company of long guns and helpers. It hits first, from far away. 
 
 Keep your distance: something tough in front, guns behind, a healer between them. Step back while the guns reload, see [[kachinsky-rules|stutter-step]]. Fast fighters that get among your guns are the greatest danger, so slow or stun them.
 
+**How to know them**
+
+Thin frames with big helmets, heavy forearms that are the weapon, and a ring or arc of light, see [[kachinsky-rules|telling machines apart]].
+
 **A run with it**
 
-You can start a [[kachinsky-modes|run]] with this company. The first cards are Pelter, Awl, Patch.
+You can start a [[kachinsky-modes|run]] with this company. The first cards are Pelter, Skewer, Patch.
 
 **Its opponents**
 
@@ -44,32 +48,32 @@ In a run you may meet [[kachinsky-opponents|Survey Team]], [[kachinsky-opponents
 | Unit | Role | Ore | Rarity |
 | --- | --- | --- | --- |
 | Pelter | all-rounder, hits ground and air | 90 | common |
-| Awl | needle against heavy machines | 100 | common |
+| Skewer | slows and breaks heavy machines | 100 | common |
 | Patch | repairs hurt ground units | 110 | uncommon |
-| Lobber | siege lobber with long reach | 130 | uncommon |
-| Dowel | gun with a short jump on command | 100 | common |
-| Plumb | sniper with a marked shot | 140 | rare |
+| Catapult | long-range siege with splash | 130 | uncommon |
+| Dodger | gun with a short jump on command | 100 | common |
+| Sniper | sniper with a marked shot | 140 | rare |
 | Resin | sticky gun that slows targets | 110 | common |
 | Solder | flying repair for hurt allies | 130 | uncommon |
-| Mast | gun that returns home, hits air | 110 | common |
-| Sieve | artillery that scatters swarms | 150 | uncommon |
-| Auger | armour-piercing gun | 130 | uncommon |
+| Beacon | gun that returns home, hits air | 110 | common |
+| Hailstorm | artillery that scatters swarms | 150 | uncommon |
+| Piercer | armour-piercing gun | 130 | uncommon |
 | Dynamo | powers up nearby allies | 130 | rare |
 | Coil | stuns a group on command | 140 | rare |
-| Sail | flyer that shoots from far away | 150 | rare |
-| Press | slow armoured siege gun | 200 | uncommon |
-| Gantry | late colossus with enormous reach | 260 | rare |
+| Farshot | flyer that shoots from far away | 150 | rare |
+| Howitzer | slow armoured siege gun | 200 | uncommon |
+| Longarm | late colossus with enormous reach | 260 | rare |
 | Squall | splash against groups, flyers too | 150 | uncommon |
 | Tripod | mortar, set up before it fires | 170 | uncommon |
-| Bobbin | slow splash that returns home | 140 | uncommon |
+| Reeler | slow splash that returns home | 140 | uncommon |
 
 ### Pelter
 
 Pelter is a [[kachinsky-rules|light]] ground unit of Longview. Its role: all-rounder, hits ground and air. You get 3 of them for 90 ore. It shoots from up to 5.5 m away and hits ground and air.
 
-**Good against:** [[kachinsky-spark|Lancet]], [[kachinsky-anvil|Sledge]], [[kachinsky-spark|Flit]], [[kachinsky-anvil|Caisson]], Auger, Awl.
+**Good against:** [[kachinsky-spark|Lancet]], [[kachinsky-anvil|Splitter]], [[kachinsky-spark|Skimmer]], [[kachinsky-anvil|Gunship]], Piercer, Skewer.
 
-**Weak against:** [[kachinsky-anvil|Mainspring]], [[kachinsky-anvil|Stamper]], [[kachinsky-spark|Shears]], Press, [[kachinsky-anvil|Rake]], [[kachinsky-spark|Squib]].
+**Weak against:** [[kachinsky-anvil|Flagship]], [[kachinsky-anvil|Barrage]], [[kachinsky-spark|Shears]], Howitzer, [[kachinsky-anvil|Blunderbuss]], [[kachinsky-spark|Keg]].
 
 | Value | Pelter |
 | --- | --- |
@@ -117,27 +121,27 @@ You start every run of Longview with it. In a run these opponents may bring it: 
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-spark|Lancet]] +91 %, [[kachinsky-anvil|Sledge]] +80 %, [[kachinsky-spark|Flit]] +75 %, [[kachinsky-anvil|Caisson]] +74 %, Auger +74 %, Awl +67 %, [[kachinsky-anvil|Thistle]] +65 %, [[kachinsky-anvil|Pick]] +64 %, Plumb +64 %, [[kachinsky-spark|Vane]] +60 %, [[kachinsky-anvil|Girder]] +60 %, [[kachinsky-spark|Vault]] +60 %, [[kachinsky-anvil|Mallet]] +56 %, Dowel +55 %, [[kachinsky-spark|Clamp]] +53 %, Sail +52 %
-- won narrowly: Coil +49 %, [[kachinsky-spark|Tack]] +47 %, [[kachinsky-anvil|Canopy]] +47 %, [[kachinsky-anvil|Bumper]] +45 %, Resin +43 %, [[kachinsky-spark|Nail]] +42 %, Mast +41 %, [[kachinsky-anvil|Anchor]] +39 %, [[kachinsky-anvil|Rampart]] +32 %, [[kachinsky-spark|Tether]] +30 %, [[kachinsky-anvil|Bolt]] +22 %, [[kachinsky-anvil|Brick]] +22 %, [[kachinsky-spark|Chisel]] +16 %, Lobber +12 %, Gantry +12 %, [[kachinsky-spark|Piston]] +11 %, [[kachinsky-anvil|Derrick]] +11 %
-- even: [[kachinsky-spark|Dash]] +10 %, Squall +9 %, [[kachinsky-spark|Cinder]] +6 %, [[kachinsky-spark|Kettle]] +2 %, [[kachinsky-anvil|Trivet]] 0 %, [[kachinsky-spark|Grinder]] -8 %, Bobbin -10 %
-- lost narrowly: [[kachinsky-anvil|Millstone]] -11 %, [[kachinsky-anvil|Slab]] -16 %, [[kachinsky-spark|Fuse]] -16 %, [[kachinsky-spark|Sickle]] -19 %, [[kachinsky-anvil|Flail]] -28 %, [[kachinsky-spark|Burr]] -30 %, Sieve -31 %, Tripod -38 %, [[kachinsky-spark|Squib]] -41 %, [[kachinsky-anvil|Rake]] -42 %, Press -43 %, [[kachinsky-spark|Shears]] -44 %, [[kachinsky-anvil|Stamper]] -49 %
-- lost clearly: [[kachinsky-anvil|Mainspring]] -74 %
+- won clearly: [[kachinsky-spark|Lancet]] +91 %, [[kachinsky-anvil|Splitter]] +80 %, [[kachinsky-spark|Skimmer]] +75 %, [[kachinsky-anvil|Gunship]] +74 %, Piercer +74 %, Skewer +67 %, [[kachinsky-anvil|Fowler]] +65 %, [[kachinsky-anvil|Pickaxe]] +64 %, Sniper +64 %, [[kachinsky-spark|Swatter]] +60 %, [[kachinsky-anvil|Bulkhead]] +60 %, [[kachinsky-spark|Vault]] +60 %, [[kachinsky-anvil|Mallet]] +56 %, Dodger +55 %, [[kachinsky-spark|Clamp]] +53 %, Farshot +52 %
+- won narrowly: Coil +49 %, [[kachinsky-spark|Riveter]] +47 %, [[kachinsky-anvil|Canopy]] +47 %, [[kachinsky-anvil|Shover]] +45 %, Resin +43 %, [[kachinsky-spark|Nail]] +42 %, Beacon +41 %, [[kachinsky-anvil|Bigbore]] +39 %, [[kachinsky-anvil|Pillbox]] +32 %, [[kachinsky-spark|Tether]] +30 %, [[kachinsky-anvil|Carbine]] +22 %, [[kachinsky-anvil|Brick]] +22 %, [[kachinsky-spark|Chisel]] +16 %, Catapult +12 %, Longarm +12 %, [[kachinsky-spark|Piston]] +11 %, [[kachinsky-anvil|Skywall]] +11 %
+- even: [[kachinsky-spark|Dash]] +10 %, Squall +9 %, [[kachinsky-spark|Pogo]] +6 %, [[kachinsky-spark|Bomber]] +2 %, [[kachinsky-anvil|Stakegun]] 0 %, [[kachinsky-spark|Sprayer]] -8 %, Reeler -10 %
+- lost narrowly: [[kachinsky-anvil|Millstone]] -11 %, [[kachinsky-anvil|Slab]] -16 %, [[kachinsky-spark|Fuse]] -16 %, [[kachinsky-spark|Sickle]] -19 %, [[kachinsky-anvil|Morningstar]] -28 %, [[kachinsky-spark|Burr]] -30 %, Hailstorm -31 %, Tripod -38 %, [[kachinsky-spark|Keg]] -41 %, [[kachinsky-anvil|Blunderbuss]] -42 %, Howitzer -43 %, [[kachinsky-spark|Shears]] -44 %, [[kachinsky-anvil|Barrage]] -49 %
+- lost clearly: [[kachinsky-anvil|Flagship]] -74 %
 
 **Similar units**
 
-Of the same company and near in cost: Awl, Dowel, Patch, Resin.
+Of the same company and near in cost: Skewer, Dodger, Patch, Resin.
 
-### Awl
+### Skewer
 
-Awl is a [[kachinsky-rules|light]] ground unit of Longview. Its role: needle against heavy machines. You get 2 of them for 100 ore. It shoots from up to 7 m away and hits only the ground, and hurts [[kachinsky-rules|heavy]] machines most. With each hit it [[kachinsky-rules|slows]] its target down by 20 % for 1 second, but only if the target is [[kachinsky-rules|heavy]].
+Skewer is a [[kachinsky-rules|light]] ground unit of Longview. Its role: slows and breaks heavy machines. You get 2 of them for 100 ore. It shoots from up to 7 m away and hits only the ground, and hurts [[kachinsky-rules|heavy]] machines most. With each hit it [[kachinsky-rules|slows]] its target down by 20 % for 1 second, but only if the target is [[kachinsky-rules|heavy]].
 
-**Good against:** [[kachinsky-anvil|Sledge]], [[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Girder]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Bumper]], [[kachinsky-spark|Piston]].
+**Good against:** [[kachinsky-anvil|Splitter]], [[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Bulkhead]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Shover]], [[kachinsky-spark|Piston]].
 
-**Weak against:** [[kachinsky-spark|Shears]], [[kachinsky-spark|Burr]], Pelter, Coil, [[kachinsky-anvil|Rake]], [[kachinsky-spark|Fuse]].
+**Weak against:** [[kachinsky-spark|Shears]], [[kachinsky-spark|Burr]], Pelter, Coil, [[kachinsky-anvil|Blunderbuss]], [[kachinsky-spark|Fuse]].
 
-| Value | Awl |
+| Value | Skewer |
 | --- | --- |
-| Role | needle against heavy machines |
+| Role | slows and breaks heavy machines |
 | Company | Longview |
 | Rarity | common |
 | Price in the shop | 40 coins |
@@ -186,16 +190,16 @@ You start every run of Longview with it. In a run these opponents may bring it: 
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-anvil|Sledge]] +86 %, [[kachinsky-anvil|Mallet]] +81 %, [[kachinsky-anvil|Girder]] +74 %, [[kachinsky-anvil|Canopy]] +71 %, [[kachinsky-anvil|Bumper]] +65 %, [[kachinsky-spark|Piston]] +63 %, [[kachinsky-anvil|Slab]] +58 %, [[kachinsky-anvil|Anchor]] +54 %, [[kachinsky-anvil|Brick]] +53 %, [[kachinsky-anvil|Trivet]] +50 %
-- won narrowly: [[kachinsky-anvil|Flail]] +49 %, [[kachinsky-anvil|Rampart]] +41 %, [[kachinsky-anvil|Stamper]] +39 %, [[kachinsky-anvil|Millstone]] +37 %, [[kachinsky-anvil|Derrick]] +36 %, Gantry +16 %
-- even: Auger 0 %
-- lost narrowly: Press -18 %, Squall -28 %, [[kachinsky-anvil|Thistle]] -31 %, Plumb -32 %, Lobber -33 %, Mast -36 %, Dowel -40 %, [[kachinsky-anvil|Pick]] -41 %, [[kachinsky-spark|Squib]] -41 %, [[kachinsky-spark|Clamp]] -43 %, [[kachinsky-spark|Vault]] -45 %, Resin -46 %, Tripod -46 %
-- lost clearly: [[kachinsky-spark|Dash]] -50 %, [[kachinsky-spark|Nail]] -50 %, [[kachinsky-anvil|Bolt]] -51 %, Sieve -53 %, Bobbin -54 %, [[kachinsky-spark|Cinder]] -57 %, [[kachinsky-spark|Tack]] -57 %, [[kachinsky-spark|Tether]] -58 %, [[kachinsky-spark|Grinder]] -59 %, [[kachinsky-spark|Chisel]] -61 %, [[kachinsky-spark|Fuse]] -63 %, [[kachinsky-anvil|Rake]] -65 %, Coil -65 %, Pelter -67 %, [[kachinsky-spark|Burr]] -71 %, [[kachinsky-spark|Shears]] -82 %
-- lost, cannot hit it: [[kachinsky-spark|Flit]] -100 %, [[kachinsky-spark|Kettle]] -100 %, [[kachinsky-spark|Vane]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Caisson]] -100 %, Sail -100 %, [[kachinsky-anvil|Mainspring]] -100 %, [[kachinsky-spark|Lancet]] -100 %
+- won clearly: [[kachinsky-anvil|Splitter]] +86 %, [[kachinsky-anvil|Mallet]] +81 %, [[kachinsky-anvil|Bulkhead]] +74 %, [[kachinsky-anvil|Canopy]] +71 %, [[kachinsky-anvil|Shover]] +65 %, [[kachinsky-spark|Piston]] +63 %, [[kachinsky-anvil|Slab]] +58 %, [[kachinsky-anvil|Bigbore]] +54 %, [[kachinsky-anvil|Brick]] +53 %, [[kachinsky-anvil|Stakegun]] +50 %
+- won narrowly: [[kachinsky-anvil|Morningstar]] +49 %, [[kachinsky-anvil|Pillbox]] +41 %, [[kachinsky-anvil|Barrage]] +39 %, [[kachinsky-anvil|Millstone]] +37 %, [[kachinsky-anvil|Skywall]] +36 %, Longarm +16 %
+- even: Piercer 0 %
+- lost narrowly: Howitzer -18 %, Squall -28 %, [[kachinsky-anvil|Fowler]] -31 %, Sniper -32 %, Catapult -33 %, Beacon -36 %, Dodger -40 %, [[kachinsky-anvil|Pickaxe]] -41 %, [[kachinsky-spark|Keg]] -41 %, [[kachinsky-spark|Clamp]] -43 %, [[kachinsky-spark|Vault]] -45 %, Resin -46 %, Tripod -46 %
+- lost clearly: [[kachinsky-spark|Dash]] -50 %, [[kachinsky-spark|Nail]] -50 %, [[kachinsky-anvil|Carbine]] -51 %, Hailstorm -53 %, Reeler -54 %, [[kachinsky-spark|Pogo]] -57 %, [[kachinsky-spark|Riveter]] -57 %, [[kachinsky-spark|Tether]] -58 %, [[kachinsky-spark|Sprayer]] -59 %, [[kachinsky-spark|Chisel]] -61 %, [[kachinsky-spark|Fuse]] -63 %, [[kachinsky-anvil|Blunderbuss]] -65 %, Coil -65 %, Pelter -67 %, [[kachinsky-spark|Burr]] -71 %, [[kachinsky-spark|Shears]] -82 %
+- lost, cannot hit it: [[kachinsky-spark|Skimmer]] -100 %, [[kachinsky-spark|Bomber]] -100 %, [[kachinsky-spark|Swatter]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Gunship]] -100 %, Farshot -100 %, [[kachinsky-anvil|Flagship]] -100 %, [[kachinsky-spark|Lancet]] -100 %
 
 **Similar units**
 
-Of the same company and near in cost: Dowel, Pelter, Patch, Resin.
+Of the same company and near in cost: Dodger, Pelter, Patch, Resin.
 
 ### Patch
 
@@ -240,19 +244,19 @@ You start every run of Longview with it. In a run these opponents may bring it: 
 
 **Similar units**
 
-Of the same company and near in cost: Resin, Mast, Awl, Dowel.
+Of the same company and near in cost: Resin, Beacon, Skewer, Dodger.
 
-### Lobber
+### Catapult
 
-Lobber is a [[kachinsky-rules|light]] ground unit of Longview. Its role: siege lobber with long reach. One machine costs 130 ore. It shoots from up to 11 m away and hits only the ground, with [[kachinsky-rules|splash]].
+Catapult is a [[kachinsky-rules|light]] ground unit of Longview. Its role: long-range siege with splash. One machine costs 130 ore. It shoots from up to 11 m away and hits only the ground, with [[kachinsky-rules|splash]].
 
-**Good against:** [[kachinsky-spark|Fuse]], [[kachinsky-anvil|Pick]], [[kachinsky-spark|Tether]], [[kachinsky-spark|Burr]], [[kachinsky-anvil|Derrick]], [[kachinsky-spark|Chisel]].
+**Good against:** [[kachinsky-spark|Fuse]], [[kachinsky-anvil|Pickaxe]], [[kachinsky-spark|Tether]], [[kachinsky-spark|Burr]], [[kachinsky-anvil|Skywall]], [[kachinsky-spark|Chisel]].
 
-**Weak against:** Gantry, [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Millstone]], [[kachinsky-anvil|Rampart]], [[kachinsky-anvil|Trivet]], [[kachinsky-anvil|Stamper]].
+**Weak against:** Longarm, [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Millstone]], [[kachinsky-anvil|Pillbox]], [[kachinsky-anvil|Stakegun]], [[kachinsky-anvil|Barrage]].
 
-| Value | Lobber |
+| Value | Catapult |
 | --- | --- |
-| Role | siege lobber with long reach |
+| Role | long-range siege with splash |
 | Company | Longview |
 | Rarity | uncommon |
 | Price in the shop | 65 coins |
@@ -274,7 +278,7 @@ Lobber is a [[kachinsky-rules|light]] ground unit of Longview. Its role: siege l
 
 **How to use it well**
 
-Fire from far behind the front at groups and at enemies who stand still: it beats swarms like [[kachinsky-spark|Burr]] and slow guns like Awl. It is slow in every way, so it needs protection against all who come close. Several together clear a held pass.
+Fire from far behind the front at groups and at enemies who stand still: it beats swarms like [[kachinsky-spark|Burr]] and slow guns like Skewer. It is slow in every way, so it needs protection against all who come close. Several together clear a held pass.
 
 **With ranks and upgrades**
 
@@ -297,26 +301,26 @@ In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[ka
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-spark|Fuse]] +79 %, [[kachinsky-anvil|Pick]] +70 %, [[kachinsky-spark|Tether]] +61 %, [[kachinsky-spark|Burr]] +52 %
-- won narrowly: [[kachinsky-anvil|Derrick]] +42 %, [[kachinsky-spark|Chisel]] +40 %, [[kachinsky-anvil|Thistle]] +35 %, Awl +33 %, Tripod +24 %, Dowel +12 %, Plumb +12 %
-- even: [[kachinsky-spark|Nail]] +8 %, [[kachinsky-anvil|Sledge]] +1 %, [[kachinsky-spark|Squib]] 0 %, Bobbin -1 %, Auger -8 %, Mast -10 %
-- lost narrowly: [[kachinsky-anvil|Brick]] -11 %, Resin -11 %, Squall -11 %, Pelter -12 %, [[kachinsky-spark|Grinder]] -18 %, [[kachinsky-spark|Dash]] -20 %, [[kachinsky-spark|Clamp]] -21 %, [[kachinsky-anvil|Girder]] -22 %, [[kachinsky-anvil|Bolt]] -23 %, [[kachinsky-anvil|Bumper]] -26 %, [[kachinsky-spark|Shears]] -33 %, [[kachinsky-spark|Cinder]] -33 %, [[kachinsky-anvil|Flail]] -36 %, [[kachinsky-spark|Vault]] -38 %, [[kachinsky-anvil|Rake]] -40 %, Sieve -40 %, Press -40 %, [[kachinsky-anvil|Slab]] -43 %, [[kachinsky-spark|Piston]] -43 %, [[kachinsky-anvil|Mallet]] -43 %, [[kachinsky-anvil|Canopy]] -43 %, [[kachinsky-spark|Tack]] -45 %
-- lost clearly: Coil -51 %, [[kachinsky-anvil|Stamper]] -55 %, [[kachinsky-anvil|Trivet]] -61 %, [[kachinsky-anvil|Rampart]] -61 %, [[kachinsky-anvil|Millstone]] -68 %, [[kachinsky-anvil|Anchor]] -73 %, Gantry -74 %
-- lost, cannot hit it: [[kachinsky-spark|Flit]] -100 %, [[kachinsky-spark|Kettle]] -100 %, [[kachinsky-spark|Vane]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Caisson]] -100 %, Sail -100 %, [[kachinsky-anvil|Mainspring]] -100 %, [[kachinsky-spark|Lancet]] -100 %
+- won clearly: [[kachinsky-spark|Fuse]] +79 %, [[kachinsky-anvil|Pickaxe]] +70 %, [[kachinsky-spark|Tether]] +61 %, [[kachinsky-spark|Burr]] +52 %
+- won narrowly: [[kachinsky-anvil|Skywall]] +42 %, [[kachinsky-spark|Chisel]] +40 %, [[kachinsky-anvil|Fowler]] +35 %, Skewer +33 %, Tripod +24 %, Dodger +12 %, Sniper +12 %
+- even: [[kachinsky-spark|Nail]] +8 %, [[kachinsky-anvil|Splitter]] +1 %, [[kachinsky-spark|Keg]] 0 %, Reeler -1 %, Piercer -8 %, Beacon -10 %
+- lost narrowly: [[kachinsky-anvil|Brick]] -11 %, Resin -11 %, Squall -11 %, Pelter -12 %, [[kachinsky-spark|Sprayer]] -18 %, [[kachinsky-spark|Dash]] -20 %, [[kachinsky-spark|Clamp]] -21 %, [[kachinsky-anvil|Bulkhead]] -22 %, [[kachinsky-anvil|Carbine]] -23 %, [[kachinsky-anvil|Shover]] -26 %, [[kachinsky-spark|Shears]] -33 %, [[kachinsky-spark|Pogo]] -33 %, [[kachinsky-anvil|Morningstar]] -36 %, [[kachinsky-spark|Vault]] -38 %, [[kachinsky-anvil|Blunderbuss]] -40 %, Hailstorm -40 %, Howitzer -40 %, [[kachinsky-anvil|Slab]] -43 %, [[kachinsky-spark|Piston]] -43 %, [[kachinsky-anvil|Mallet]] -43 %, [[kachinsky-anvil|Canopy]] -43 %, [[kachinsky-spark|Riveter]] -45 %
+- lost clearly: Coil -51 %, [[kachinsky-anvil|Barrage]] -55 %, [[kachinsky-anvil|Stakegun]] -61 %, [[kachinsky-anvil|Pillbox]] -61 %, [[kachinsky-anvil|Millstone]] -68 %, [[kachinsky-anvil|Bigbore]] -73 %, Longarm -74 %
+- lost, cannot hit it: [[kachinsky-spark|Skimmer]] -100 %, [[kachinsky-spark|Bomber]] -100 %, [[kachinsky-spark|Swatter]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Gunship]] -100 %, Farshot -100 %, [[kachinsky-anvil|Flagship]] -100 %, [[kachinsky-spark|Lancet]] -100 %
 
 **Similar units**
 
-Of the same company and near in cost: Solder, Auger, Dynamo, Plumb.
+Of the same company and near in cost: Solder, Piercer, Dynamo, Sniper.
 
-### Dowel
+### Dodger
 
-Dowel is a [[kachinsky-rules|light]] ground unit of Longview. Its role: gun with a short jump on command. You get 2 of them for 100 ore. It shoots from up to 5.5 m away and hits ground and air. Its [[kachinsky-rules|ability]] is Side Step (V).
+Dodger is a [[kachinsky-rules|light]] ground unit of Longview. Its role: gun with a short jump on command. You get 2 of them for 100 ore. It shoots from up to 5.5 m away and hits ground and air. Its [[kachinsky-rules|ability]] is Side Step (V).
 
-**Good against:** [[kachinsky-spark|Lancet]], Auger, [[kachinsky-anvil|Sledge]], [[kachinsky-anvil|Caisson]], [[kachinsky-spark|Flit]], Awl.
+**Good against:** [[kachinsky-spark|Lancet]], Piercer, [[kachinsky-anvil|Splitter]], [[kachinsky-anvil|Gunship]], [[kachinsky-spark|Skimmer]], Skewer.
 
-**Weak against:** [[kachinsky-spark|Burr]], [[kachinsky-spark|Shears]], [[kachinsky-anvil|Stamper]], Gantry, Tripod, [[kachinsky-anvil|Rake]].
+**Weak against:** [[kachinsky-spark|Burr]], [[kachinsky-spark|Shears]], [[kachinsky-anvil|Barrage]], Longarm, Tripod, [[kachinsky-anvil|Blunderbuss]].
 
-| Value | Dowel |
+| Value | Dodger |
 | --- | --- |
 | Role | gun with a short jump on command |
 | Company | Longview |
@@ -368,25 +372,25 @@ In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[ka
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-spark|Lancet]] +73 %, Auger +63 %, [[kachinsky-anvil|Sledge]] +57 %, [[kachinsky-anvil|Caisson]] +56 %
-- won narrowly: [[kachinsky-spark|Flit]] +44 %, Awl +40 %, [[kachinsky-anvil|Thistle]] +36 %, Plumb +33 %, [[kachinsky-spark|Vane]] +30 %, [[kachinsky-anvil|Pick]] +22 %, Sail +18 %, [[kachinsky-spark|Sickle]] +16 %, [[kachinsky-anvil|Mallet]] +14 %
-- even: [[kachinsky-spark|Clamp]] +8 %, Resin +8 %, [[kachinsky-spark|Grinder]] +1 %, Squall +1 %, [[kachinsky-anvil|Derrick]] 0 %, [[kachinsky-anvil|Bumper]] -3 %, [[kachinsky-anvil|Rampart]] -8 %
-- lost narrowly: Lobber -12 %, [[kachinsky-spark|Squib]] -12 %, [[kachinsky-spark|Vault]] -13 %, Mast -14 %, [[kachinsky-anvil|Girder]] -16 %, [[kachinsky-spark|Cinder]] -18 %, Bobbin -19 %, [[kachinsky-spark|Tack]] -28 %, [[kachinsky-spark|Nail]] -30 %, Press -30 %, [[kachinsky-spark|Tether]] -31 %, [[kachinsky-anvil|Millstone]] -33 %, [[kachinsky-spark|Dash]] -34 %, [[kachinsky-anvil|Bolt]] -35 %, [[kachinsky-spark|Chisel]] -36 %, [[kachinsky-anvil|Brick]] -36 %, Sieve -38 %, [[kachinsky-anvil|Slab]] -40 %, [[kachinsky-spark|Piston]] -40 %, [[kachinsky-anvil|Anchor]] -41 %, [[kachinsky-anvil|Mainspring]] -42 %, [[kachinsky-spark|Kettle]] -43 %, [[kachinsky-anvil|Trivet]] -44 %, [[kachinsky-anvil|Canopy]] -46 %, Coil -46 %
-- lost clearly: [[kachinsky-anvil|Flail]] -51 %, [[kachinsky-spark|Fuse]] -54 %, Pelter -55 %, [[kachinsky-anvil|Rake]] -56 %, Tripod -57 %, Gantry -58 %, [[kachinsky-anvil|Stamper]] -58 %, [[kachinsky-spark|Shears]] -59 %, [[kachinsky-spark|Burr]] -62 %
+- won clearly: [[kachinsky-spark|Lancet]] +73 %, Piercer +63 %, [[kachinsky-anvil|Splitter]] +57 %, [[kachinsky-anvil|Gunship]] +56 %
+- won narrowly: [[kachinsky-spark|Skimmer]] +44 %, Skewer +40 %, [[kachinsky-anvil|Fowler]] +36 %, Sniper +33 %, [[kachinsky-spark|Swatter]] +30 %, [[kachinsky-anvil|Pickaxe]] +22 %, Farshot +18 %, [[kachinsky-spark|Sickle]] +16 %, [[kachinsky-anvil|Mallet]] +14 %
+- even: [[kachinsky-spark|Clamp]] +8 %, Resin +8 %, [[kachinsky-spark|Sprayer]] +1 %, Squall +1 %, [[kachinsky-anvil|Skywall]] 0 %, [[kachinsky-anvil|Shover]] -3 %, [[kachinsky-anvil|Pillbox]] -8 %
+- lost narrowly: Catapult -12 %, [[kachinsky-spark|Keg]] -12 %, [[kachinsky-spark|Vault]] -13 %, Beacon -14 %, [[kachinsky-anvil|Bulkhead]] -16 %, [[kachinsky-spark|Pogo]] -18 %, Reeler -19 %, [[kachinsky-spark|Riveter]] -28 %, [[kachinsky-spark|Nail]] -30 %, Howitzer -30 %, [[kachinsky-spark|Tether]] -31 %, [[kachinsky-anvil|Millstone]] -33 %, [[kachinsky-spark|Dash]] -34 %, [[kachinsky-anvil|Carbine]] -35 %, [[kachinsky-spark|Chisel]] -36 %, [[kachinsky-anvil|Brick]] -36 %, Hailstorm -38 %, [[kachinsky-anvil|Slab]] -40 %, [[kachinsky-spark|Piston]] -40 %, [[kachinsky-anvil|Bigbore]] -41 %, [[kachinsky-anvil|Flagship]] -42 %, [[kachinsky-spark|Bomber]] -43 %, [[kachinsky-anvil|Stakegun]] -44 %, [[kachinsky-anvil|Canopy]] -46 %, Coil -46 %
+- lost clearly: [[kachinsky-anvil|Morningstar]] -51 %, [[kachinsky-spark|Fuse]] -54 %, Pelter -55 %, [[kachinsky-anvil|Blunderbuss]] -56 %, Tripod -57 %, Longarm -58 %, [[kachinsky-anvil|Barrage]] -58 %, [[kachinsky-spark|Shears]] -59 %, [[kachinsky-spark|Burr]] -62 %
 
 **Similar units**
 
-Of the same company and near in cost: Awl, Pelter, Patch, Resin.
+Of the same company and near in cost: Skewer, Pelter, Patch, Resin.
 
-### Plumb
+### Sniper
 
-Plumb is a [[kachinsky-rules|light]] ground unit of Longview. Its role: sniper with a marked shot. One machine costs 140 ore. It shoots from up to 10 m away and hits ground and air. Its [[kachinsky-rules|ability]] is Marked Shot (V).
+Sniper is a [[kachinsky-rules|light]] ground unit of Longview. Its role: sniper with a marked shot. One machine costs 140 ore. It shoots from up to 10 m away and hits ground and air. Its [[kachinsky-rules|ability]] is Marked Shot (V).
 
-**Good against:** [[kachinsky-spark|Lancet]], Bobbin, Squall, [[kachinsky-spark|Kettle]], Awl, [[kachinsky-spark|Grinder]].
+**Good against:** [[kachinsky-spark|Lancet]], Reeler, Squall, [[kachinsky-spark|Bomber]], Skewer, [[kachinsky-spark|Sprayer]].
 
-**Weak against:** [[kachinsky-anvil|Trivet]], [[kachinsky-spark|Burr]], Sail, Pelter, Press, Gantry.
+**Weak against:** [[kachinsky-anvil|Stakegun]], [[kachinsky-spark|Burr]], Farshot, Pelter, Howitzer, Longarm.
 
-| Value | Plumb |
+| Value | Sniper |
 | --- | --- |
 | Role | sniper with a marked shot |
 | Company | Longview |
@@ -438,23 +442,23 @@ In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[ka
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-spark|Lancet]] +90 %, Bobbin +77 %, Squall +58 %, [[kachinsky-spark|Kettle]] +53 %
-- won narrowly: Awl +32 %, [[kachinsky-spark|Grinder]] +25 %, [[kachinsky-anvil|Rampart]] +19 %, [[kachinsky-anvil|Stamper]] +17 %
-- even: [[kachinsky-anvil|Sledge]] +10 %, [[kachinsky-spark|Sickle]] +2 %, Tripod +1 %, Mast -4 %
-- lost narrowly: [[kachinsky-spark|Vault]] -11 %, Lobber -12 %, [[kachinsky-anvil|Rake]] -13 %, [[kachinsky-spark|Vane]] -14 %, [[kachinsky-anvil|Flail]] -18 %, [[kachinsky-anvil|Caisson]] -19 %, [[kachinsky-anvil|Millstone]] -21 %, [[kachinsky-anvil|Girder]] -23 %, [[kachinsky-anvil|Thistle]] -24 %, [[kachinsky-spark|Tack]] -26 %, [[kachinsky-spark|Squib]] -27 %, [[kachinsky-spark|Tether]] -27 %, [[kachinsky-spark|Dash]] -28 %, [[kachinsky-spark|Nail]] -30 %, [[kachinsky-spark|Piston]] -31 %, [[kachinsky-anvil|Bumper]] -31 %, [[kachinsky-anvil|Bolt]] -32 %, [[kachinsky-anvil|Derrick]] -32 %, Dowel -33 %, [[kachinsky-spark|Shears]] -34 %, Auger -34 %, [[kachinsky-spark|Clamp]] -35 %, Coil -35 %, [[kachinsky-spark|Flit]] -38 %, Resin -38 %, [[kachinsky-anvil|Mallet]] -41 %, [[kachinsky-anvil|Pick]] -45 %, [[kachinsky-anvil|Canopy]] -45 %, [[kachinsky-spark|Cinder]] -47 %, [[kachinsky-anvil|Anchor]] -48 %, [[kachinsky-anvil|Brick]] -48 %
-- lost clearly: Sieve -50 %, [[kachinsky-anvil|Mainspring]] -50 %, [[kachinsky-spark|Chisel]] -55 %, [[kachinsky-spark|Fuse]] -58 %, [[kachinsky-anvil|Slab]] -59 %, Gantry -61 %, Press -63 %, Pelter -64 %, Sail -68 %, [[kachinsky-spark|Burr]] -77 %, [[kachinsky-anvil|Trivet]] -79 %
+- won clearly: [[kachinsky-spark|Lancet]] +90 %, Reeler +77 %, Squall +58 %, [[kachinsky-spark|Bomber]] +53 %
+- won narrowly: Skewer +32 %, [[kachinsky-spark|Sprayer]] +25 %, [[kachinsky-anvil|Pillbox]] +19 %, [[kachinsky-anvil|Barrage]] +17 %
+- even: [[kachinsky-anvil|Splitter]] +10 %, [[kachinsky-spark|Sickle]] +2 %, Tripod +1 %, Beacon -4 %
+- lost narrowly: [[kachinsky-spark|Vault]] -11 %, Catapult -12 %, [[kachinsky-anvil|Blunderbuss]] -13 %, [[kachinsky-spark|Swatter]] -14 %, [[kachinsky-anvil|Morningstar]] -18 %, [[kachinsky-anvil|Gunship]] -19 %, [[kachinsky-anvil|Millstone]] -21 %, [[kachinsky-anvil|Bulkhead]] -23 %, [[kachinsky-anvil|Fowler]] -24 %, [[kachinsky-spark|Riveter]] -26 %, [[kachinsky-spark|Keg]] -27 %, [[kachinsky-spark|Tether]] -27 %, [[kachinsky-spark|Dash]] -28 %, [[kachinsky-spark|Nail]] -30 %, [[kachinsky-spark|Piston]] -31 %, [[kachinsky-anvil|Shover]] -31 %, [[kachinsky-anvil|Carbine]] -32 %, [[kachinsky-anvil|Skywall]] -32 %, Dodger -33 %, [[kachinsky-spark|Shears]] -34 %, Piercer -34 %, [[kachinsky-spark|Clamp]] -35 %, Coil -35 %, [[kachinsky-spark|Skimmer]] -38 %, Resin -38 %, [[kachinsky-anvil|Mallet]] -41 %, [[kachinsky-anvil|Pickaxe]] -45 %, [[kachinsky-anvil|Canopy]] -45 %, [[kachinsky-spark|Pogo]] -47 %, [[kachinsky-anvil|Bigbore]] -48 %, [[kachinsky-anvil|Brick]] -48 %
+- lost clearly: Hailstorm -50 %, [[kachinsky-anvil|Flagship]] -50 %, [[kachinsky-spark|Chisel]] -55 %, [[kachinsky-spark|Fuse]] -58 %, [[kachinsky-anvil|Slab]] -59 %, Longarm -61 %, Howitzer -63 %, Pelter -64 %, Farshot -68 %, [[kachinsky-spark|Burr]] -77 %, [[kachinsky-anvil|Stakegun]] -79 %
 
 **Similar units**
 
-Of the same company and near in cost: Coil, Bobbin, Lobber, Solder.
+Of the same company and near in cost: Coil, Reeler, Catapult, Solder.
 
 ### Resin
 
 Resin is a [[kachinsky-rules|light]] ground unit of Longview. Its role: sticky gun that slows targets. You get 2 of them for 110 ore. It shoots from up to 6 m away and hits ground and air. With each hit it [[kachinsky-rules|slows]] its target down by 35 % for 1.5 seconds.
 
-**Good against:** [[kachinsky-spark|Lancet]], [[kachinsky-anvil|Sledge]], Auger, [[kachinsky-anvil|Caisson]], [[kachinsky-spark|Flit]], Awl.
+**Good against:** [[kachinsky-spark|Lancet]], [[kachinsky-anvil|Splitter]], Piercer, [[kachinsky-anvil|Gunship]], [[kachinsky-spark|Skimmer]], Skewer.
 
-**Weak against:** [[kachinsky-anvil|Mainspring]], Gantry, [[kachinsky-anvil|Mallet]], [[kachinsky-spark|Burr]], [[kachinsky-anvil|Stamper]], [[kachinsky-spark|Tack]].
+**Weak against:** [[kachinsky-anvil|Flagship]], Longarm, [[kachinsky-anvil|Mallet]], [[kachinsky-spark|Burr]], [[kachinsky-anvil|Barrage]], [[kachinsky-spark|Riveter]].
 
 | Value | Resin |
 | --- | --- |
@@ -506,15 +510,15 @@ In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[ka
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-spark|Lancet]] +84 %, [[kachinsky-anvil|Sledge]] +65 %, Auger +58 %, [[kachinsky-anvil|Caisson]] +57 %, [[kachinsky-spark|Flit]] +51 %
-- won narrowly: Awl +46 %, [[kachinsky-anvil|Thistle]] +42 %, [[kachinsky-spark|Vane]] +41 %, Plumb +38 %, [[kachinsky-anvil|Pick]] +32 %, [[kachinsky-anvil|Girder]] +28 %, [[kachinsky-anvil|Derrick]] +21 %, Bobbin +19 %, [[kachinsky-anvil|Bumper]] +13 %, Mast +13 %, [[kachinsky-spark|Nail]] +12 %, Lobber +11 %
-- even: [[kachinsky-spark|Tether]] +9 %, Tripod +4 %, Squall 0 %, [[kachinsky-spark|Dash]] -4 %, Dowel -8 %, [[kachinsky-spark|Vault]] -9 %, [[kachinsky-anvil|Bolt]] -10 %
-- lost narrowly: [[kachinsky-anvil|Brick]] -16 %, [[kachinsky-spark|Squib]] -18 %, [[kachinsky-spark|Grinder]] -23 %, [[kachinsky-spark|Clamp]] -24 %, Sail -25 %, Coil -28 %, [[kachinsky-spark|Sickle]] -29 %, [[kachinsky-anvil|Rampart]] -29 %, [[kachinsky-spark|Kettle]] -30 %, [[kachinsky-anvil|Millstone]] -31 %, Sieve -31 %, [[kachinsky-anvil|Rake]] -33 %, [[kachinsky-anvil|Anchor]] -33 %, [[kachinsky-spark|Cinder]] -35 %, Press -35 %, [[kachinsky-anvil|Trivet]] -35 %, [[kachinsky-anvil|Slab]] -36 %, [[kachinsky-anvil|Canopy]] -36 %, [[kachinsky-spark|Fuse]] -40 %, [[kachinsky-spark|Chisel]] -40 %, [[kachinsky-spark|Piston]] -40 %, [[kachinsky-anvil|Flail]] -40 %, Pelter -43 %, [[kachinsky-spark|Shears]] -45 %, [[kachinsky-spark|Tack]] -48 %
-- lost clearly: [[kachinsky-anvil|Stamper]] -51 %, [[kachinsky-spark|Burr]] -54 %, [[kachinsky-anvil|Mallet]] -61 %, Gantry -62 %, [[kachinsky-anvil|Mainspring]] -68 %
+- won clearly: [[kachinsky-spark|Lancet]] +84 %, [[kachinsky-anvil|Splitter]] +65 %, Piercer +58 %, [[kachinsky-anvil|Gunship]] +57 %, [[kachinsky-spark|Skimmer]] +51 %
+- won narrowly: Skewer +46 %, [[kachinsky-anvil|Fowler]] +42 %, [[kachinsky-spark|Swatter]] +41 %, Sniper +38 %, [[kachinsky-anvil|Pickaxe]] +32 %, [[kachinsky-anvil|Bulkhead]] +28 %, [[kachinsky-anvil|Skywall]] +21 %, Reeler +19 %, [[kachinsky-anvil|Shover]] +13 %, Beacon +13 %, [[kachinsky-spark|Nail]] +12 %, Catapult +11 %
+- even: [[kachinsky-spark|Tether]] +9 %, Tripod +4 %, Squall 0 %, [[kachinsky-spark|Dash]] -4 %, Dodger -8 %, [[kachinsky-spark|Vault]] -9 %, [[kachinsky-anvil|Carbine]] -10 %
+- lost narrowly: [[kachinsky-anvil|Brick]] -16 %, [[kachinsky-spark|Keg]] -18 %, [[kachinsky-spark|Sprayer]] -23 %, [[kachinsky-spark|Clamp]] -24 %, Farshot -25 %, Coil -28 %, [[kachinsky-spark|Sickle]] -29 %, [[kachinsky-anvil|Pillbox]] -29 %, [[kachinsky-spark|Bomber]] -30 %, [[kachinsky-anvil|Millstone]] -31 %, Hailstorm -31 %, [[kachinsky-anvil|Blunderbuss]] -33 %, [[kachinsky-anvil|Bigbore]] -33 %, [[kachinsky-spark|Pogo]] -35 %, Howitzer -35 %, [[kachinsky-anvil|Stakegun]] -35 %, [[kachinsky-anvil|Slab]] -36 %, [[kachinsky-anvil|Canopy]] -36 %, [[kachinsky-spark|Fuse]] -40 %, [[kachinsky-spark|Chisel]] -40 %, [[kachinsky-spark|Piston]] -40 %, [[kachinsky-anvil|Morningstar]] -40 %, Pelter -43 %, [[kachinsky-spark|Shears]] -45 %, [[kachinsky-spark|Riveter]] -48 %
+- lost clearly: [[kachinsky-anvil|Barrage]] -51 %, [[kachinsky-spark|Burr]] -54 %, [[kachinsky-anvil|Mallet]] -61 %, Longarm -62 %, [[kachinsky-anvil|Flagship]] -68 %
 
 **Similar units**
 
-Of the same company and near in cost: Patch, Mast, Awl, Dowel.
+Of the same company and near in cost: Patch, Beacon, Skewer, Dodger.
 
 ### Solder
 
@@ -538,7 +542,7 @@ Solder is a [[kachinsky-rules|light]] [[kachinsky-rules|flyer]] of Longview. Its
 
 **How to use it well**
 
-It follows your army over walls and heals units on the ground and in the air, so it is the only healer for flyers. It has no weapon and is thin. Keep it behind, away from guns that hit air.
+It follows your army over walls and drops and heals units on the ground and in the air, so it is the only healer for flyers. It has no weapon and is thin. Keep it behind, away from guns that hit air.
 
 **With ranks and upgrades**
 
@@ -559,17 +563,17 @@ No opponent of a run brings it.
 
 **Similar units**
 
-Of the same company and near in cost: Lobber, Auger, Dynamo, Plumb.
+Of the same company and near in cost: Catapult, Piercer, Dynamo, Sniper.
 
-### Mast
+### Beacon
 
-Mast is a [[kachinsky-rules|light]] ground unit of Longview. Its role: gun that returns home, hits air. You get 2 of them for 110 ore. It shoots from up to 6 m away and hits ground and air. Its [[kachinsky-rules|ability]] is Way Home (V).
+Beacon is a [[kachinsky-rules|light]] ground unit of Longview. Its role: gun that returns home, hits air. You get 2 of them for 110 ore. It shoots from up to 6 m away and hits ground and air. Its [[kachinsky-rules|ability]] is Way Home (V).
 
-**Good against:** [[kachinsky-spark|Lancet]], [[kachinsky-anvil|Sledge]], [[kachinsky-spark|Flit]], Auger, [[kachinsky-spark|Vane]], [[kachinsky-anvil|Pick]].
+**Good against:** [[kachinsky-spark|Lancet]], [[kachinsky-anvil|Splitter]], [[kachinsky-spark|Skimmer]], Piercer, [[kachinsky-spark|Swatter]], [[kachinsky-anvil|Pickaxe]].
 
-**Weak against:** [[kachinsky-anvil|Mainspring]], Sieve, Press, Gantry, [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Mallet]].
+**Weak against:** [[kachinsky-anvil|Flagship]], Hailstorm, Howitzer, Longarm, [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Mallet]].
 
-| Value | Mast |
+| Value | Beacon |
 | --- | --- |
 | Role | gun that returns home, hits air |
 | Company | Longview |
@@ -621,25 +625,25 @@ In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[ka
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-spark|Lancet]] +82 %, [[kachinsky-anvil|Sledge]] +63 %, [[kachinsky-spark|Flit]] +57 %
-- won narrowly: Auger +45 %, [[kachinsky-spark|Vane]] +44 %, [[kachinsky-anvil|Pick]] +44 %, [[kachinsky-anvil|Caisson]] +42 %, [[kachinsky-anvil|Thistle]] +40 %, Awl +36 %, [[kachinsky-anvil|Girder]] +35 %, [[kachinsky-anvil|Canopy]] +30 %, [[kachinsky-anvil|Brick]] +30 %, [[kachinsky-anvil|Millstone]] +25 %, [[kachinsky-spark|Clamp]] +21 %, [[kachinsky-spark|Shears]] +20 %, [[kachinsky-spark|Nail]] +17 %, [[kachinsky-anvil|Slab]] +16 %, [[kachinsky-spark|Dash]] +15 %, [[kachinsky-spark|Piston]] +14 %, Dowel +14 %, [[kachinsky-spark|Vault]] +13 %, [[kachinsky-anvil|Bumper]] +12 %
-- even: Lobber +10 %, [[kachinsky-anvil|Bolt]] +10 %, [[kachinsky-spark|Cinder]] +9 %, [[kachinsky-anvil|Derrick]] +7 %, [[kachinsky-spark|Kettle]] +5 %, Plumb +4 %, [[kachinsky-anvil|Flail]] -4 %, [[kachinsky-spark|Tether]] -4 %
-- lost narrowly: [[kachinsky-spark|Sickle]] -11 %, Bobbin -12 %, Resin -13 %, [[kachinsky-anvil|Rake]] -16 %, [[kachinsky-spark|Chisel]] -17 %, [[kachinsky-spark|Squib]] -18 %, [[kachinsky-spark|Grinder]] -19 %, [[kachinsky-spark|Tack]] -19 %, Tripod -21 %, Coil -31 %, [[kachinsky-anvil|Trivet]] -32 %, [[kachinsky-spark|Fuse]] -33 %, [[kachinsky-anvil|Rampart]] -38 %, Pelter -41 %, Sail -41 %, [[kachinsky-spark|Burr]] -43 %, Squall -45 %, [[kachinsky-anvil|Stamper]] -45 %, [[kachinsky-anvil|Mallet]] -49 %
-- lost clearly: [[kachinsky-anvil|Anchor]] -52 %, Gantry -56 %, Press -58 %, Sieve -69 %, [[kachinsky-anvil|Mainspring]] -69 %
+- won clearly: [[kachinsky-spark|Lancet]] +82 %, [[kachinsky-anvil|Splitter]] +63 %, [[kachinsky-spark|Skimmer]] +57 %
+- won narrowly: Piercer +45 %, [[kachinsky-spark|Swatter]] +44 %, [[kachinsky-anvil|Pickaxe]] +44 %, [[kachinsky-anvil|Gunship]] +42 %, [[kachinsky-anvil|Fowler]] +40 %, Skewer +36 %, [[kachinsky-anvil|Bulkhead]] +35 %, [[kachinsky-anvil|Canopy]] +30 %, [[kachinsky-anvil|Brick]] +30 %, [[kachinsky-anvil|Millstone]] +25 %, [[kachinsky-spark|Clamp]] +21 %, [[kachinsky-spark|Shears]] +20 %, [[kachinsky-spark|Nail]] +17 %, [[kachinsky-anvil|Slab]] +16 %, [[kachinsky-spark|Dash]] +15 %, [[kachinsky-spark|Piston]] +14 %, Dodger +14 %, [[kachinsky-spark|Vault]] +13 %, [[kachinsky-anvil|Shover]] +12 %
+- even: Catapult +10 %, [[kachinsky-anvil|Carbine]] +10 %, [[kachinsky-spark|Pogo]] +9 %, [[kachinsky-anvil|Skywall]] +7 %, [[kachinsky-spark|Bomber]] +5 %, Sniper +4 %, [[kachinsky-anvil|Morningstar]] -4 %, [[kachinsky-spark|Tether]] -4 %
+- lost narrowly: [[kachinsky-spark|Sickle]] -11 %, Reeler -12 %, Resin -13 %, [[kachinsky-anvil|Blunderbuss]] -16 %, [[kachinsky-spark|Chisel]] -17 %, [[kachinsky-spark|Keg]] -18 %, [[kachinsky-spark|Sprayer]] -19 %, [[kachinsky-spark|Riveter]] -19 %, Tripod -21 %, Coil -31 %, [[kachinsky-anvil|Stakegun]] -32 %, [[kachinsky-spark|Fuse]] -33 %, [[kachinsky-anvil|Pillbox]] -38 %, Pelter -41 %, Farshot -41 %, [[kachinsky-spark|Burr]] -43 %, Squall -45 %, [[kachinsky-anvil|Barrage]] -45 %, [[kachinsky-anvil|Mallet]] -49 %
+- lost clearly: [[kachinsky-anvil|Bigbore]] -52 %, Longarm -56 %, Howitzer -58 %, Hailstorm -69 %, [[kachinsky-anvil|Flagship]] -69 %
 
 **Similar units**
 
-Of the same company and near in cost: Patch, Resin, Awl, Dowel.
+Of the same company and near in cost: Patch, Resin, Skewer, Dodger.
 
-### Sieve
+### Hailstorm
 
-Sieve is a [[kachinsky-rules|light]] ground unit of Longview. Its role: artillery that scatters swarms. One machine costs 150 ore. It shoots from up to 11 m away and hits only the ground, with [[kachinsky-rules|splash]].
+Hailstorm is a [[kachinsky-rules|light]] ground unit of Longview. Its role: artillery that scatters swarms. One machine costs 150 ore. It shoots from up to 11 m away and hits only the ground, with [[kachinsky-rules|splash]].
 
-**Good against:** [[kachinsky-anvil|Pick]], [[kachinsky-spark|Burr]], [[kachinsky-spark|Fuse]], Mast, [[kachinsky-spark|Chisel]], Awl.
+**Good against:** [[kachinsky-anvil|Pickaxe]], [[kachinsky-spark|Burr]], [[kachinsky-spark|Fuse]], Beacon, [[kachinsky-spark|Chisel]], Skewer.
 
-**Weak against:** [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Trivet]], Gantry, [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Millstone]], [[kachinsky-anvil|Slab]].
+**Weak against:** [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Stakegun]], Longarm, [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Millstone]], [[kachinsky-anvil|Slab]].
 
-| Value | Sieve |
+| Value | Hailstorm |
 | --- | --- |
 | Role | artillery that scatters swarms |
 | Company | Longview |
@@ -687,26 +691,26 @@ In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[ka
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-anvil|Pick]] +92 %, [[kachinsky-spark|Burr]] +91 %, [[kachinsky-spark|Fuse]] +78 %, Mast +69 %, [[kachinsky-spark|Chisel]] +60 %, Awl +53 %, Plumb +50 %
-- won narrowly: [[kachinsky-spark|Grinder]] +41 %, [[kachinsky-anvil|Thistle]] +40 %, Lobber +40 %, Dowel +38 %, Pelter +31 %, Resin +31 %, [[kachinsky-spark|Clamp]] +26 %, [[kachinsky-spark|Squib]] +24 %, Squall +23 %, Bobbin +21 %
-- even: [[kachinsky-spark|Cinder]] +7 %, [[kachinsky-anvil|Rampart]] -1 %, [[kachinsky-spark|Nail]] -3 %, Auger -5 %
-- lost narrowly: [[kachinsky-spark|Tether]] -19 %, [[kachinsky-spark|Shears]] -21 %, [[kachinsky-anvil|Bolt]] -21 %, [[kachinsky-anvil|Bumper]] -23 %, [[kachinsky-spark|Dash]] -31 %, [[kachinsky-spark|Tack]] -38 %, Tripod -38 %, [[kachinsky-anvil|Derrick]] -41 %, Coil -44 %, [[kachinsky-anvil|Rake]] -48 %
-- lost clearly: [[kachinsky-anvil|Girder]] -51 %, [[kachinsky-anvil|Sledge]] -53 %, [[kachinsky-anvil|Brick]] -55 %, [[kachinsky-spark|Vault]] -55 %, Press -60 %, [[kachinsky-anvil|Mallet]] -62 %, [[kachinsky-spark|Piston]] -66 %, [[kachinsky-anvil|Stamper]] -67 %, [[kachinsky-anvil|Flail]] -69 %, [[kachinsky-anvil|Slab]] -70 %, [[kachinsky-anvil|Millstone]] -75 %, [[kachinsky-anvil|Anchor]] -77 %, Gantry -77 %, [[kachinsky-anvil|Trivet]] -78 %, [[kachinsky-anvil|Canopy]] -82 %
-- lost, cannot hit it: [[kachinsky-spark|Flit]] -100 %, [[kachinsky-spark|Kettle]] -100 %, [[kachinsky-spark|Vane]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Caisson]] -100 %, Sail -100 %, [[kachinsky-anvil|Mainspring]] -100 %, [[kachinsky-spark|Lancet]] -100 %
+- won clearly: [[kachinsky-anvil|Pickaxe]] +92 %, [[kachinsky-spark|Burr]] +91 %, [[kachinsky-spark|Fuse]] +78 %, Beacon +69 %, [[kachinsky-spark|Chisel]] +60 %, Skewer +53 %, Sniper +50 %
+- won narrowly: [[kachinsky-spark|Sprayer]] +41 %, [[kachinsky-anvil|Fowler]] +40 %, Catapult +40 %, Dodger +38 %, Pelter +31 %, Resin +31 %, [[kachinsky-spark|Clamp]] +26 %, [[kachinsky-spark|Keg]] +24 %, Squall +23 %, Reeler +21 %
+- even: [[kachinsky-spark|Pogo]] +7 %, [[kachinsky-anvil|Pillbox]] -1 %, [[kachinsky-spark|Nail]] -3 %, Piercer -5 %
+- lost narrowly: [[kachinsky-spark|Tether]] -19 %, [[kachinsky-spark|Shears]] -21 %, [[kachinsky-anvil|Carbine]] -21 %, [[kachinsky-anvil|Shover]] -23 %, [[kachinsky-spark|Dash]] -31 %, [[kachinsky-spark|Riveter]] -38 %, Tripod -38 %, [[kachinsky-anvil|Skywall]] -41 %, Coil -44 %, [[kachinsky-anvil|Blunderbuss]] -48 %
+- lost clearly: [[kachinsky-anvil|Bulkhead]] -51 %, [[kachinsky-anvil|Splitter]] -53 %, [[kachinsky-anvil|Brick]] -55 %, [[kachinsky-spark|Vault]] -55 %, Howitzer -60 %, [[kachinsky-anvil|Mallet]] -62 %, [[kachinsky-spark|Piston]] -66 %, [[kachinsky-anvil|Barrage]] -67 %, [[kachinsky-anvil|Morningstar]] -69 %, [[kachinsky-anvil|Slab]] -70 %, [[kachinsky-anvil|Millstone]] -75 %, [[kachinsky-anvil|Bigbore]] -77 %, Longarm -77 %, [[kachinsky-anvil|Stakegun]] -78 %, [[kachinsky-anvil|Canopy]] -82 %
+- lost, cannot hit it: [[kachinsky-spark|Skimmer]] -100 %, [[kachinsky-spark|Bomber]] -100 %, [[kachinsky-spark|Swatter]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Gunship]] -100 %, Farshot -100 %, [[kachinsky-anvil|Flagship]] -100 %, [[kachinsky-spark|Lancet]] -100 %
 
 **Similar units**
 
-Of the same company and near in cost: Sail, Squall, Plumb, Coil.
+Of the same company and near in cost: Farshot, Squall, Sniper, Coil.
 
-### Auger
+### Piercer
 
-Auger is a [[kachinsky-rules|light]] ground unit of Longview. Its role: armour-piercing gun. One machine costs 130 ore. It shoots from up to 8 m away and hits only the ground, and hurts [[kachinsky-rules|heavy]] machines most.
+Piercer is a [[kachinsky-rules|light]] ground unit of Longview. Its role: armour-piercing gun. One machine costs 130 ore. It shoots from up to 8 m away and hits only the ground, and hurts [[kachinsky-rules|heavy]] machines most.
 
-**Good against:** [[kachinsky-anvil|Girder]], [[kachinsky-anvil|Derrick]], [[kachinsky-anvil|Sledge]], [[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Bumper]], [[kachinsky-anvil|Millstone]].
+**Good against:** [[kachinsky-anvil|Bulkhead]], [[kachinsky-anvil|Skywall]], [[kachinsky-anvil|Splitter]], [[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Shover]], [[kachinsky-anvil|Millstone]].
 
-**Weak against:** [[kachinsky-spark|Fuse]], [[kachinsky-spark|Burr]], Pelter, [[kachinsky-spark|Chisel]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Rake]].
+**Weak against:** [[kachinsky-spark|Fuse]], [[kachinsky-spark|Burr]], Pelter, [[kachinsky-spark|Chisel]], [[kachinsky-spark|Riveter]], [[kachinsky-anvil|Blunderbuss]].
 
-| Value | Auger |
+| Value | Piercer |
 | --- | --- |
 | Role | armour-piercing gun |
 | Company | Longview |
@@ -730,7 +734,7 @@ Auger is a [[kachinsky-rules|light]] ground unit of Longview. Its role: armour-p
 
 **How to use it well**
 
-It has the hardest normal shot against heavy machines, and it takes more than others of its kind. Awl does the same job for less ore, but against the giant [[kachinsky-anvil|Millstone]] this one is better. It shoots slowly and one target at a time, so swarms and light fighters beat it. Put something in front that stops them.
+It has the hardest normal shot against heavy machines, and it takes more than others of its kind. Skewer does the same job for less ore, but against the giant [[kachinsky-anvil|Millstone]] this one is better. It shoots slowly and one target at a time, so swarms and light fighters beat it. Put something in front that stops them.
 
 **With ranks and upgrades**
 
@@ -753,16 +757,16 @@ In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[ka
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-anvil|Girder]] +86 %, [[kachinsky-anvil|Derrick]] +84 %, [[kachinsky-anvil|Sledge]] +75 %, [[kachinsky-anvil|Mallet]] +71 %, [[kachinsky-anvil|Bumper]] +66 %, [[kachinsky-anvil|Millstone]] +63 %, Gantry +56 %, [[kachinsky-anvil|Rampart]] +50 %
-- won narrowly: [[kachinsky-spark|Piston]] +49 %, [[kachinsky-anvil|Stamper]] +48 %, [[kachinsky-anvil|Slab]] +46 %, [[kachinsky-anvil|Canopy]] +45 %, Press +38 %, [[kachinsky-anvil|Brick]] +35 %, Plumb +34 %, [[kachinsky-anvil|Flail]] +30 %, [[kachinsky-anvil|Anchor]] +28 %
-- even: Lobber +8 %, [[kachinsky-anvil|Trivet]] +7 %, Sieve +5 %, Awl 0 %, [[kachinsky-spark|Squib]] -10 %
-- lost narrowly: Squall -12 %, Tripod -28 %, [[kachinsky-spark|Grinder]] -45 %, Mast -45 %, Bobbin -45 %, [[kachinsky-anvil|Thistle]] -47 %
-- lost clearly: [[kachinsky-anvil|Pick]] -53 %, [[kachinsky-spark|Clamp]] -54 %, [[kachinsky-spark|Vault]] -57 %, Resin -58 %, Coil -60 %, [[kachinsky-spark|Nail]] -62 %, [[kachinsky-anvil|Bolt]] -63 %, Dowel -63 %, [[kachinsky-spark|Tether]] -63 %, [[kachinsky-spark|Dash]] -64 %, [[kachinsky-spark|Shears]] -65 %, [[kachinsky-spark|Cinder]] -65 %, [[kachinsky-anvil|Rake]] -67 %, [[kachinsky-spark|Tack]] -67 %, [[kachinsky-spark|Chisel]] -69 %, Pelter -74 %, [[kachinsky-spark|Burr]] -76 %, [[kachinsky-spark|Fuse]] -76 %
-- lost, cannot hit it: [[kachinsky-spark|Flit]] -100 %, [[kachinsky-spark|Kettle]] -100 %, [[kachinsky-spark|Vane]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Caisson]] -100 %, Sail -100 %, [[kachinsky-anvil|Mainspring]] -100 %, [[kachinsky-spark|Lancet]] -100 %
+- won clearly: [[kachinsky-anvil|Bulkhead]] +86 %, [[kachinsky-anvil|Skywall]] +84 %, [[kachinsky-anvil|Splitter]] +75 %, [[kachinsky-anvil|Mallet]] +71 %, [[kachinsky-anvil|Shover]] +66 %, [[kachinsky-anvil|Millstone]] +63 %, Longarm +56 %, [[kachinsky-anvil|Pillbox]] +50 %
+- won narrowly: [[kachinsky-spark|Piston]] +49 %, [[kachinsky-anvil|Barrage]] +48 %, [[kachinsky-anvil|Slab]] +46 %, [[kachinsky-anvil|Canopy]] +45 %, Howitzer +38 %, [[kachinsky-anvil|Brick]] +35 %, Sniper +34 %, [[kachinsky-anvil|Morningstar]] +30 %, [[kachinsky-anvil|Bigbore]] +28 %
+- even: Catapult +8 %, [[kachinsky-anvil|Stakegun]] +7 %, Hailstorm +5 %, Skewer 0 %, [[kachinsky-spark|Keg]] -10 %
+- lost narrowly: Squall -12 %, Tripod -28 %, [[kachinsky-spark|Sprayer]] -45 %, Beacon -45 %, Reeler -45 %, [[kachinsky-anvil|Fowler]] -47 %
+- lost clearly: [[kachinsky-anvil|Pickaxe]] -53 %, [[kachinsky-spark|Clamp]] -54 %, [[kachinsky-spark|Vault]] -57 %, Resin -58 %, Coil -60 %, [[kachinsky-spark|Nail]] -62 %, [[kachinsky-anvil|Carbine]] -63 %, Dodger -63 %, [[kachinsky-spark|Tether]] -63 %, [[kachinsky-spark|Dash]] -64 %, [[kachinsky-spark|Shears]] -65 %, [[kachinsky-spark|Pogo]] -65 %, [[kachinsky-anvil|Blunderbuss]] -67 %, [[kachinsky-spark|Riveter]] -67 %, [[kachinsky-spark|Chisel]] -69 %, Pelter -74 %, [[kachinsky-spark|Burr]] -76 %, [[kachinsky-spark|Fuse]] -76 %
+- lost, cannot hit it: [[kachinsky-spark|Skimmer]] -100 %, [[kachinsky-spark|Bomber]] -100 %, [[kachinsky-spark|Swatter]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Gunship]] -100 %, Farshot -100 %, [[kachinsky-anvil|Flagship]] -100 %, [[kachinsky-spark|Lancet]] -100 %
 
 **Similar units**
 
-Of the same company and near in cost: Lobber, Solder, Dynamo, Plumb.
+Of the same company and near in cost: Catapult, Solder, Dynamo, Sniper.
 
 ### Dynamo
 
@@ -809,15 +813,15 @@ No opponent of a run brings it.
 
 **Similar units**
 
-Of the same company and near in cost: Lobber, Solder, Auger, Plumb.
+Of the same company and near in cost: Catapult, Solder, Piercer, Sniper.
 
 ### Coil
 
 Coil is a [[kachinsky-rules|light]] ground unit of Longview. Its role: stuns a group on command. One machine costs 140 ore. It shoots from up to 6 m away and hits ground and air. Its [[kachinsky-rules|ability]] is Shock Snare (V).
 
-**Good against:** [[kachinsky-spark|Lancet]], Tripod, [[kachinsky-spark|Flit]], [[kachinsky-anvil|Thistle]], Awl, Auger.
+**Good against:** [[kachinsky-spark|Lancet]], Tripod, [[kachinsky-spark|Skimmer]], [[kachinsky-anvil|Fowler]], Skewer, Piercer.
 
-**Weak against:** [[kachinsky-spark|Burr]], [[kachinsky-spark|Fuse]], Pelter, [[kachinsky-anvil|Slab]], [[kachinsky-spark|Cinder]], [[kachinsky-anvil|Mallet]].
+**Weak against:** [[kachinsky-spark|Burr]], [[kachinsky-spark|Fuse]], Pelter, [[kachinsky-anvil|Slab]], [[kachinsky-spark|Pogo]], [[kachinsky-anvil|Mallet]].
 
 | Value | Coil |
 | --- | --- |
@@ -871,25 +875,25 @@ In a run these opponents may bring it: [[kachinsky-opponents|Relay Office]], [[k
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-spark|Lancet]] +82 %, Tripod +71 %, [[kachinsky-spark|Flit]] +69 %, [[kachinsky-anvil|Thistle]] +65 %, Awl +65 %, Auger +60 %, [[kachinsky-anvil|Caisson]] +59 %, [[kachinsky-anvil|Derrick]] +58 %, Squall +56 %, [[kachinsky-spark|Vault]] +54 %, Lobber +51 %, [[kachinsky-anvil|Sledge]] +50 %, [[kachinsky-spark|Tether]] +50 %
-- won narrowly: [[kachinsky-spark|Kettle]] +48 %, [[kachinsky-anvil|Bumper]] +47 %, Dowel +46 %, [[kachinsky-spark|Vane]] +45 %, [[kachinsky-spark|Nail]] +44 %, [[kachinsky-spark|Sickle]] +44 %, Sieve +44 %, Gantry +40 %, Press +38 %, [[kachinsky-anvil|Millstone]] +35 %, Plumb +35 %, [[kachinsky-anvil|Rampart]] +33 %, [[kachinsky-anvil|Bolt]] +32 %, Mast +31 %, [[kachinsky-spark|Grinder]] +28 %, Resin +28 %, Bobbin +26 %, [[kachinsky-anvil|Stamper]] +24 %, [[kachinsky-anvil|Pick]] +23 %, [[kachinsky-anvil|Flail]] +21 %, [[kachinsky-spark|Dash]] +17 %, [[kachinsky-anvil|Brick]] +15 %, [[kachinsky-spark|Squib]] +15 %, [[kachinsky-anvil|Girder]] +13 %, [[kachinsky-anvil|Trivet]] +12 %
-- even: [[kachinsky-spark|Tack]] +10 %, Sail +9 %, [[kachinsky-anvil|Rake]] +3 %, [[kachinsky-spark|Shears]] +2 %
-- lost narrowly: [[kachinsky-anvil|Mainspring]] -11 %, [[kachinsky-anvil|Anchor]] -12 %, [[kachinsky-spark|Clamp]] -13 %, [[kachinsky-spark|Piston]] -15 %, [[kachinsky-anvil|Canopy]] -23 %, [[kachinsky-spark|Chisel]] -25 %, [[kachinsky-anvil|Mallet]] -26 %, [[kachinsky-spark|Cinder]] -35 %, [[kachinsky-anvil|Slab]] -42 %, Pelter -49 %
+- won clearly: [[kachinsky-spark|Lancet]] +82 %, Tripod +71 %, [[kachinsky-spark|Skimmer]] +69 %, [[kachinsky-anvil|Fowler]] +65 %, Skewer +65 %, Piercer +60 %, [[kachinsky-anvil|Gunship]] +59 %, [[kachinsky-anvil|Skywall]] +58 %, Squall +56 %, [[kachinsky-spark|Vault]] +54 %, Catapult +51 %, [[kachinsky-anvil|Splitter]] +50 %, [[kachinsky-spark|Tether]] +50 %
+- won narrowly: [[kachinsky-spark|Bomber]] +48 %, [[kachinsky-anvil|Shover]] +47 %, Dodger +46 %, [[kachinsky-spark|Swatter]] +45 %, [[kachinsky-spark|Nail]] +44 %, [[kachinsky-spark|Sickle]] +44 %, Hailstorm +44 %, Longarm +40 %, Howitzer +38 %, [[kachinsky-anvil|Millstone]] +35 %, Sniper +35 %, [[kachinsky-anvil|Pillbox]] +33 %, [[kachinsky-anvil|Carbine]] +32 %, Beacon +31 %, [[kachinsky-spark|Sprayer]] +28 %, Resin +28 %, Reeler +26 %, [[kachinsky-anvil|Barrage]] +24 %, [[kachinsky-anvil|Pickaxe]] +23 %, [[kachinsky-anvil|Morningstar]] +21 %, [[kachinsky-spark|Dash]] +17 %, [[kachinsky-anvil|Brick]] +15 %, [[kachinsky-spark|Keg]] +15 %, [[kachinsky-anvil|Bulkhead]] +13 %, [[kachinsky-anvil|Stakegun]] +12 %
+- even: [[kachinsky-spark|Riveter]] +10 %, Farshot +9 %, [[kachinsky-anvil|Blunderbuss]] +3 %, [[kachinsky-spark|Shears]] +2 %
+- lost narrowly: [[kachinsky-anvil|Flagship]] -11 %, [[kachinsky-anvil|Bigbore]] -12 %, [[kachinsky-spark|Clamp]] -13 %, [[kachinsky-spark|Piston]] -15 %, [[kachinsky-anvil|Canopy]] -23 %, [[kachinsky-spark|Chisel]] -25 %, [[kachinsky-anvil|Mallet]] -26 %, [[kachinsky-spark|Pogo]] -35 %, [[kachinsky-anvil|Slab]] -42 %, Pelter -49 %
 - lost clearly: [[kachinsky-spark|Fuse]] -55 %, [[kachinsky-spark|Burr]] -59 %
 
 **Similar units**
 
-Of the same company and near in cost: Plumb, Bobbin, Lobber, Solder.
+Of the same company and near in cost: Sniper, Reeler, Catapult, Solder.
 
-### Sail
+### Farshot
 
-Sail is a [[kachinsky-rules|light]] [[kachinsky-rules|flyer]] of Longview. Its role: flyer that shoots from far away. One machine costs 150 ore. It shoots from up to 8 m away and hits ground and air.
+Farshot is a [[kachinsky-rules|light]] [[kachinsky-rules|flyer]] of Longview. Its role: flyer that shoots from far away. One machine costs 150 ore. It shoots from up to 8 m away and hits ground and air.
 
-**Good against:** Plumb, [[kachinsky-anvil|Caisson]], Mast, [[kachinsky-spark|Flit]], Squall, Resin.
+**Good against:** Sniper, [[kachinsky-anvil|Gunship]], Beacon, [[kachinsky-spark|Skimmer]], Squall, Resin.
 
-**Weak against:** [[kachinsky-anvil|Thistle]], [[kachinsky-spark|Vane]], Pelter, [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Mainspring]], [[kachinsky-spark|Tack]].
+**Weak against:** [[kachinsky-anvil|Fowler]], [[kachinsky-spark|Swatter]], Pelter, [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Flagship]], [[kachinsky-spark|Riveter]].
 
-| Value | Sail |
+| Value | Farshot |
 | --- | --- |
 | Role | flyer that shoots from far away |
 | Company | Longview |
@@ -912,7 +916,7 @@ Sail is a [[kachinsky-rules|light]] [[kachinsky-rules|flyer]] of Longview. Its r
 
 **How to use it well**
 
-Use its reach and fly over walls or beside the floor where nobody can follow, and hit those who cannot shoot up. Guns against air and the air fighter [[kachinsky-spark|Vane]] beat it. Move back while it reloads.
+Use its reach and fly over walls and [[kachinsky-fields|chasms]] or beside the floor where nobody can follow, and hit those who cannot shoot up. Guns against air and the air fighter [[kachinsky-spark|Swatter]] beat it. Move back while it reloads.
 
 **With ranks and upgrades**
 
@@ -935,26 +939,26 @@ In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[ka
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won, it cannot hit back: [[kachinsky-spark|Burr]] +100 %, [[kachinsky-spark|Dash]] +100 %, [[kachinsky-spark|Kettle]] +100 %, [[kachinsky-anvil|Slab]] +100 %, [[kachinsky-anvil|Rake]] +100 %, Awl +100 %, Lobber +100 %, [[kachinsky-spark|Fuse]] +100 %, [[kachinsky-spark|Chisel]] +100 %, [[kachinsky-spark|Clamp]] +100 %, [[kachinsky-spark|Sickle]] +100 %, [[kachinsky-spark|Piston]] +100 %, [[kachinsky-spark|Grinder]] +100 %, [[kachinsky-spark|Shears]] +100 %, [[kachinsky-spark|Cinder]] +100 %, [[kachinsky-anvil|Mallet]] +100 %, [[kachinsky-anvil|Pick]] +100 %, [[kachinsky-anvil|Girder]] +100 %, [[kachinsky-anvil|Bumper]] +100 %, [[kachinsky-anvil|Flail]] +100 %, [[kachinsky-anvil|Canopy]] +100 %, [[kachinsky-anvil|Sledge]] +100 %, [[kachinsky-anvil|Brick]] +100 %, [[kachinsky-anvil|Millstone]] +100 %, Sieve +100 %, Auger +100 %, Press +100 %, Tripod +100 %, Bobbin +100 %, [[kachinsky-anvil|Trivet]] +100 %, [[kachinsky-anvil|Stamper]] +100 %, [[kachinsky-spark|Squib]] +100 %, [[kachinsky-spark|Lancet]] +100 %, [[kachinsky-spark|Tether]] +100 %
-- won clearly: Plumb +68 %, [[kachinsky-anvil|Caisson]] +50 %
-- won narrowly: Mast +41 %, [[kachinsky-spark|Flit]] +37 %, Squall +34 %, Resin +25 %
-- even: [[kachinsky-spark|Nail]] -2 %, [[kachinsky-anvil|Rampart]] -3 %, Coil -9 %, [[kachinsky-anvil|Bolt]] -10 %
-- lost narrowly: Gantry -15 %, Dowel -18 %, [[kachinsky-spark|Vault]] -29 %, [[kachinsky-anvil|Derrick]] -42 %, [[kachinsky-spark|Tack]] -43 %, [[kachinsky-anvil|Mainspring]] -43 %, [[kachinsky-anvil|Anchor]] -48 %
-- lost clearly: Pelter -52 %, [[kachinsky-spark|Vane]] -52 %, [[kachinsky-anvil|Thistle]] -68 %
+- won, it cannot hit back: [[kachinsky-spark|Burr]] +100 %, [[kachinsky-spark|Dash]] +100 %, [[kachinsky-spark|Bomber]] +100 %, [[kachinsky-anvil|Slab]] +100 %, [[kachinsky-anvil|Blunderbuss]] +100 %, Skewer +100 %, Catapult +100 %, [[kachinsky-spark|Fuse]] +100 %, [[kachinsky-spark|Chisel]] +100 %, [[kachinsky-spark|Clamp]] +100 %, [[kachinsky-spark|Sickle]] +100 %, [[kachinsky-spark|Piston]] +100 %, [[kachinsky-spark|Sprayer]] +100 %, [[kachinsky-spark|Shears]] +100 %, [[kachinsky-spark|Pogo]] +100 %, [[kachinsky-anvil|Mallet]] +100 %, [[kachinsky-anvil|Pickaxe]] +100 %, [[kachinsky-anvil|Bulkhead]] +100 %, [[kachinsky-anvil|Shover]] +100 %, [[kachinsky-anvil|Morningstar]] +100 %, [[kachinsky-anvil|Canopy]] +100 %, [[kachinsky-anvil|Splitter]] +100 %, [[kachinsky-anvil|Brick]] +100 %, [[kachinsky-anvil|Millstone]] +100 %, Hailstorm +100 %, Piercer +100 %, Howitzer +100 %, Tripod +100 %, Reeler +100 %, [[kachinsky-anvil|Stakegun]] +100 %, [[kachinsky-anvil|Barrage]] +100 %, [[kachinsky-spark|Keg]] +100 %, [[kachinsky-spark|Lancet]] +100 %, [[kachinsky-spark|Tether]] +100 %
+- won clearly: Sniper +68 %, [[kachinsky-anvil|Gunship]] +50 %
+- won narrowly: Beacon +41 %, [[kachinsky-spark|Skimmer]] +37 %, Squall +34 %, Resin +25 %
+- even: [[kachinsky-spark|Nail]] -2 %, [[kachinsky-anvil|Pillbox]] -3 %, Coil -9 %, [[kachinsky-anvil|Carbine]] -10 %
+- lost narrowly: Longarm -15 %, Dodger -18 %, [[kachinsky-spark|Vault]] -29 %, [[kachinsky-anvil|Skywall]] -42 %, [[kachinsky-spark|Riveter]] -43 %, [[kachinsky-anvil|Flagship]] -43 %, [[kachinsky-anvil|Bigbore]] -48 %
+- lost clearly: Pelter -52 %, [[kachinsky-spark|Swatter]] -52 %, [[kachinsky-anvil|Fowler]] -68 %
 
 **Similar units**
 
-Of the same company and near in cost: Sieve, Squall, Plumb, Coil.
+Of the same company and near in cost: Hailstorm, Squall, Sniper, Coil.
 
-### Press
+### Howitzer
 
-Press is a [[kachinsky-rules|heavy]] ground unit of Longview. Its role: slow armoured siege gun. One machine costs 200 ore. It shoots from up to 9 m away and hits only the ground, with [[kachinsky-rules|splash]].
+Howitzer is a [[kachinsky-rules|heavy]] ground unit of Longview. Its role: slow armoured siege gun. One machine costs 200 ore. It shoots from up to 9 m away and hits only the ground, with [[kachinsky-rules|splash]].
 
-**Good against:** [[kachinsky-spark|Squib]], [[kachinsky-spark|Fuse]], Plumb, [[kachinsky-spark|Grinder]], [[kachinsky-spark|Chisel]], Sieve.
+**Good against:** [[kachinsky-spark|Keg]], [[kachinsky-spark|Fuse]], Sniper, [[kachinsky-spark|Sprayer]], [[kachinsky-spark|Chisel]], Hailstorm.
 
-**Weak against:** [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Canopy]], Gantry, [[kachinsky-anvil|Sledge]], [[kachinsky-anvil|Millstone]], Coil.
+**Weak against:** [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Canopy]], Longarm, [[kachinsky-anvil|Splitter]], [[kachinsky-anvil|Millstone]], Coil.
 
-| Value | Press |
+| Value | Howitzer |
 | --- | --- |
 | Role | slow armoured siege gun |
 | Company | Longview |
@@ -978,7 +982,7 @@ Press is a [[kachinsky-rules|heavy]] ground unit of Longview. Its role: slow arm
 
 **How to use it well**
 
-A siege gun with armour: it stands more than the lighter siege guns and hits groups from far away. It is very slow and stops long before each shot, so bring it into place before the fight begins. It beats swarms, but [[kachinsky-anvil|Anchor]], Gantry, [[kachinsky-anvil|Sledge]] and [[kachinsky-anvil|Canopy]] are too strong for it.
+A siege gun with armour: it stands more than the lighter siege guns and hits groups from far away. It is very slow and stops long before each shot, so bring it into place before the fight begins. It beats swarms, but [[kachinsky-anvil|Bigbore]], Longarm, [[kachinsky-anvil|Splitter]] and [[kachinsky-anvil|Canopy]] are too strong for it.
 
 **With ranks and upgrades**
 
@@ -1001,26 +1005,26 @@ In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[ka
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-spark|Squib]] +72 %, [[kachinsky-spark|Fuse]] +71 %, Plumb +63 %, [[kachinsky-spark|Grinder]] +61 %, [[kachinsky-spark|Chisel]] +60 %, Sieve +60 %, Tripod +60 %, Mast +58 %, [[kachinsky-anvil|Thistle]] +57 %, [[kachinsky-anvil|Pick]] +56 %, [[kachinsky-spark|Dash]] +53 %
-- won narrowly: [[kachinsky-spark|Tether]] +48 %, Pelter +43 %, Lobber +40 %, [[kachinsky-anvil|Bumper]] +38 %, [[kachinsky-spark|Burr]] +36 %, Resin +35 %, [[kachinsky-spark|Nail]] +34 %, [[kachinsky-spark|Clamp]] +32 %, Dowel +30 %, Bobbin +30 %, [[kachinsky-anvil|Mallet]] +27 %, [[kachinsky-anvil|Derrick]] +20 %, [[kachinsky-anvil|Girder]] +19 %, Squall +19 %, [[kachinsky-anvil|Rake]] +18 %, Awl +18 %, [[kachinsky-spark|Cinder]] +13 %
-- even: [[kachinsky-anvil|Bolt]] +4 %, [[kachinsky-anvil|Rampart]] -4 %, [[kachinsky-spark|Piston]] -9 %
-- lost narrowly: [[kachinsky-anvil|Trivet]] -15 %, [[kachinsky-spark|Shears]] -16 %, [[kachinsky-anvil|Brick]] -17 %, [[kachinsky-anvil|Flail]] -23 %, [[kachinsky-spark|Tack]] -25 %, [[kachinsky-spark|Vault]] -27 %, [[kachinsky-anvil|Stamper]] -28 %, [[kachinsky-anvil|Slab]] -29 %, Auger -38 %, Coil -38 %, [[kachinsky-anvil|Millstone]] -44 %
-- lost clearly: [[kachinsky-anvil|Sledge]] -50 %, Gantry -53 %, [[kachinsky-anvil|Canopy]] -62 %, [[kachinsky-anvil|Anchor]] -72 %
-- lost, cannot hit it: [[kachinsky-spark|Flit]] -100 %, [[kachinsky-spark|Kettle]] -100 %, [[kachinsky-spark|Vane]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Caisson]] -100 %, Sail -100 %, [[kachinsky-anvil|Mainspring]] -100 %, [[kachinsky-spark|Lancet]] -100 %
+- won clearly: [[kachinsky-spark|Keg]] +72 %, [[kachinsky-spark|Fuse]] +71 %, Sniper +63 %, [[kachinsky-spark|Sprayer]] +61 %, [[kachinsky-spark|Chisel]] +60 %, Hailstorm +60 %, Tripod +60 %, Beacon +58 %, [[kachinsky-anvil|Fowler]] +57 %, [[kachinsky-anvil|Pickaxe]] +56 %, [[kachinsky-spark|Dash]] +53 %
+- won narrowly: [[kachinsky-spark|Tether]] +48 %, Pelter +43 %, Catapult +40 %, [[kachinsky-anvil|Shover]] +38 %, [[kachinsky-spark|Burr]] +36 %, Resin +35 %, [[kachinsky-spark|Nail]] +34 %, [[kachinsky-spark|Clamp]] +32 %, Dodger +30 %, Reeler +30 %, [[kachinsky-anvil|Mallet]] +27 %, [[kachinsky-anvil|Skywall]] +20 %, [[kachinsky-anvil|Bulkhead]] +19 %, Squall +19 %, [[kachinsky-anvil|Blunderbuss]] +18 %, Skewer +18 %, [[kachinsky-spark|Pogo]] +13 %
+- even: [[kachinsky-anvil|Carbine]] +4 %, [[kachinsky-anvil|Pillbox]] -4 %, [[kachinsky-spark|Piston]] -9 %
+- lost narrowly: [[kachinsky-anvil|Stakegun]] -15 %, [[kachinsky-spark|Shears]] -16 %, [[kachinsky-anvil|Brick]] -17 %, [[kachinsky-anvil|Morningstar]] -23 %, [[kachinsky-spark|Riveter]] -25 %, [[kachinsky-spark|Vault]] -27 %, [[kachinsky-anvil|Barrage]] -28 %, [[kachinsky-anvil|Slab]] -29 %, Piercer -38 %, Coil -38 %, [[kachinsky-anvil|Millstone]] -44 %
+- lost clearly: [[kachinsky-anvil|Splitter]] -50 %, Longarm -53 %, [[kachinsky-anvil|Canopy]] -62 %, [[kachinsky-anvil|Bigbore]] -72 %
+- lost, cannot hit it: [[kachinsky-spark|Skimmer]] -100 %, [[kachinsky-spark|Bomber]] -100 %, [[kachinsky-spark|Swatter]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Gunship]] -100 %, Farshot -100 %, [[kachinsky-anvil|Flagship]] -100 %, [[kachinsky-spark|Lancet]] -100 %
 
 **Similar units**
 
-Of the same company and near in cost: Tripod, Sieve, Sail, Squall.
+Of the same company and near in cost: Tripod, Hailstorm, Farshot, Squall.
 
-### Gantry
+### Longarm
 
-Gantry is a [[kachinsky-rules|heavy]] ground unit of Longview. Its role: late colossus with enormous reach. One machine costs 260 ore. It shoots from up to 11 m away and hits ground and air, with [[kachinsky-rules|splash]].
+Longarm is a [[kachinsky-rules|heavy]] ground unit of Longview. Its role: late colossus with enormous reach. One machine costs 260 ore. It shoots from up to 11 m away and hits ground and air, with [[kachinsky-rules|splash]].
 
-**Good against:** [[kachinsky-spark|Tether]], [[kachinsky-spark|Flit]], [[kachinsky-spark|Sickle]], Sieve, [[kachinsky-spark|Dash]], Lobber.
+**Good against:** [[kachinsky-spark|Tether]], [[kachinsky-spark|Skimmer]], [[kachinsky-spark|Sickle]], Hailstorm, [[kachinsky-spark|Dash]], Catapult.
 
-**Weak against:** Auger, [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Sledge]], [[kachinsky-spark|Piston]], [[kachinsky-anvil|Slab]], Coil.
+**Weak against:** Piercer, [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Splitter]], [[kachinsky-spark|Piston]], [[kachinsky-anvil|Slab]], Coil.
 
-| Value | Gantry |
+| Value | Longarm |
 | --- | --- |
 | Role | late colossus with enormous reach |
 | Company | Longview |
@@ -1044,7 +1048,7 @@ Gantry is a [[kachinsky-rules|heavy]] ground unit of Longview. Its role: late co
 
 **How to use it well**
 
-No gun reaches further than this one, and it hits ground and air. It belongs to the late part of a battle. It beats flyers and other long guns such as Sieve, Lobber and Press, and its small [[kachinsky-rules|splash]] tears holes into swarms that come in a dense crowd. Weapons against heavy machines such as Auger and Awl beat it, and so do tough fighters that reach it: [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Slab]], [[kachinsky-spark|Piston]] and [[kachinsky-anvil|Sledge]]. Guard it with a front line, it is too expensive to lose.
+No gun reaches further than this one, and it hits ground and air. It belongs to the late part of a battle. It beats flyers and other long guns such as Hailstorm, Catapult and Howitzer, and its small [[kachinsky-rules|splash]] tears holes into swarms that come in a dense crowd. Weapons against heavy machines such as Piercer and Skewer beat it, and so do tough fighters that reach it: [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Slab]], [[kachinsky-spark|Piston]] and [[kachinsky-anvil|Splitter]]. Guard it with a front line, it is too expensive to lose.
 
 **With ranks and upgrades**
 
@@ -1067,23 +1071,23 @@ In a run these opponents may bring it: [[kachinsky-opponents|The Marksman]].
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-spark|Tether]] +90 %, [[kachinsky-spark|Flit]] +87 %, [[kachinsky-spark|Sickle]] +80 %, Sieve +77 %, [[kachinsky-spark|Dash]] +75 %, Lobber +74 %, [[kachinsky-spark|Squib]] +73 %, [[kachinsky-spark|Grinder]] +69 %, [[kachinsky-spark|Burr]] +67 %, Bobbin +66 %, [[kachinsky-spark|Vane]] +62 %, Resin +62 %, Plumb +61 %, [[kachinsky-anvil|Derrick]] +59 %, [[kachinsky-anvil|Rake]] +58 %, Dowel +58 %, Mast +56 %, [[kachinsky-anvil|Thistle]] +55 %, [[kachinsky-spark|Fuse]] +55 %, [[kachinsky-spark|Nail]] +55 %, Squall +54 %, [[kachinsky-anvil|Girder]] +53 %, Press +53 %, [[kachinsky-anvil|Bumper]] +52 %
-- won narrowly: [[kachinsky-anvil|Mallet]] +48 %, [[kachinsky-spark|Kettle]] +47 %, [[kachinsky-anvil|Stamper]] +46 %, Tripod +45 %, [[kachinsky-anvil|Caisson]] +44 %, [[kachinsky-anvil|Flail]] +36 %, [[kachinsky-anvil|Bolt]] +35 %, [[kachinsky-spark|Shears]] +30 %, [[kachinsky-anvil|Brick]] +28 %, [[kachinsky-anvil|Millstone]] +25 %, [[kachinsky-spark|Cinder]] +24 %, [[kachinsky-anvil|Trivet]] +21 %, [[kachinsky-spark|Chisel]] +17 %, [[kachinsky-spark|Tack]] +17 %, [[kachinsky-spark|Clamp]] +16 %, Sail +15 %
-- even: [[kachinsky-spark|Vault]] +2 %, [[kachinsky-anvil|Pick]] -1 %, [[kachinsky-spark|Lancet]] -4 %, [[kachinsky-anvil|Rampart]] -9 %
-- lost narrowly: Pelter -12 %, Awl -16 %, [[kachinsky-anvil|Mainspring]] -20 %, [[kachinsky-anvil|Anchor]] -21 %, Coil -40 %, [[kachinsky-anvil|Slab]] -42 %, [[kachinsky-spark|Piston]] -43 %
-- lost clearly: [[kachinsky-anvil|Sledge]] -51 %, [[kachinsky-anvil|Canopy]] -53 %, Auger -56 %
+- won clearly: [[kachinsky-spark|Tether]] +90 %, [[kachinsky-spark|Skimmer]] +87 %, [[kachinsky-spark|Sickle]] +80 %, Hailstorm +77 %, [[kachinsky-spark|Dash]] +75 %, Catapult +74 %, [[kachinsky-spark|Keg]] +73 %, [[kachinsky-spark|Sprayer]] +69 %, [[kachinsky-spark|Burr]] +67 %, Reeler +66 %, [[kachinsky-spark|Swatter]] +62 %, Resin +62 %, Sniper +61 %, [[kachinsky-anvil|Skywall]] +59 %, [[kachinsky-anvil|Blunderbuss]] +58 %, Dodger +58 %, Beacon +56 %, [[kachinsky-anvil|Fowler]] +55 %, [[kachinsky-spark|Fuse]] +55 %, [[kachinsky-spark|Nail]] +55 %, Squall +54 %, [[kachinsky-anvil|Bulkhead]] +53 %, Howitzer +53 %, [[kachinsky-anvil|Shover]] +52 %
+- won narrowly: [[kachinsky-anvil|Mallet]] +48 %, [[kachinsky-spark|Bomber]] +47 %, [[kachinsky-anvil|Barrage]] +46 %, Tripod +45 %, [[kachinsky-anvil|Gunship]] +44 %, [[kachinsky-anvil|Morningstar]] +36 %, [[kachinsky-anvil|Carbine]] +35 %, [[kachinsky-spark|Shears]] +30 %, [[kachinsky-anvil|Brick]] +28 %, [[kachinsky-anvil|Millstone]] +25 %, [[kachinsky-spark|Pogo]] +24 %, [[kachinsky-anvil|Stakegun]] +21 %, [[kachinsky-spark|Chisel]] +17 %, [[kachinsky-spark|Riveter]] +17 %, [[kachinsky-spark|Clamp]] +16 %, Farshot +15 %
+- even: [[kachinsky-spark|Vault]] +2 %, [[kachinsky-anvil|Pickaxe]] -1 %, [[kachinsky-spark|Lancet]] -4 %, [[kachinsky-anvil|Pillbox]] -9 %
+- lost narrowly: Pelter -12 %, Skewer -16 %, [[kachinsky-anvil|Flagship]] -20 %, [[kachinsky-anvil|Bigbore]] -21 %, Coil -40 %, [[kachinsky-anvil|Slab]] -42 %, [[kachinsky-spark|Piston]] -43 %
+- lost clearly: [[kachinsky-anvil|Splitter]] -51 %, [[kachinsky-anvil|Canopy]] -53 %, Piercer -56 %
 
 **Similar units**
 
-Of the same company and near in cost: Press, Tripod, Sieve, Sail.
+Of the same company and near in cost: Howitzer, Tripod, Hailstorm, Farshot.
 
 ### Squall
 
 Squall is a [[kachinsky-rules|light]] ground unit of Longview. Its role: splash against groups, flyers too. One machine costs 150 ore. It shoots from up to 8 m away and hits ground and air, with [[kachinsky-rules|splash]].
 
-**Good against:** [[kachinsky-spark|Lancet]], [[kachinsky-anvil|Pick]], [[kachinsky-spark|Flit]], [[kachinsky-spark|Squib]], Mast, [[kachinsky-spark|Fuse]].
+**Good against:** [[kachinsky-spark|Lancet]], [[kachinsky-anvil|Pickaxe]], [[kachinsky-spark|Skimmer]], [[kachinsky-spark|Keg]], Beacon, [[kachinsky-spark|Fuse]].
 
-**Weak against:** [[kachinsky-anvil|Mainspring]], [[kachinsky-spark|Vault]], [[kachinsky-anvil|Anchor]], Plumb, [[kachinsky-spark|Tack]], Coil.
+**Weak against:** [[kachinsky-anvil|Flagship]], [[kachinsky-spark|Vault]], [[kachinsky-anvil|Bigbore]], Sniper, [[kachinsky-spark|Riveter]], Coil.
 
 | Value | Squall |
 | --- | --- |
@@ -1109,7 +1113,7 @@ Squall is a [[kachinsky-rules|light]] ground unit of Longview. Its role: splash 
 
 **How to use it well**
 
-Keep it behind your front and let groups come to it, on the ground or in the air: no other ordinary unit that reaches flyers has so wide a splash. It clears [[kachinsky-spark|Flit]], [[kachinsky-spark|Lancet]] and [[kachinsky-anvil|Pick]], but it is thin, so [[kachinsky-spark|Tack]], [[kachinsky-spark|Dash]] and big guns such as [[kachinsky-anvil|Anchor]] beat it.
+Keep it behind your front and let groups come to it, on the ground or in the air: no other ordinary unit that reaches flyers has so wide a splash. It clears [[kachinsky-spark|Skimmer]], [[kachinsky-spark|Lancet]] and [[kachinsky-anvil|Pickaxe]], but it is thin, so [[kachinsky-spark|Riveter]], [[kachinsky-spark|Dash]] and big guns such as [[kachinsky-anvil|Bigbore]] beat it.
 
 **With ranks and upgrades**
 
@@ -1132,23 +1136,23 @@ In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]].
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-spark|Lancet]] +80 %, [[kachinsky-anvil|Pick]] +76 %, [[kachinsky-spark|Flit]] +61 %, [[kachinsky-spark|Squib]] +59 %
-- won narrowly: Mast +45 %, [[kachinsky-spark|Fuse]] +44 %, [[kachinsky-spark|Sickle]] +39 %, [[kachinsky-spark|Chisel]] +35 %, [[kachinsky-spark|Burr]] +33 %, Awl +28 %, [[kachinsky-spark|Clamp]] +21 %, [[kachinsky-spark|Grinder]] +20 %, [[kachinsky-spark|Vane]] +18 %, [[kachinsky-spark|Tether]] +18 %, [[kachinsky-anvil|Thistle]] +15 %, [[kachinsky-anvil|Derrick]] +13 %, [[kachinsky-anvil|Sledge]] +13 %, Auger +12 %, Lobber +11 %
-- even: [[kachinsky-spark|Cinder]] +9 %, [[kachinsky-anvil|Bumper]] +4 %, Bobbin +4 %, Resin 0 %, Dowel -1 %, Pelter -9 %
-- lost narrowly: [[kachinsky-spark|Nail]] -12 %, [[kachinsky-anvil|Caisson]] -12 %, [[kachinsky-anvil|Mallet]] -14 %, [[kachinsky-anvil|Girder]] -16 %, Press -19 %, [[kachinsky-anvil|Rake]] -20 %, [[kachinsky-anvil|Flail]] -22 %, [[kachinsky-spark|Dash]] -23 %, [[kachinsky-spark|Piston]] -23 %, Sieve -23 %, Tripod -23 %, [[kachinsky-spark|Kettle]] -26 %, [[kachinsky-spark|Shears]] -26 %, [[kachinsky-anvil|Brick]] -29 %, [[kachinsky-anvil|Trivet]] -30 %, [[kachinsky-anvil|Bolt]] -34 %, Sail -34 %, [[kachinsky-anvil|Canopy]] -35 %, [[kachinsky-anvil|Slab]] -40 %, [[kachinsky-anvil|Rampart]] -43 %, [[kachinsky-anvil|Stamper]] -47 %
-- lost clearly: [[kachinsky-anvil|Millstone]] -53 %, Gantry -54 %, Coil -56 %, [[kachinsky-spark|Tack]] -57 %, Plumb -58 %, [[kachinsky-anvil|Anchor]] -63 %, [[kachinsky-spark|Vault]] -63 %, [[kachinsky-anvil|Mainspring]] -75 %
+- won clearly: [[kachinsky-spark|Lancet]] +80 %, [[kachinsky-anvil|Pickaxe]] +76 %, [[kachinsky-spark|Skimmer]] +61 %, [[kachinsky-spark|Keg]] +59 %
+- won narrowly: Beacon +45 %, [[kachinsky-spark|Fuse]] +44 %, [[kachinsky-spark|Sickle]] +39 %, [[kachinsky-spark|Chisel]] +35 %, [[kachinsky-spark|Burr]] +33 %, Skewer +28 %, [[kachinsky-spark|Clamp]] +21 %, [[kachinsky-spark|Sprayer]] +20 %, [[kachinsky-spark|Swatter]] +18 %, [[kachinsky-spark|Tether]] +18 %, [[kachinsky-anvil|Fowler]] +15 %, [[kachinsky-anvil|Skywall]] +13 %, [[kachinsky-anvil|Splitter]] +13 %, Piercer +12 %, Catapult +11 %
+- even: [[kachinsky-spark|Pogo]] +9 %, [[kachinsky-anvil|Shover]] +4 %, Reeler +4 %, Resin 0 %, Dodger -1 %, Pelter -9 %
+- lost narrowly: [[kachinsky-spark|Nail]] -12 %, [[kachinsky-anvil|Gunship]] -12 %, [[kachinsky-anvil|Mallet]] -14 %, [[kachinsky-anvil|Bulkhead]] -16 %, Howitzer -19 %, [[kachinsky-anvil|Blunderbuss]] -20 %, [[kachinsky-anvil|Morningstar]] -22 %, [[kachinsky-spark|Dash]] -23 %, [[kachinsky-spark|Piston]] -23 %, Hailstorm -23 %, Tripod -23 %, [[kachinsky-spark|Bomber]] -26 %, [[kachinsky-spark|Shears]] -26 %, [[kachinsky-anvil|Brick]] -29 %, [[kachinsky-anvil|Stakegun]] -30 %, [[kachinsky-anvil|Carbine]] -34 %, Farshot -34 %, [[kachinsky-anvil|Canopy]] -35 %, [[kachinsky-anvil|Slab]] -40 %, [[kachinsky-anvil|Pillbox]] -43 %, [[kachinsky-anvil|Barrage]] -47 %
+- lost clearly: [[kachinsky-anvil|Millstone]] -53 %, Longarm -54 %, Coil -56 %, [[kachinsky-spark|Riveter]] -57 %, Sniper -58 %, [[kachinsky-anvil|Bigbore]] -63 %, [[kachinsky-spark|Vault]] -63 %, [[kachinsky-anvil|Flagship]] -75 %
 
 **Similar units**
 
-Of the same company and near in cost: Sieve, Sail, Plumb, Coil.
+Of the same company and near in cost: Hailstorm, Farshot, Sniper, Coil.
 
 ### Tripod
 
 Tripod is a [[kachinsky-rules|light]] ground unit of Longview. Its role: mortar, set up before it fires. One machine costs 170 ore. It shoots from up to 12 m away and hits only the ground, with [[kachinsky-rules|splash]]. Its [[kachinsky-rules|ability]] is Set Up (V). It has to be [[kachinsky-rules|set up]] for 1.6 seconds after every walk before it can shoot, which it does by itself when it stops.
 
-**Good against:** [[kachinsky-anvil|Pick]], [[kachinsky-spark|Chisel]], [[kachinsky-spark|Squib]], [[kachinsky-spark|Fuse]], Dowel, [[kachinsky-anvil|Thistle]].
+**Good against:** [[kachinsky-anvil|Pickaxe]], [[kachinsky-spark|Chisel]], [[kachinsky-spark|Keg]], [[kachinsky-spark|Fuse]], Dodger, [[kachinsky-anvil|Fowler]].
 
-**Weak against:** Coil, [[kachinsky-anvil|Rampart]], Press, [[kachinsky-spark|Dash]], [[kachinsky-anvil|Trivet]], [[kachinsky-anvil|Millstone]].
+**Weak against:** Coil, [[kachinsky-anvil|Pillbox]], Howitzer, [[kachinsky-spark|Dash]], [[kachinsky-anvil|Stakegun]], [[kachinsky-anvil|Millstone]].
 
 | Value | Tripod |
 | --- | --- |
@@ -1177,7 +1181,7 @@ Tripod is a [[kachinsky-rules|light]] ground unit of Longview. Its role: mortar,
 
 **How to use it well**
 
-Bring it to its place before the fight, fix it there with its key (V) and leave it: every walk costs it the time to set up again. It breaks up swarms like [[kachinsky-anvil|Pick]], [[kachinsky-spark|Chisel]] and [[kachinsky-spark|Fuse]] from far away. Whoever gets close wins against it, above all [[kachinsky-anvil|Millstone]], [[kachinsky-anvil|Canopy]] and [[kachinsky-anvil|Rampart]].
+Bring it to its place before the fight, fix it there with its key (V) and leave it: every walk costs it the time to set up again. It breaks up swarms like [[kachinsky-anvil|Pickaxe]], [[kachinsky-spark|Chisel]] and [[kachinsky-spark|Fuse]] from far away. Whoever gets close wins against it, above all [[kachinsky-anvil|Millstone]], [[kachinsky-anvil|Canopy]] and [[kachinsky-anvil|Pillbox]].
 
 **Ability: Set Up**
 
@@ -1204,26 +1208,26 @@ In a run these opponents may bring it: [[kachinsky-opponents|Survey Team]], [[ka
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-anvil|Pick]] +81 %, [[kachinsky-spark|Chisel]] +79 %, [[kachinsky-spark|Squib]] +62 %, [[kachinsky-spark|Fuse]] +60 %, Dowel +57 %
-- won narrowly: [[kachinsky-anvil|Thistle]] +48 %, [[kachinsky-anvil|Derrick]] +47 %, Awl +46 %, [[kachinsky-anvil|Sledge]] +40 %, Pelter +38 %, Sieve +38 %, Auger +28 %, [[kachinsky-spark|Burr]] +24 %, Squall +23 %, [[kachinsky-anvil|Mallet]] +22 %, Mast +21 %, [[kachinsky-anvil|Bumper]] +16 %
-- even: [[kachinsky-spark|Cinder]] +8 %, [[kachinsky-spark|Clamp]] +2 %, [[kachinsky-spark|Tether]] +2 %, Plumb -1 %, [[kachinsky-anvil|Girder]] -2 %, Resin -4 %, [[kachinsky-spark|Grinder]] -5 %, [[kachinsky-spark|Shears]] -7 %
-- lost narrowly: [[kachinsky-spark|Nail]] -20 %, [[kachinsky-anvil|Stamper]] -20 %, [[kachinsky-anvil|Flail]] -22 %, Lobber -24 %, [[kachinsky-spark|Piston]] -28 %, [[kachinsky-anvil|Rake]] -33 %, [[kachinsky-anvil|Slab]] -35 %, [[kachinsky-spark|Tack]] -35 %, [[kachinsky-anvil|Canopy]] -37 %, [[kachinsky-anvil|Bolt]] -38 %, [[kachinsky-anvil|Brick]] -39 %, [[kachinsky-anvil|Anchor]] -40 %, Bobbin -41 %, Gantry -45 %, [[kachinsky-spark|Vault]] -48 %, [[kachinsky-anvil|Millstone]] -49 %
-- lost clearly: [[kachinsky-anvil|Trivet]] -50 %, [[kachinsky-spark|Dash]] -54 %, Press -60 %, [[kachinsky-anvil|Rampart]] -66 %, Coil -71 %
-- lost, cannot hit it: [[kachinsky-spark|Flit]] -100 %, [[kachinsky-spark|Kettle]] -100 %, [[kachinsky-spark|Vane]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Caisson]] -100 %, Sail -100 %, [[kachinsky-anvil|Mainspring]] -100 %, [[kachinsky-spark|Lancet]] -100 %
+- won clearly: [[kachinsky-anvil|Pickaxe]] +81 %, [[kachinsky-spark|Chisel]] +79 %, [[kachinsky-spark|Keg]] +62 %, [[kachinsky-spark|Fuse]] +60 %, Dodger +57 %
+- won narrowly: [[kachinsky-anvil|Fowler]] +48 %, [[kachinsky-anvil|Skywall]] +47 %, Skewer +46 %, [[kachinsky-anvil|Splitter]] +40 %, Pelter +38 %, Hailstorm +38 %, Piercer +28 %, [[kachinsky-spark|Burr]] +24 %, Squall +23 %, [[kachinsky-anvil|Mallet]] +22 %, Beacon +21 %, [[kachinsky-anvil|Shover]] +16 %
+- even: [[kachinsky-spark|Pogo]] +8 %, [[kachinsky-spark|Clamp]] +2 %, [[kachinsky-spark|Tether]] +2 %, Sniper -1 %, [[kachinsky-anvil|Bulkhead]] -2 %, Resin -4 %, [[kachinsky-spark|Sprayer]] -5 %, [[kachinsky-spark|Shears]] -7 %
+- lost narrowly: [[kachinsky-spark|Nail]] -20 %, [[kachinsky-anvil|Barrage]] -20 %, [[kachinsky-anvil|Morningstar]] -22 %, Catapult -24 %, [[kachinsky-spark|Piston]] -28 %, [[kachinsky-anvil|Blunderbuss]] -33 %, [[kachinsky-anvil|Slab]] -35 %, [[kachinsky-spark|Riveter]] -35 %, [[kachinsky-anvil|Canopy]] -37 %, [[kachinsky-anvil|Carbine]] -38 %, [[kachinsky-anvil|Brick]] -39 %, [[kachinsky-anvil|Bigbore]] -40 %, Reeler -41 %, Longarm -45 %, [[kachinsky-spark|Vault]] -48 %, [[kachinsky-anvil|Millstone]] -49 %
+- lost clearly: [[kachinsky-anvil|Stakegun]] -50 %, [[kachinsky-spark|Dash]] -54 %, Howitzer -60 %, [[kachinsky-anvil|Pillbox]] -66 %, Coil -71 %
+- lost, cannot hit it: [[kachinsky-spark|Skimmer]] -100 %, [[kachinsky-spark|Bomber]] -100 %, [[kachinsky-spark|Swatter]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Gunship]] -100 %, Farshot -100 %, [[kachinsky-anvil|Flagship]] -100 %, [[kachinsky-spark|Lancet]] -100 %
 
 **Similar units**
 
-Of the same company and near in cost: Sieve, Sail, Squall, Plumb.
+Of the same company and near in cost: Hailstorm, Farshot, Squall, Sniper.
 
-### Bobbin
+### Reeler
 
-Bobbin is a [[kachinsky-rules|light]] ground unit of Longview. Its role: slow splash that returns home. One machine costs 140 ore. It shoots from up to 6 m away and hits only the ground, with [[kachinsky-rules|splash]]. Its [[kachinsky-rules|ability]] is Way Home (V).
+Reeler is a [[kachinsky-rules|light]] ground unit of Longview. Its role: slow splash that returns home. One machine costs 140 ore. It shoots from up to 6 m away and hits only the ground, with [[kachinsky-rules|splash]]. Its [[kachinsky-rules|ability]] is Way Home (V).
 
-**Good against:** [[kachinsky-anvil|Pick]], [[kachinsky-spark|Burr]], [[kachinsky-anvil|Thistle]], [[kachinsky-spark|Chisel]], Awl, [[kachinsky-spark|Fuse]].
+**Good against:** [[kachinsky-anvil|Pickaxe]], [[kachinsky-spark|Burr]], [[kachinsky-anvil|Fowler]], [[kachinsky-spark|Chisel]], Skewer, [[kachinsky-spark|Fuse]].
 
-**Weak against:** [[kachinsky-anvil|Anchor]], Plumb, Gantry, [[kachinsky-anvil|Stamper]], [[kachinsky-anvil|Millstone]], [[kachinsky-anvil|Mallet]].
+**Weak against:** [[kachinsky-anvil|Bigbore]], Sniper, Longarm, [[kachinsky-anvil|Barrage]], [[kachinsky-anvil|Millstone]], [[kachinsky-anvil|Mallet]].
 
-| Value | Bobbin |
+| Value | Reeler |
 | --- | --- |
 | Role | slow splash that returns home |
 | Company | Longview |
@@ -1249,7 +1253,7 @@ Bobbin is a [[kachinsky-rules|light]] ground unit of Longview. Its role: slow sp
 
 **How to use it well**
 
-It is slow, so use it to defend: shoot into the crowd, and send it home when it is hurt. It clears [[kachinsky-anvil|Pick]], [[kachinsky-spark|Burr]] and [[kachinsky-spark|Chisel]]. Do not leave it alone with [[kachinsky-anvil|Anchor]], Gantry or Plumb.
+It is slow, so use it to defend: shoot into the crowd, and send it home when it is hurt. It clears [[kachinsky-anvil|Pickaxe]], [[kachinsky-spark|Burr]] and [[kachinsky-spark|Chisel]]. Do not leave it alone with [[kachinsky-anvil|Bigbore]], Longarm or Sniper.
 
 **Ability: Way Home**
 
@@ -1276,16 +1280,16 @@ In a run these opponents may bring it: [[kachinsky-opponents|Relay Office]], [[k
 
 Each was fought for equal [[kachinsky-rules|ore]] under the real rules, except where only one side can hit the other. More: [[kachinsky-units|how to read the lead]].
 
-- won clearly: [[kachinsky-anvil|Pick]] +82 %, [[kachinsky-spark|Burr]] +68 %, [[kachinsky-anvil|Thistle]] +57 %, [[kachinsky-spark|Chisel]] +57 %, Awl +54 %, [[kachinsky-spark|Fuse]] +50 %
-- won narrowly: Auger +45 %, Tripod +41 %, [[kachinsky-anvil|Sledge]] +29 %, [[kachinsky-spark|Grinder]] +28 %, [[kachinsky-anvil|Bumper]] +26 %, [[kachinsky-spark|Squib]] +24 %, [[kachinsky-anvil|Derrick]] +21 %, Dowel +19 %, [[kachinsky-anvil|Flail]] +18 %, [[kachinsky-spark|Clamp]] +14 %, [[kachinsky-spark|Nail]] +14 %, Mast +12 %
-- even: Pelter +10 %, [[kachinsky-spark|Shears]] +9 %, [[kachinsky-spark|Piston]] +8 %, [[kachinsky-spark|Cinder]] +8 %, [[kachinsky-spark|Tether]] +8 %, [[kachinsky-anvil|Brick]] +7 %, [[kachinsky-anvil|Girder]] +3 %, Lobber +1 %, Squall -4 %
-- lost narrowly: [[kachinsky-spark|Dash]] -14 %, [[kachinsky-anvil|Bolt]] -15 %, Resin -19 %, Sieve -21 %, [[kachinsky-spark|Tack]] -23 %, [[kachinsky-anvil|Canopy]] -24 %, Coil -26 %, [[kachinsky-anvil|Slab]] -27 %, [[kachinsky-anvil|Rake]] -27 %, [[kachinsky-spark|Vault]] -27 %, [[kachinsky-anvil|Trivet]] -28 %, Press -30 %, [[kachinsky-anvil|Rampart]] -35 %, [[kachinsky-anvil|Mallet]] -39 %
-- lost clearly: [[kachinsky-anvil|Millstone]] -52 %, [[kachinsky-anvil|Stamper]] -54 %, Gantry -66 %, Plumb -77 %, [[kachinsky-anvil|Anchor]] -80 %
-- lost, cannot hit it: [[kachinsky-spark|Flit]] -100 %, [[kachinsky-spark|Kettle]] -100 %, [[kachinsky-spark|Vane]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Caisson]] -100 %, Sail -100 %, [[kachinsky-anvil|Mainspring]] -100 %, [[kachinsky-spark|Lancet]] -100 %
+- won clearly: [[kachinsky-anvil|Pickaxe]] +82 %, [[kachinsky-spark|Burr]] +68 %, [[kachinsky-anvil|Fowler]] +57 %, [[kachinsky-spark|Chisel]] +57 %, Skewer +54 %, [[kachinsky-spark|Fuse]] +50 %
+- won narrowly: Piercer +45 %, Tripod +41 %, [[kachinsky-anvil|Splitter]] +29 %, [[kachinsky-spark|Sprayer]] +28 %, [[kachinsky-anvil|Shover]] +26 %, [[kachinsky-spark|Keg]] +24 %, [[kachinsky-anvil|Skywall]] +21 %, Dodger +19 %, [[kachinsky-anvil|Morningstar]] +18 %, [[kachinsky-spark|Clamp]] +14 %, [[kachinsky-spark|Nail]] +14 %, Beacon +12 %
+- even: Pelter +10 %, [[kachinsky-spark|Shears]] +9 %, [[kachinsky-spark|Piston]] +8 %, [[kachinsky-spark|Pogo]] +8 %, [[kachinsky-spark|Tether]] +8 %, [[kachinsky-anvil|Brick]] +7 %, [[kachinsky-anvil|Bulkhead]] +3 %, Catapult +1 %, Squall -4 %
+- lost narrowly: [[kachinsky-spark|Dash]] -14 %, [[kachinsky-anvil|Carbine]] -15 %, Resin -19 %, Hailstorm -21 %, [[kachinsky-spark|Riveter]] -23 %, [[kachinsky-anvil|Canopy]] -24 %, Coil -26 %, [[kachinsky-anvil|Slab]] -27 %, [[kachinsky-anvil|Blunderbuss]] -27 %, [[kachinsky-spark|Vault]] -27 %, [[kachinsky-anvil|Stakegun]] -28 %, Howitzer -30 %, [[kachinsky-anvil|Pillbox]] -35 %, [[kachinsky-anvil|Mallet]] -39 %
+- lost clearly: [[kachinsky-anvil|Millstone]] -52 %, [[kachinsky-anvil|Barrage]] -54 %, Longarm -66 %, Sniper -77 %, [[kachinsky-anvil|Bigbore]] -80 %
+- lost, cannot hit it: [[kachinsky-spark|Skimmer]] -100 %, [[kachinsky-spark|Bomber]] -100 %, [[kachinsky-spark|Swatter]] -100 %, [[kachinsky-spark|Sickle]] -100 %, [[kachinsky-anvil|Gunship]] -100 %, Farshot -100 %, [[kachinsky-anvil|Flagship]] -100 %, [[kachinsky-spark|Lancet]] -100 %
 
 **Similar units**
 
-Of the same company and near in cost: Plumb, Coil, Lobber, Solder.
+Of the same company and near in cost: Sniper, Coil, Catapult, Solder.
 
 ## How it does it
 Nobody types this page. The script `tools/wiki_export.sh` of the game makes it from the wiki in the game, which reads every number from the data and the rules themselves. After a change of the game the script runs again. Corrections belong into the game (`data/wiki.json` for texts, `data/units.json` for values), not here.

@@ -9,7 +9,7 @@ location: Kachinsky:tools/wiki_book.gd
 fed_by: []
 feeds: []
 sources: [Kachinsky:data, Kachinsky:run, Kachinsky:sim, Kachinsky:tools/wiki_book.gd]
-reviewed: 2026-12-28T21:49Z
+reviewed: 2026-12-29T14:43Z
 ---
 
 ## What it is
@@ -51,7 +51,15 @@ The opponents of a run on the level Normal; the other [[kachinsky-difficulty|lev
 
 ### How opponents think
 
-The computer plays by your rules: it pays the same prices, has the same limits and sees only what its side sees. It gathers an army, leaves when that is large enough, goes home when a fight looks lost, and answers what it has seen of you with fitting cards. Each opponent has its own style, see its part below.
+The computer plays by your rules: it pays the same prices, has the same limits and sees only what its side sees. It gathers an army in front of its main station, leaves when that is large enough and most of it has come together, goes home when a fight looks lost, and answers what it has seen of you with fitting cards. Each opponent has its own style, see its part below.
+
+**They move as an army**
+
+In a run, those who are still on their way leave later. New units for an army that is out wait until they are a group worth sending, then follow and join it. On its way the army stops once for a moment, so that those behind can catch up.
+
+**Ways and sites**
+
+In a run the next wave takes another way than the one before. Opponents choose new station sites by the way on foot, the safe ones first, and like a [[kachinsky-fields|rich site]]. An enemy across a [[kachinsky-fields|chasm]] with a long way round does not frighten them, unless it can shoot across. When you come through a narrow place before a station and have not hurt anything yet, their guard may meet you there.
 
 **Who comes**
 
@@ -77,6 +85,10 @@ Its strength is not only its gun: one makes the army around it faster, one speed
 
 Use the warning to gather everything near a station of yours, whose gun helps. The boss machine is [[kachinsky-rules|heavy]] and on the ground, so units that hurt heavy machines do most. Killing it does not win the battle, the stations have to fall as well.
 
+**Where you meet it**
+
+In a run bosses are fought only on the large [[kachinsky-fields|fields]], and each boss on those that suit it.
+
 ### Rust Patrol
 
 Rust Patrol is a small opponent of [[kachinsky-spark|Spark]]. Its style: Early raids. They come early in small groups, so fight near your station.
@@ -93,11 +105,11 @@ Keep units beside the main station: its guns help you.
 
 **The cards it may bring**
 
-[[kachinsky-spark|Burr]], [[kachinsky-spark|Dash]], [[kachinsky-spark|Nail]], [[kachinsky-spark|Chisel]], [[kachinsky-spark|Fuse]], [[kachinsky-spark|Tack]], [[kachinsky-spark|Cinder]], [[kachinsky-spark|Flit]]. Each run draws some of them, no rare ones on the first day.
+[[kachinsky-spark|Burr]], [[kachinsky-spark|Dash]], [[kachinsky-spark|Nail]], [[kachinsky-spark|Chisel]], [[kachinsky-spark|Fuse]], [[kachinsky-spark|Riveter]], [[kachinsky-spark|Pogo]], [[kachinsky-spark|Skimmer]]. Each run draws some of them, no rare ones on the first day.
 
 **Units that do well against these cards**
 
-[[kachinsky-longview|Gantry]], [[kachinsky-anvil|Stamper]], [[kachinsky-anvil|Flail]], [[kachinsky-anvil|Rake]], [[kachinsky-longview|Press]], [[kachinsky-spark|Shears]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Gantry]], [[kachinsky-anvil|Stamper]], [[kachinsky-anvil|Flail]], [[kachinsky-anvil|Rake]], [[kachinsky-longview|Press]], [[kachinsky-spark|Shears]].
+[[kachinsky-longview|Longarm]], [[kachinsky-anvil|Barrage]], [[kachinsky-anvil|Morningstar]], [[kachinsky-anvil|Blunderbuss]], [[kachinsky-longview|Howitzer]], [[kachinsky-spark|Shears]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Longarm]], [[kachinsky-anvil|Barrage]], [[kachinsky-anvil|Morningstar]], [[kachinsky-anvil|Blunderbuss]], [[kachinsky-longview|Howitzer]], [[kachinsky-spark|Shears]].
 
 ### Kite Club
 
@@ -115,11 +127,11 @@ Keep your guns against flyers together, near your station.
 
 **The cards it may bring**
 
-[[kachinsky-spark|Flit]], [[kachinsky-spark|Vane]], [[kachinsky-spark|Sickle]], [[kachinsky-spark|Kettle]], [[kachinsky-spark|Bellows]], [[kachinsky-spark|Lancet]]. Each run draws some of them, no rare ones on the first day.
+[[kachinsky-spark|Skimmer]], [[kachinsky-spark|Swatter]], [[kachinsky-spark|Sickle]], [[kachinsky-spark|Bomber]], [[kachinsky-spark|Bellows]], [[kachinsky-spark|Lancet]]. Each run draws some of them, no rare ones on the first day.
 
 **Units that do well against these cards**
 
-[[kachinsky-anvil|Derrick]], [[kachinsky-anvil|Thistle]], [[kachinsky-longview|Coil]], [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Gantry]], [[kachinsky-spark|Tack]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Derrick]], [[kachinsky-longview|Coil]], [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Gantry]].
+[[kachinsky-anvil|Skywall]], [[kachinsky-anvil|Fowler]], [[kachinsky-longview|Coil]], [[kachinsky-anvil|Bigbore]], [[kachinsky-longview|Longarm]], [[kachinsky-spark|Riveter]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Skywall]], [[kachinsky-longview|Coil]], [[kachinsky-anvil|Bigbore]], [[kachinsky-longview|Longarm]].
 
 ### Scrap Hive
 
@@ -137,15 +149,15 @@ Tough units in front and splash damage beat a swarm.
 
 **The cards it may bring**
 
-[[kachinsky-spark|Burr]], [[kachinsky-spark|Fuse]], [[kachinsky-spark|Chisel]], [[kachinsky-spark|Clamp]], [[kachinsky-spark|Shears]], [[kachinsky-spark|Grinder]], [[kachinsky-spark|Flit]], [[kachinsky-spark|Squib]]. Each run draws some of them, no rare ones on the first day.
+[[kachinsky-spark|Burr]], [[kachinsky-spark|Fuse]], [[kachinsky-spark|Chisel]], [[kachinsky-spark|Clamp]], [[kachinsky-spark|Shears]], [[kachinsky-spark|Sprayer]], [[kachinsky-spark|Skimmer]], [[kachinsky-spark|Keg]]. Each run draws some of them, no rare ones on the first day.
 
 **Units that do well against these cards**
 
-[[kachinsky-longview|Gantry]], [[kachinsky-anvil|Stamper]], [[kachinsky-longview|Press]], [[kachinsky-anvil|Flail]], [[kachinsky-longview|Sieve]], [[kachinsky-anvil|Rake]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Gantry]], [[kachinsky-anvil|Stamper]], [[kachinsky-longview|Press]], [[kachinsky-anvil|Flail]], [[kachinsky-longview|Sieve]], [[kachinsky-anvil|Rake]].
+[[kachinsky-longview|Longarm]], [[kachinsky-anvil|Barrage]], [[kachinsky-longview|Howitzer]], [[kachinsky-anvil|Morningstar]], [[kachinsky-longview|Hailstorm]], [[kachinsky-anvil|Blunderbuss]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Longarm]], [[kachinsky-anvil|Barrage]], [[kachinsky-longview|Howitzer]], [[kachinsky-anvil|Morningstar]], [[kachinsky-longview|Hailstorm]], [[kachinsky-anvil|Blunderbuss]].
 
 ### Ember Runners
 
-Ember Runners is a small opponent of [[kachinsky-spark|Spark]]. Its style: Fast raiders. Fast machines come often, from any pass.
+Ember Runners is a small opponent of [[kachinsky-spark|Spark]]. Its style: Fast raiders. Fast machines come often, by any way.
 
 | Value | Ember Runners |
 | --- | --- |
@@ -159,11 +171,11 @@ Leave a few units at home, then push out.
 
 **The cards it may bring**
 
-[[kachinsky-spark|Chisel]], [[kachinsky-spark|Dash]], [[kachinsky-spark|Tack]], [[kachinsky-spark|Shears]], [[kachinsky-spark|Bellows]], [[kachinsky-spark|Flit]], [[kachinsky-spark|Vane]], [[kachinsky-spark|Tether]], [[kachinsky-spark|Vault]]. Each run draws some of them, no rare ones on the first day.
+[[kachinsky-spark|Chisel]], [[kachinsky-spark|Dash]], [[kachinsky-spark|Riveter]], [[kachinsky-spark|Shears]], [[kachinsky-spark|Bellows]], [[kachinsky-spark|Skimmer]], [[kachinsky-spark|Swatter]], [[kachinsky-spark|Tether]], [[kachinsky-spark|Vault]]. Each run draws some of them, no rare ones on the first day.
 
 **Units that do well against these cards**
 
-[[kachinsky-longview|Gantry]], [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Pelter]], [[kachinsky-anvil|Stamper]], [[kachinsky-spark|Tack]], [[kachinsky-longview|Coil]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Gantry]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Stamper]], [[kachinsky-longview|Coil]].
+[[kachinsky-longview|Longarm]], [[kachinsky-anvil|Bigbore]], [[kachinsky-longview|Pelter]], [[kachinsky-anvil|Barrage]], [[kachinsky-spark|Riveter]], [[kachinsky-longview|Coil]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Longarm]], [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Barrage]], [[kachinsky-longview|Coil]].
 
 ### Toll Crew
 
@@ -181,11 +193,11 @@ Attack the new station before their army is ready.
 
 **The cards it may bring**
 
-[[kachinsky-anvil|Slab]], [[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Bolt]], [[kachinsky-anvil|Rake]], [[kachinsky-anvil|Brick]], [[kachinsky-anvil|Thistle]], [[kachinsky-anvil|Sledge]], [[kachinsky-anvil|Bumper]], [[kachinsky-anvil|Flail]], [[kachinsky-anvil|Derrick]], [[kachinsky-anvil|Trivet]], [[kachinsky-anvil|Stamper]]. Each run draws some of them, no rare ones on the first day.
+[[kachinsky-anvil|Slab]], [[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Carbine]], [[kachinsky-anvil|Blunderbuss]], [[kachinsky-anvil|Brick]], [[kachinsky-anvil|Fowler]], [[kachinsky-anvil|Splitter]], [[kachinsky-anvil|Shover]], [[kachinsky-anvil|Morningstar]], [[kachinsky-anvil|Skywall]], [[kachinsky-anvil|Stakegun]], [[kachinsky-anvil|Barrage]]. Each run draws some of them, no rare ones on the first day.
 
 **Units that do well against these cards**
 
-[[kachinsky-anvil|Anchor]], [[kachinsky-longview|Awl]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Mallet]], [[kachinsky-longview|Gantry]], [[kachinsky-longview|Auger]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Gantry]].
+[[kachinsky-anvil|Bigbore]], [[kachinsky-longview|Skewer]], [[kachinsky-spark|Riveter]], [[kachinsky-anvil|Mallet]], [[kachinsky-longview|Longarm]], [[kachinsky-longview|Piercer]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Bigbore]], [[kachinsky-longview|Longarm]].
 
 ### Gate Wardens
 
@@ -203,11 +215,11 @@ Take more stations while they wait, then outnumber them.
 
 **The cards it may bring**
 
-[[kachinsky-anvil|Thistle]], [[kachinsky-anvil|Rake]], [[kachinsky-anvil|Bolt]], [[kachinsky-anvil|Girder]], [[kachinsky-anvil|Derrick]], [[kachinsky-anvil|Slab]], [[kachinsky-anvil|Brick]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Caisson]], [[kachinsky-anvil|Trivet]], [[kachinsky-anvil|Rampart]]. Each run draws some of them, no rare ones on the first day.
+[[kachinsky-anvil|Fowler]], [[kachinsky-anvil|Blunderbuss]], [[kachinsky-anvil|Carbine]], [[kachinsky-anvil|Bulkhead]], [[kachinsky-anvil|Skywall]], [[kachinsky-anvil|Slab]], [[kachinsky-anvil|Brick]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Gunship]], [[kachinsky-anvil|Stakegun]], [[kachinsky-anvil|Pillbox]]. Each run draws some of them, no rare ones on the first day.
 
 **Units that do well against these cards**
 
-[[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Anchor]], [[kachinsky-spark|Burr]], [[kachinsky-anvil|Slab]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Pick]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Pick]].
+[[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Bigbore]], [[kachinsky-spark|Burr]], [[kachinsky-anvil|Slab]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Pickaxe]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Pickaxe]].
 
 ### Iron Haulers
 
@@ -225,11 +237,11 @@ Damage against heavy machines pays off. Meet them at home.
 
 **The cards it may bring**
 
-[[kachinsky-anvil|Slab]], [[kachinsky-anvil|Girder]], [[kachinsky-anvil|Bumper]], [[kachinsky-anvil|Flail]], [[kachinsky-anvil|Sledge]], [[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Brick]], [[kachinsky-anvil|Derrick]], [[kachinsky-anvil|Millstone]], [[kachinsky-anvil|Stamper]]. Each run draws some of them, no rare ones on the first day.
+[[kachinsky-anvil|Slab]], [[kachinsky-anvil|Bulkhead]], [[kachinsky-anvil|Shover]], [[kachinsky-anvil|Morningstar]], [[kachinsky-anvil|Splitter]], [[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Brick]], [[kachinsky-anvil|Skywall]], [[kachinsky-anvil|Millstone]], [[kachinsky-anvil|Barrage]]. Each run draws some of them, no rare ones on the first day.
 
 **Units that do well against these cards**
 
-[[kachinsky-longview|Auger]], [[kachinsky-longview|Awl]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Sledge]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Sledge]].
+[[kachinsky-longview|Piercer]], [[kachinsky-longview|Skewer]], [[kachinsky-spark|Riveter]], [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Pickaxe]], [[kachinsky-anvil|Splitter]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Pickaxe]], [[kachinsky-anvil|Splitter]].
 
 ### Survey Team
 
@@ -247,11 +259,11 @@ Rush the long guns: they fire only slowly.
 
 **The cards it may bring**
 
-[[kachinsky-longview|Lobber]], [[kachinsky-longview|Sieve]], [[kachinsky-longview|Auger]], [[kachinsky-longview|Press]], [[kachinsky-longview|Plumb]], [[kachinsky-longview|Pelter]], [[kachinsky-longview|Dowel]], [[kachinsky-longview|Resin]], [[kachinsky-longview|Awl]], [[kachinsky-longview|Mast]], [[kachinsky-longview|Tripod]], [[kachinsky-longview|Squall]], [[kachinsky-longview|Sail]]. Each run draws some of them, no rare ones on the first day.
+[[kachinsky-longview|Catapult]], [[kachinsky-longview|Hailstorm]], [[kachinsky-longview|Piercer]], [[kachinsky-longview|Howitzer]], [[kachinsky-longview|Sniper]], [[kachinsky-longview|Pelter]], [[kachinsky-longview|Dodger]], [[kachinsky-longview|Resin]], [[kachinsky-longview|Skewer]], [[kachinsky-longview|Beacon]], [[kachinsky-longview|Tripod]], [[kachinsky-longview|Squall]], [[kachinsky-longview|Farshot]]. Each run draws some of them, no rare ones on the first day.
 
 **Units that do well against these cards**
 
-[[kachinsky-longview|Coil]], [[kachinsky-longview|Gantry]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Rake]], [[kachinsky-spark|Shears]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Coil]], [[kachinsky-longview|Gantry]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Rake]], [[kachinsky-spark|Shears]].
+[[kachinsky-longview|Coil]], [[kachinsky-longview|Longarm]], [[kachinsky-spark|Riveter]], [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Blunderbuss]], [[kachinsky-spark|Shears]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Coil]], [[kachinsky-longview|Longarm]], [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Blunderbuss]], [[kachinsky-spark|Shears]].
 
 ### Relay Office
 
@@ -269,11 +281,11 @@ Shoot the repair machines first.
 
 **The cards it may bring**
 
-[[kachinsky-longview|Mast]], [[kachinsky-longview|Resin]], [[kachinsky-longview|Patch]], [[kachinsky-longview|Lobber]], [[kachinsky-longview|Auger]], [[kachinsky-longview|Sieve]], [[kachinsky-longview|Coil]], [[kachinsky-longview|Bobbin]]. Each run draws some of them, no rare ones on the first day.
+[[kachinsky-longview|Beacon]], [[kachinsky-longview|Resin]], [[kachinsky-longview|Patch]], [[kachinsky-longview|Catapult]], [[kachinsky-longview|Piercer]], [[kachinsky-longview|Hailstorm]], [[kachinsky-longview|Coil]], [[kachinsky-longview|Reeler]]. Each run draws some of them, no rare ones on the first day.
 
 **Units that do well against these cards**
 
-[[kachinsky-anvil|Anchor]], [[kachinsky-longview|Coil]], [[kachinsky-longview|Gantry]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Rake]], [[kachinsky-anvil|Trivet]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Coil]], [[kachinsky-longview|Gantry]], [[kachinsky-anvil|Rake]].
+[[kachinsky-anvil|Bigbore]], [[kachinsky-longview|Coil]], [[kachinsky-longview|Longarm]], [[kachinsky-spark|Riveter]], [[kachinsky-anvil|Blunderbuss]], [[kachinsky-anvil|Stakegun]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Bigbore]], [[kachinsky-longview|Coil]], [[kachinsky-longview|Longarm]], [[kachinsky-anvil|Blunderbuss]].
 
 ### The Stampede
 
@@ -292,11 +304,11 @@ Defend the first two waves, expand, then attack with more.
 
 **The cards it may bring**
 
-[[kachinsky-spark|Burr]], [[kachinsky-spark|Dash]], [[kachinsky-spark|Flit]], [[kachinsky-spark|Nail]], [[kachinsky-spark|Tack]], [[kachinsky-spark|Cinder]], [[kachinsky-spark|Chisel]], [[kachinsky-spark|Shears]], [[kachinsky-spark|Clamp]], [[kachinsky-spark|Piston]], [[kachinsky-spark|Kettle]], [[kachinsky-spark|Vault]], [[kachinsky-spark|Tether]]. Each run draws some of them, no rare ones on the first day.
+[[kachinsky-spark|Burr]], [[kachinsky-spark|Dash]], [[kachinsky-spark|Skimmer]], [[kachinsky-spark|Nail]], [[kachinsky-spark|Riveter]], [[kachinsky-spark|Pogo]], [[kachinsky-spark|Chisel]], [[kachinsky-spark|Shears]], [[kachinsky-spark|Clamp]], [[kachinsky-spark|Piston]], [[kachinsky-spark|Bomber]], [[kachinsky-spark|Vault]], [[kachinsky-spark|Tether]]. Each run draws some of them, no rare ones on the first day.
 
 **Units that do well against these cards**
 
-[[kachinsky-longview|Gantry]], [[kachinsky-anvil|Stamper]], [[kachinsky-spark|Fuse]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Flail]], [[kachinsky-spark|Burr]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Gantry]], [[kachinsky-anvil|Stamper]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Flail]].
+[[kachinsky-longview|Longarm]], [[kachinsky-anvil|Barrage]], [[kachinsky-spark|Fuse]], [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Morningstar]], [[kachinsky-spark|Burr]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Longarm]], [[kachinsky-anvil|Barrage]], [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Morningstar]].
 
 ### The Builder
 
@@ -315,11 +327,11 @@ Expand too, then strike with a full army before minute four.
 
 **The cards it may bring**
 
-[[kachinsky-anvil|Slab]], [[kachinsky-anvil|Rake]], [[kachinsky-anvil|Thistle]], [[kachinsky-anvil|Bolt]], [[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Brick]], [[kachinsky-anvil|Bumper]], [[kachinsky-anvil|Derrick]], [[kachinsky-anvil|Sledge]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Rampart]], [[kachinsky-anvil|Trivet]]. Each run draws some of them, no rare ones on the first day.
+[[kachinsky-anvil|Slab]], [[kachinsky-anvil|Blunderbuss]], [[kachinsky-anvil|Fowler]], [[kachinsky-anvil|Carbine]], [[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Brick]], [[kachinsky-anvil|Shover]], [[kachinsky-anvil|Skywall]], [[kachinsky-anvil|Splitter]], [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Pillbox]], [[kachinsky-anvil|Stakegun]]. Each run draws some of them, no rare ones on the first day.
 
 **Units that do well against these cards**
 
-[[kachinsky-spark|Burr]], [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Mallet]], [[kachinsky-longview|Awl]], [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Pelter]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Anchor]].
+[[kachinsky-spark|Burr]], [[kachinsky-anvil|Pickaxe]], [[kachinsky-anvil|Mallet]], [[kachinsky-longview|Skewer]], [[kachinsky-anvil|Bigbore]], [[kachinsky-longview|Pelter]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Pickaxe]], [[kachinsky-anvil|Bigbore]].
 
 ### The Marksman
 
@@ -338,11 +350,11 @@ Rush the long guns with your whole army.
 
 **The cards it may bring**
 
-[[kachinsky-longview|Lobber]], [[kachinsky-longview|Sieve]], [[kachinsky-longview|Auger]], [[kachinsky-longview|Awl]], [[kachinsky-longview|Press]], [[kachinsky-longview|Plumb]], [[kachinsky-longview|Pelter]], [[kachinsky-longview|Dowel]], [[kachinsky-longview|Mast]], [[kachinsky-longview|Resin]], [[kachinsky-longview|Coil]], [[kachinsky-longview|Gantry]], [[kachinsky-longview|Tripod]], [[kachinsky-longview|Bobbin]], [[kachinsky-longview|Sail]]. Each run draws some of them, no rare ones on the first day.
+[[kachinsky-longview|Catapult]], [[kachinsky-longview|Hailstorm]], [[kachinsky-longview|Piercer]], [[kachinsky-longview|Skewer]], [[kachinsky-longview|Howitzer]], [[kachinsky-longview|Sniper]], [[kachinsky-longview|Pelter]], [[kachinsky-longview|Dodger]], [[kachinsky-longview|Beacon]], [[kachinsky-longview|Resin]], [[kachinsky-longview|Coil]], [[kachinsky-longview|Longarm]], [[kachinsky-longview|Tripod]], [[kachinsky-longview|Reeler]], [[kachinsky-longview|Farshot]]. Each run draws some of them, no rare ones on the first day.
 
 **Units that do well against these cards**
 
-[[kachinsky-longview|Coil]], [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Gantry]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Rake]], [[kachinsky-longview|Pelter]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Coil]], [[kachinsky-anvil|Anchor]], [[kachinsky-longview|Gantry]], [[kachinsky-anvil|Rake]].
+[[kachinsky-longview|Coil]], [[kachinsky-anvil|Bigbore]], [[kachinsky-longview|Longarm]], [[kachinsky-spark|Riveter]], [[kachinsky-anvil|Blunderbuss]], [[kachinsky-longview|Pelter]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-longview|Coil]], [[kachinsky-anvil|Bigbore]], [[kachinsky-longview|Longarm]], [[kachinsky-anvil|Blunderbuss]].
 
 ### The Phalanx
 
@@ -361,11 +373,11 @@ Bring damage against heavy machines, and expand between blocks.
 
 **The cards it may bring**
 
-[[kachinsky-anvil|Girder]], [[kachinsky-anvil|Bumper]], [[kachinsky-anvil|Slab]], [[kachinsky-anvil|Derrick]], [[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Flail]], [[kachinsky-anvil|Sledge]], [[kachinsky-anvil|Millstone]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Stamper]]. Each run draws some of them, no rare ones on the first day.
+[[kachinsky-anvil|Bulkhead]], [[kachinsky-anvil|Shover]], [[kachinsky-anvil|Slab]], [[kachinsky-anvil|Skywall]], [[kachinsky-anvil|Mallet]], [[kachinsky-anvil|Morningstar]], [[kachinsky-anvil|Splitter]], [[kachinsky-anvil|Millstone]], [[kachinsky-anvil|Canopy]], [[kachinsky-anvil|Barrage]]. Each run draws some of them, no rare ones on the first day.
 
 **Units that do well against these cards**
 
-[[kachinsky-longview|Auger]], [[kachinsky-longview|Awl]], [[kachinsky-spark|Tack]], [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Sledge]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Anchor]], [[kachinsky-anvil|Pick]], [[kachinsky-anvil|Sledge]].
+[[kachinsky-longview|Piercer]], [[kachinsky-longview|Skewer]], [[kachinsky-spark|Riveter]], [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Pickaxe]], [[kachinsky-anvil|Splitter]]. The best average lead in the [[kachinsky-units|duels]] against all these cards comes first. A duel in which only one side can hit the other counts as even here. Not in the shop of a new game (see [[kachinsky-modes|what opens when]]): [[kachinsky-anvil|Bigbore]], [[kachinsky-anvil|Pickaxe]], [[kachinsky-anvil|Splitter]].
 
 ### Restless Crew
 
