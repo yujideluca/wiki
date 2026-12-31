@@ -9,7 +9,7 @@ location: workflow-memory:
 fed_by: [claude-code, codex]
 feeds: [status-quo, repo-sync-hook]
 sources: [workflow-memory:mem/__init__.py, workflow-memory:quarantine, workflow-memory:mem/validate.py, workflow-memory:scripts/calibrate.py, workflow-memory:scripts/migrate_legacy.py, workflow-memory:CLAUDE.md, workflow-memory:mem.json, workflow-memory:.gitignore, workflow-memory:pipeline-check.version, workflow-memory:docs/OPEN-QUESTIONS.md, workflow-memory:docs/TESTES-AUTOMATIZADOS.md, workflow-memory:mem/project.py, workflow-memory:README.md, workflow-memory:docs/DESIGN.md, workflow-memory:mem/sync.py, workflow-memory:AGENTS.md, workflow-memory:scripts/repo_sync.py, workflow-memory:docs/adr]
-reviewed: 2026-12-23T15:32Z
+reviewed: 2026-12-31T16:59Z
 ---
 
 ## What it is
@@ -19,7 +19,7 @@ workflow-memory is the shared, long-lived memory of all the Claude assistants Gi
 trigger t1: Giovanni states a correction or a lasting preference | [[giovanni]]
 step s1: Claude Code writes it with mem; the Claude app writes through the connector | [[mem]], [[mem-github-connector]]
 step s2: One new file is added to the log and never edited later | [[events-log]]
-step s3: A GitHub action validates the file and rebuilds the readable views | [[mem-action]], [[memory-views]]
+step s3: GitHub jobs check code and real event data, quarantine invalid events and rebuild the readable views | [[mem-action]], [[memory-views]]
 step s4: memory-fold reads the log and works out the current state, the latest ruling wins | [[memory-fold]]
 trigger t2: A new chat starts | [[claude-code]]
 step s5: The start hook prints the brief | [[hook-session-start]], [[session-brief]]
@@ -98,7 +98,7 @@ How this project follows the golden path of [[project-template]].
 11. **An unclear structure comes from a trial**: a short throwaway experiment before the decision; the monthly review checks this.
 
 ### Decisions
-Nine architecture decision records (ADRs, short notes that keep the reasons for a decision) in `docs/adr/` besides the template (0000) and the first note (0001, record decisions), [[memory-adrs]]: 0002 one append-only event log folded by a pure function, instead of a protocol; 0003 the roles of Giovanni and the Claude instances; 0004 a program measures and a skill judges; 0005 trim the startup brief and split memory by tool; 0006 an event is never later than the moment it is read; 0007 rules are fetched by the kind of task, so the start-up brief stays short; 0008 rules are modules and the one standing order is to route each message to its tags (no rule is printed at start); 0009 private entries (open items, use notes, notes) are encrypted in the public repository and rules stay readable; 0010 every memory output is a briefing first, so `mem rules TAG` prints one line per rule and the full text is fetched on demand. The design, the rules of the fold and the known limits are in `docs/DESIGN.md` (there is no root `DESIGN.md` with a decision log yet).
+Eleven architecture decision records (ADRs, short notes that keep the reasons for a decision) in `docs/adr/` besides the template (0000) and the first note (0001, record decisions), [[memory-adrs]]: 0002 one append-only event log folded by a pure function, instead of a protocol; 0003 the roles of Giovanni and the Claude instances; 0004 a program measures and a skill judges; 0005 trim the startup brief and split memory by tool; 0006 an event is never later than the moment it is read; 0007 rules are fetched by the kind of task, so the start-up brief stays short; 0008 rules are modules and the one standing order is to route each message to its tags (no rule is printed at start); 0009 private entries (open items, use notes, notes) are encrypted in the public repository and rules stay readable; 0010 every memory output is a briefing first, so `mem rules TAG` prints one line per rule and the full text is fetched on demand; proposed 0011 keeps real-log checks separate from the rebuild and requires tags on user preferences, and proposed 0012 resolves old parallel-session targets and displays dates with rules. The design, the rules of the fold and the known limits are in `docs/DESIGN.md` (there is no root `DESIGN.md` with a decision log yet).
 
 ### Requirements
 There is no requirements list. Principles 2 to 6 are pinned by named tests in `tests/` (for example the order-independence, privacy and harvester tests), run by the gate, and principle 1 by the `append-only` job on GitHub. Principles 8 to 11 are checked by `pipeline-check` (a search for silent default values and dropped asserts, and a file-length warning) and by review.
@@ -107,7 +107,7 @@ There is no requirements list. Principles 2 to 6 are pinned by named tests in `t
 The gate has two steps: the unit tests of the memory (`python3 -m unittest discover`) and the fitness checks of `pipeline-check`.
 
 ### Continuous integration
-Continuous integration (CI) means automatic checks on every push. Two workflows run on GitHub: `quality-gate.yml` runs the gate, and `mem.yml` checks that events are append-only and that the views are rebuilt ([[mem-action]]). This repository has no branch protection on purpose: its job pushes the derived files to `main`.
+Continuous integration (CI) means automatic checks on every push. `quality-gate.yml` runs the hermetic code gate. `mem.yml` has separate `build`, `real-log` and `append-only` jobs; the latter two can report a data or history failure without stopping the view rebuild ([[mem-action]]). This repository has no branch protection on purpose: its job pushes the derived files to `main`.
 
 ### Maintenance
 Technical debt is tracked as GitHub issues labelled `debt` (P1 to P3) under the [[maintenance-policy]]. The [[monthly-architecture-review]] checks the project every month; the review that was due on 2026-11-22 ran late, on 2026-12-14 (pipeline-check v0.8.0: no failure, one accepted warning about branch protection, 231 tests passing; both continuous-integration runs of commit `b6af0669` green), and the next one is due on 2027-01-14. That review fixed two defects, each with a test written first: `scripts/repo_sync.py` had reported the age of the repository folder as the age of a changed file (commit `b83d5529`), and `mem/search.py` never closed its in-memory database (commit `5f32f0c3`). It left five debts as GitHub issues: issue 5 (a note with a `--key` was written unencrypted) and issue 4 (`docs/DESIGN.md` said the repository must be private), both fixed on 2026-12-23, and, still open, issue 6 (`AGENTS.md` and the tag `codex` still name Codex, which is retired), issue 7 (`scripts/repo_sync.py` has no decision record) and issue 8 (one merged branch is still on GitHub).
