@@ -124,6 +124,8 @@ The first monthly review ran on 2026-12-14 (commit 50ab3c7, which adds only the 
 
 The new entries wrist, glenoid, urethra, abdominal aorta, epididymis and femoral artery each have form-decision records: [[ralexandria-wrist-form]], [[ralexandria-glenoid-form]], [[ralexandria-urethra-form]], [[ralexandria-abdominal-aorta-1-form]], [[ralexandria-epididymis-form]] and [[ralexandria-femoral-artery-form]]. The wrist record also links the still-picture references for perilunate ligament tears and scapholunate advanced collapse.
 
+Form-decision records also exist for the entries grey matter, cartilage, testes, choroid plexus, acoustic shadowing and scaphoid: [[ralexandria-grey-matter-form]], [[ralexandria-cartilage-form]], [[ralexandria-testes-1-form]], [[ralexandria-choroid-plexus-form]], [[ralexandria-acoustic-shadowing-form]] and [[ralexandria-scaphoid-1-form]].
+
 ## What it does
 Gives learners anywhere in the world, and Giovanni in his specialist training, one place that explains every radiology concept in plain English, with the biophysics where it explains how the machine shows a finding, and with the full-text sources behind each statement.
 
