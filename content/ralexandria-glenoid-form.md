@@ -9,7 +9,7 @@ location: ralexandria:docs/forms/glenoid.md
 fed_by: []
 feeds: []
 sources: [ralexandria:content/glenoid.md, ralexandria:docs/forms/glenoid.md]
-reviewed: 2026-12-28T21:42Z
+reviewed: 2027-01-01T21:26Z
 memory: []
 ---
 

@@ -9,7 +9,7 @@ location: ralexandria:docs/forms/wrist.md
 fed_by: []
 feeds: []
 sources: [ralexandria:content/wrist.md, ralexandria:docs/forms/wrist.md, ralexandria:docs/scene-references/wrist-perilunate-tear.md, ralexandria:docs/scene-references/wrist-slac-collapse.md]
-reviewed: 2026-12-28T21:42Z
+reviewed: 2027-01-01T21:26Z
 memory: []
 ---
 

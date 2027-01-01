@@ -9,7 +9,7 @@ location: ralexandria:docs/forms/femoral-artery.md
 fed_by: []
 feeds: []
 sources: [ralexandria:content/femoral-artery.md, ralexandria:docs/forms/femoral-artery.md]
-reviewed: 2026-12-31T16:59Z
+reviewed: 2027-01-01T21:26Z
 memory: []
 ---
 
