@@ -9,7 +9,7 @@ location: ralexandria:tools/polite.py
 fed_by: []
 feeds: [ralexandria-fulltext-local]
 sources: [ralexandria:tools/polite.py, ralexandria:tests/test_polite.py, ralexandria:docs/WEB-RULES.md, ralexandria:docs/blocked-hosts.txt, ralexandria:docs/REQUIREMENTS.md, ralexandria:CLAUDE.md, ralexandria:docs/DECISIONS-FOR-GIOVANNI.md, ralexandria:tools/fulltext_local.py, ralexandria:tools/review.py]
-reviewed: 2027-01-01T21:26Z
+reviewed: 2027-01-02T00:44Z
 memory: []
 ---
 
@@ -77,3 +77,5 @@ It sits in front of every web request made while entries, figures and animated s
 
 ## Who receives its output
 The writing instances, which send their request only after `ok`, and the steering session, which blocks a refusing site for all instances and reports it to Giovanni. Such decisions are logged in `docs/DECISIONS-FOR-GIOVANNI.md`.
+
+On 2027-01-01 the address `pubmed.ncbi.nlm.nih.gov` (PubMed, the search site for medical articles) was added to the block list: it answered an instance with a bot check, and that instance had sent three requests in one command, so two went out after the check. By Giovanni's rule for the automatic run the writing of new entries was halted until he says it may go on, and the halt is written into `docs/DECISIONS-FOR-GIOVANNI.md`. The site `peerj.com` was added the same day after a refusal (web error code 403).
