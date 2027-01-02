@@ -9,7 +9,7 @@ location: ralexandria:tools/audit.py
 fed_by: []
 feeds: []
 sources: [ralexandria:tools/audit.py, ralexandria:tests/test_audit.py, ralexandria:docs/REQUIREMENTS.md, ralexandria:docs/audit-old-entries.txt]
-reviewed: 2027-01-01T22:01Z
+reviewed: 2027-01-02T00:36Z
 memory: []
 ---
 
@@ -96,3 +96,4 @@ Results of 2027-01-01, reported by the steering session:
 - **Planted faults, fresh checkers** (53 sentences, 23 of them with a fault): changed number 3 of 3 found; exchanged side word 7 of 10 (3 could not be judged, none was called right); wrong citation number 0 of 10. No false alarm in 30 untouched sentences.
 - **Planted faults, `claims.check` alone** (seed 3, 100 faults): number 5 of 6; citation 31 of 31 testable; side word 0 of 11; exchanged markers 0.
 - **Figure markers** (not yet verified): checkers that see the drawn figure with its numbers found 20 of 20 exchanged marker pairs and named a fault in 1 of 20 untouched figures. The closed entries hold 838 figures with 4,040 markers.
+- **The quick marker check is a lower bound** (2027-01-01): on the first four new entries the quick checker passed all 48 figures it was shown before the review, and the one review of each entry then named markers on the wrong structure in several of them, mostly in patient images. The marker rate measured with it on old entries (0.42 per 100) therefore counts only the faults such a checker sees.
