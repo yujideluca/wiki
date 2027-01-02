@@ -9,7 +9,7 @@ location: ralexandria:docs/STYLE-PASS-BRIEF.md
 fed_by: []
 feeds: []
 sources: [ralexandria:docs/STYLE-PASS-BRIEF.md, ralexandria:tools/style_pass.py, ralexandria:docs/REQUIREMENTS.md, ralexandria:CLAUDE.md, ralexandria:docs/WRITER-BRIEF.md, ralexandria:docs/REVIEW-CHECKLIST.md]
-reviewed: 2027-01-02T00:44Z
+reviewed: 2027-01-02T01:04Z
 memory: []
 ---
 
